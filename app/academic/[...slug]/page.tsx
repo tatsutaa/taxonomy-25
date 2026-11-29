@@ -36,6 +36,28 @@ export default async function ArticlePage({
   const headStyles =
     headMatch?.[1].match(/<style[\s\S]*?<\/style>/gi)?.join("\n") || "";
 
+    // ★ 修正：大文字・小文字を問わずパスに "kanbun" が含まれていれば kanbun.css を探して適用
+  let categoryCss = "";
+  const isKanbun = slug.some((segment) => segment.toLowerCase() === "kanbun");
+
+  if (isKanbun) {
+    // 1. まず記事と同じフォルダ内の kanbun.css を探す（例: content/Literature/Japanese/Kanbun/kanbun.css）
+    const localCssPath = path.join(path.dirname(filePath), "kanbun.css");
+    // 2. もしなければ content/kanbun/kanbun.css を探す
+    const rootCssPath = path.join(contentDir, "kanbun", "kanbun.css");
+
+    const targetCssPath = fs.existsSync(localCssPath)
+      ? localCssPath
+      : fs.existsSync(rootCssPath)
+      ? rootCssPath
+      : null;
+
+    if (targetCssPath) {
+      categoryCss = `<style>\n${fs.readFileSync(targetCssPath, "utf-8")}\n</style>\n`;
+    }
+  }
+
+
   const bodyMatch = rawHtml.match(/<body[^>]*>([\s\S]*?)<\/body>/i);
   const bodyContent = bodyMatch ? bodyMatch[1] : rawHtml;
 
@@ -85,7 +107,7 @@ export default async function ArticlePage({
 
       {/* 記事本体 */}
       <main className="article-body mx-auto max-w-4xl px-4 py-8 sm:px-6">
-        <HtmlViewer html={headStyles + bodyContent} />
+        <HtmlViewer html={categoryCss + headStyles + bodyContent} />
       </main>
     </div>
   );

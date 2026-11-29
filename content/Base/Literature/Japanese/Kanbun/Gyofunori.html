@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gyofunori</title>
+  <!-- 同じフォルダ内のローカルファイルを直接読み込む -->
+  <link rel="stylesheet" href="kanbun.css">
+</head>
+<body>
+
+<div class="controls">
+  <button id="btn-kundoku" class="active" onclick="setMode('kundoku')">訓読文</button>
+  <button id="btn-hakubun" onclick="setMode('hakubun')">白文</button>
+  <button id="btn-kakikudashi" onclick="setMode('kakikudashi')">書き下し文</button>
+</div>
+
+<div id="kanbun-area" class="kanbun-box">
+  <div class="kundoku-text">
+    <!-- 論語：学而第一 -->
+    <span class="char"><span class="kanji">子</span><span class="ruby">し</span></span>
+    <span class="char"><span class="kanji">曰</span><span class="ruby">いは</span><span class="okuri">ク</span></span>
+    <span class="punct">、「</span>
+    <span class="char"><span class="kanji">學</span><span class="ruby">まな</span><span class="okuri">ビテ</span></span>
+    <span class="char"><span class="kanji">而</span></span>
+    <span class="char"><span class="kanji">時</span><span class="ruby">とき</span><span class="okuri">ニ</span></span>
+    <span class="char"><span class="kanji">習</span><span class="ruby">なら</span><span class="okuri">フ</span><span class="kaeri">レ</span></span>
+    <span class="char"><span class="kanji">之</span><span class="ruby">これ</span><span class="okuri">ヲ</span></span>
+    <span class="punct">、</span>
+    <span class="char"><span class="kanji">不</span><span class="okuri">ズ</span><span class="kaeri">二</span></span>
+    <span class="char"><span class="kanji">亦</span><span class="ruby">また</span></span>
+    <span class="char"><span class="kanji">説</span><span class="ruby">よろこ</span><span class="okuri">バシカラ</span><span class="kaeri">一</span></span>
+    <span class="char"><span class="kanji">乎</span><span class="okuri">ヤ</span></span>
+    <span class="punct">。」</span>
+
+    <!-- 再読文字の例（孟子：未だ仁にして其の親を遺つる者はあらざるなり） -->
+    <span class="char">
+      <span class="kanji">未</span>
+      <span class="ruby">いま</span><span class="okuri">ダ</span>
+      <span class="kaeri">二</span>
+      <span class="ruby-l">ざる</span>
+    </span>
+    <span class="char"><span class="kanji">有</span><span class="ruby">あ</span><span class="okuri">ラ</span><span class="kaeri">一</span></span>
+    <span class="char"><span class="kanji">仁</span><span class="ruby">じん</span><span class="okuri">ニシテ</span></span>
+    <span class="char"><span class="kanji">而</span></span>
+    <span class="char"><span class="kanji">遺</span><span class="ruby">す</span><span class="okuri">ツル</span><span class="kaeri">二</span></span>
+    <span class="char"><span class="kanji">其</span><span class="ruby">そ</span><span class="okuri">ノ</span></span>
+    <span class="char"><span class="kanji">親</span><span class="ruby">おや</span><span class="okuri">ヲ</span><span class="kaeri">一</span></span>
+    <span class="char"><span class="kanji">者</span><span class="ruby">もの</span><span class="okuri">ハ</span></span>
+    <span class="char"><span class="kanji">也</span><span class="okuri">ナリ</span></span>
+    <span class="punct">。</span>
+  </div>
+
+  <div class="kakikudashi-text">
+    <p><ruby>子<rt>し</rt></ruby><ruby>曰<rt>いは</rt></ruby>く、「学びて時にこれを習ふ、亦た説ばしからずや。」</p>
+    <p><ruby>未<rt>いま</rt></ruby>だ<ruby>仁<rt>じん</rt></ruby>にして其の<ruby>親<rt>おや</rt></ruby>を<ruby>遺<rt>す</rt></ruby>つる者はあらざるなり。</p>
+  </div>
+</div>
+
+<script>
+  function setMode(mode) {
+    const area = document.getElementById('kanbun-area');
+    area.classList.remove('mode-hakubun', 'mode-kakikudashi');
+    document.querySelectorAll('.controls button').forEach(btn => btn.classList.remove('active'));
+    document.getElementById('btn-' + mode).classList.add('active');
+    if (mode !== 'kundoku') area.classList.add('mode-' + mode);
+  }
+</script>
+</body>
+</html>
