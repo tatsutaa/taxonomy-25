@@ -120,15 +120,15 @@
   line-height: 1;
   font-feature-settings: "palt";
   letter-spacing: -0.9em;
-  margin-top: -1.3em;    /* 直前の文字との gap(0.4em) を打ち消して近づける */
-  margin-bottom: -1.3em;  /* 次の文字との間隔も少し詰める */
+  margin-top: -1.2em;    /* 直前の文字との gap(0.4em) を打ち消して近づける */
+  margin-bottom: -1.2em;  /* 次の文字との間隔も少し詰める */
 }
 
 /* 白文モード時の句読点調整 */
 .kanbun-box.mode-hakubun .punct {
   height: 1em;
-  margin-top: -0.9em;
-  margin-bottom: -0.9em;
+  margin-top: -0.8em;
+  margin-bottom: -0.8em;
 }
 
 /* --- モード切り替え --- */
