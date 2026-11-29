@@ -46,10 +46,11 @@
   height: 100%;
 }
 
-/* 全文字で3列分の幅を均一に確保したい場合（任意） */
+/* 1文字のグリッド枠 */
 .kanbun-box .char {
+  position: relative; /* ★ 返り点・送り仮名の基準点をこの枠の「上端」に固定 */
   display: inline-grid;
-  grid-template-rows: 0.55em 1em 0.55em; /* ← auto を 0.55em に固定 */
+  grid-template-rows: 0.55em 1em 0.55em;
   grid-template-columns: minmax(1em, auto) auto;
   align-items: start;
   justify-items: center;
@@ -80,7 +81,7 @@
   align-self: end;
 }
 
-/* 【中央上】漢字本体 */
+/* 【中央上】漢字本体（常に枠の上端から 1em × 1em の位置にある） */
 .kanbun-box .kanji {
   grid-row: 2;
   grid-column: 1;
@@ -88,16 +89,15 @@
   justify-self: start;
 }
 
-/* 【中央下】返り点 */
+/* 【中央下】返り点（ルビの長さに一切関係なく、漢字の左下隅に固定） */
 .kanbun-box .kaeri {
-  grid-row: 2;
-  grid-column: 2;
+  position: absolute;
+  top: 24px;         /* ★ 漢字(26px)のすぐ下（近づけるなら 22px、離すなら 26px） */
+  left: 0.55em;      /* ★ 漢字の左端ライン（調整可） */
   font-size: 0.45em;
   line-height: 1;
   letter-spacing: 0;
   white-space: nowrap;
-  justify-self: start;
-  align-self: end;
 }
 
 /* 【左上】再読文字・2回目の読み */
