@@ -6,6 +6,9 @@
   <title>Gyofunori</title>
   <!-- 同じフォルダ内のローカルファイルを直接読み込む -->
   <link rel="stylesheet" href="kanbun.css">
+  <link rel="stylesheet" href="katex/katex.min.css">
+  <script defer src="katex/katex.min.js"></script>
+  <script defer src="katex/contrib/auto-render.min.js"></script>
 </head>
 <body>
 
@@ -66,5 +69,17 @@
     if (mode !== 'kundoku') area.classList.add('mode-' + mode);
   }
 </script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "\\[", right: "\\]", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\(", right: "\\)", display: false}
+        ]
+      });
+    });
+  </script>
 </body>
 </html>

@@ -1,155 +1,155 @@
-body {
-    font-family: "游明朝", "Yu Mincho", serif;
-    margin: 20px;
-    background-color: #fafafa;
-    color: #222;
-  }
+/* === content/kanbun/kanbun.css（他のUIに干渉しない安全版） === */
 
-  .controls {
-    margin-bottom: 20px;
-    display: flex;
-    gap: 10px;
-  }
-  button {
-    padding: 8px 16px;
-    font-size: 15px;
-    cursor: pointer;
-    border: 1px solid #333;
-    background: #fff;
-    border-radius: 4px;
-    font-family: inherit;
-  }
-  button.active {
-    background: #333;
-    color: #fff;
-  }
+/* 切り替えボタン（記事内の .controls のみ対象） */
+.article-body .controls {
+  margin-bottom: 16px;
+  display: flex;
+  gap: 10px;
+}
 
-  /* 漢文表示エリア（縦書き） */
-  .kanbun-box {
-    writing-mode: vertical-rl;
-    text-orientation: upright;
-    background: #fff;
-    border: 1px solid #ccc;
-    padding: 35px 30px;
-    height: 540px;
-    overflow-x: auto;
-    font-size: 28px;
-  }
+.article-body .controls button {
+  padding: 8px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid #333;
+  background: #fff;
+  color: #222;
+  border-radius: 4px;
+  font-family: "游明朝", "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
 
-  /* 訓読文のコンテナ */
-  .kundoku-text {
-    display: flex;
-    flex-wrap: wrap;
-    align-content: flex-start;
-    gap: 0.45em 0.85em;
-    height: 100%;
-  }
+.article-body .controls button.active {
+  background: #333;
+  color: #fff;
+}
 
-  /* 1文字のグリッド枠（右列・中央列・左列の3列構造） */
-  .char {
-    display: inline-grid;
-    /* row 1: 右列(右読み・送り) / row 2: 中央(漢字・返り点) / row 3: 左列(再読文字の左読み) */
-    grid-template-rows: 0.55em 1em auto;
-    grid-template-columns: minmax(1em, auto) auto;
-    align-items: start;
-    justify-items: center;
-  }
+/* 漢文表示エリア（縦書き） */
+.kanbun-box {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 35px 30px;
+  height: 580px;
+  overflow-x: auto;
+  font-size: 26px;
+  font-family: "游明朝", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  color: #222;
+}
 
-  /* 【右上】1回目の読み（振り仮名） */
-  .ruby {
-    grid-row: 1;
-    grid-column: 1;
-    font-size: 0.42em;
-    line-height: 1;
-    letter-spacing: 0;
-    white-space: nowrap;
-    justify-self: start;
-    align-self: end;
-    margin-bottom: 0.25em;
-  }
+/* 訓読文のコンテナ */
+.kanbun-box .kundoku-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 0.4em 0.85em;
+  height: 100%;
+}
 
-  /* 【右下】送り仮名 */
-  .okuri {
-    grid-row: 1;
-    grid-column: 2;
-    font-size: 0.42em;
-    line-height: 1.05;
-    letter-spacing: 0;
-    white-space: nowrap;
-    justify-self: start;
-    align-self: end;
-  }
+/* 1文字のグリッド枠 */
+.kanbun-box .char {
+  display: inline-grid;
+  grid-template-rows: 0.55em 1em auto;
+  grid-template-columns: minmax(1em, auto) auto;
+  align-items: start;
+  justify-items: center;
+}
 
-  /* 【中央上】漢字本体 */
-  .kanji {
-    grid-row: 2;
-    grid-column: 1;
-    line-height: 1;
-    justify-self: start;
-  }
+/* 【右上】1回目の読み */
+.kanbun-box .ruby {
+  grid-row: 1;
+  grid-column: 1;
+  font-size: 0.42em;
+  line-height: 1;
+  letter-spacing: 0;
+  white-space: nowrap;
+  justify-self: start;
+  align-self: end;
+  margin-bottom: 0.25em;
+}
 
-  /* 【中央下】返り点（漢字の左下） */
-  .kaeri {
-    grid-row: 2;
-    grid-column: 2;
-    font-size: 0.45em;
-    line-height: 1;
-    letter-spacing: 0;
-    white-space: nowrap;
-    justify-self: start;
-    align-self: end;
-  }
+/* 【右下】送り仮名 */
+.kanbun-box .okuri {
+  grid-row: 1;
+  grid-column: 2;
+  font-size: 0.42em;
+  line-height: 1.05;
+  letter-spacing: 0;
+  white-space: nowrap;
+  justify-self: start;
+  align-self: end;
+}
 
-  /* 【左上】再読文字・2回目の読み（漢字の左横に配置） */
-  .ruby-l {
-    grid-row: 3;
-    grid-column: 1 / 3; /* 左の読みが長くても返り点と干渉せず縦に伸びるように全段を使用 */
-    font-size: 0.42em;
-    line-height: 1.05;
-    letter-spacing: 0;
-    white-space: nowrap;
-    justify-self: start;
-    align-self: start;
-    margin-left: 0.12em; /* 漢字の左側から少しだけ離す */
-  }
+/* 【中央上】漢字本体 */
+.kanbun-box .kanji {
+  grid-row: 2;
+  grid-column: 1;
+  line-height: 1;
+  justify-self: start;
+}
 
-  /* 句読点・括弧 */
-  .punct {
-    display: inline-flex;
-    align-items: center;
-    height: 1.55em;
-    line-height: 1;
-  }
+/* 【中央下】返り点 */
+.kanbun-box .kaeri {
+  grid-row: 2;
+  grid-column: 2;
+  font-size: 0.45em;
+  line-height: 1;
+  letter-spacing: 0;
+  white-space: nowrap;
+  justify-self: start;
+  align-self: end;
+}
 
-  /* --- モード切り替え --- */
-  .mode-hakubun .ruby,
-  .mode-hakubun .okuri,
-  .mode-hakubun .kaeri,
-  .mode-hakubun .ruby-l {
-    display: none;
-  }
-  .mode-hakubun .char {
-    grid-template-rows: 1em;
-    grid-template-columns: 1em;
-  }
-  .mode-hakubun .kanji {
-    grid-row: 1;
-    grid-column: 1;
-  }
-  .mode-hakubun .punct {
-    height: 1em;
-  }
-  .mode-hakubun .kundoku-text {
-    gap: 0.35em 0.9em;
-  }
+/* 【左上】再読文字・2回目の読み */
+.kanbun-box .ruby-l {
+  grid-row: 3;
+  grid-column: 1 / 3;
+  font-size: 0.42em;
+  line-height: 1.05;
+  letter-spacing: 0;
+  white-space: nowrap;
+  justify-self: start;
+  align-self: start;
+  margin-left: 0.12em;
+}
 
-  .kakikudashi-text {
-    display: none;
-    line-height: 2.2;
-  }
-  .mode-kakikudashi .kundoku-text {
-    display: none;
-  }
-  .mode-kakikudashi .kakikudashi-text {
-    display: block;
-  }
+/* 句読点・括弧 */
+.kanbun-box .punct {
+  display: inline-flex;
+  align-items: center;
+  height: 1.55em;
+  line-height: 1;
+}
+
+/* --- モード切り替え --- */
+.kanbun-box.mode-hakubun .ruby,
+.kanbun-box.mode-hakubun .okuri,
+.kanbun-box.mode-hakubun .kaeri,
+.kanbun-box.mode-hakubun .ruby-l {
+  display: none;
+}
+.kanbun-box.mode-hakubun .char {
+  grid-template-rows: 1em;
+  grid-template-columns: 1em;
+}
+.kanbun-box.mode-hakubun .kanji {
+  grid-row: 1;
+  grid-column: 1;
+}
+.kanbun-box.mode-hakubun .punct {
+  height: 1em;
+}
+.kanbun-box.mode-hakubun .kundoku-text {
+  gap: 0.35em 0.9em;
+}
+
+.kanbun-box .kakikudashi-text {
+  display: none;
+  line-height: 2.2;
+}
+.kanbun-box.mode-kakikudashi .kundoku-text {
+  display: none;
+}
+.kanbun-box.mode-kakikudashi .kakikudashi-text {
+  display: block;
+}
