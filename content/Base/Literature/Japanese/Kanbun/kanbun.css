@@ -46,10 +46,10 @@
   height: 100%;
 }
 
-/* 1文字のグリッド枠 */
+/* 全文字で3列分の幅を均一に確保したい場合（任意） */
 .kanbun-box .char {
   display: inline-grid;
-  grid-template-rows: 0.55em 1em auto;
+  grid-template-rows: 0.55em 1em 0.55em; /* ← auto を 0.55em に固定 */
   grid-template-columns: minmax(1em, auto) auto;
   align-items: start;
   justify-items: center;
