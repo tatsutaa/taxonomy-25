@@ -151,7 +151,7 @@
 /* 白文モード時の句読点調整 */
 .kanbun-box.mode-hakubun .punct {
   height: 1em;
-  margin-top: -0.9em;
+  margin-top: -0.8em;
   margin-bottom: -0.9em;
 }
 
