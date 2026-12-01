@@ -72,8 +72,25 @@ export function HtmlViewer({ html }: { html: string }) {
       splitBlockIfOverflow(primaryBlock);
     };
 
-    const timer = setTimeout(layoutKanbun, 50);
-    window.addEventListener('resize', layoutKanbun);
+    // 初回実行（フォント読み込み完了後・描画直後に即座に実行してチラつきを防ぐ）
+    requestAnimationFrame(layoutKanbun);
+    if (document.fonts) {
+      document.fonts.ready.then(layoutKanbun);
+    }
+
+    // ★ スマホのスクロール（高さ変化）を無視し、「横幅」が変わった時だけ再計算する
+    let lastWidth = area.clientWidth;
+    let resizeTimer: ReturnType<typeof setTimeout>;
+
+    const observer = new ResizeObserver((entries) => {
+      const newWidth = Math.round(entries[0].contentRect.width);
+      if (newWidth !== lastWidth && newWidth > 0) {
+        lastWidth = newWidth;
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(layoutKanbun, 150);
+      }
+    });
+    observer.observe(area);
 
     // 3. モード切り替えボタン（訓読文・白文・書き下し文）の制御
     const buttons = container.querySelectorAll<HTMLButtonElement>('.controls button');
@@ -96,8 +113,8 @@ export function HtmlViewer({ html }: { html: string }) {
     buttons.forEach((btn) => btn.addEventListener('click', handleClick));
 
     return () => {
-      clearTimeout(timer);
-      window.removeEventListener('resize', layoutKanbun);
+      clearTimeout(resizeTimer);
+      observer.disconnect();
       buttons.forEach((btn) => btn.removeEventListener('click', handleClick));
     };
   }, [html]);
