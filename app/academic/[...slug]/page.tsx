@@ -12,7 +12,15 @@ export default async function ArticlePage({
 }) {
   const { slug } = await params;
 
-  if (!slug || slug.some((segment) => !/^[a-zA-Z0-9_-]+$/.test(segment))) {
+  if (
+    !slug ||
+    slug.some(
+      (segment) =>
+        segment === "." ||
+        segment === ".." ||
+        !/^[a-zA-Z0-9_.-]+$/.test(segment)
+    )
+  ) {
     notFound();
   }
 

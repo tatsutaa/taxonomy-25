@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>年表</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #ffffff;
+      color: #222222;
+      line-height: 1.35;
+      padding: 24px 12px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-align: center;
+      color: #111111;
+      margin-bottom: 24px;
+    }
+
+    .timeline {
+      border-top: 1px solid #999999;
+    }
+
+    .timeline-head {
+      display: grid;
+      grid-template-columns: 52px 34px 34px minmax(0, 1fr);
+      column-gap: 8px;
+    }
+
+    .timeline-head {
+      padding: 6px 0;
+      border-bottom: 1px solid #d4d4d4;
+      color: #666666;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .timeline-year-group {
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      column-gap: 8px;
+      border-bottom: 1px solid #d4d4d4;
+    }
+
+    .year-events {
+      min-width: 0;
+    }
+
+    .date-year {
+      padding-top: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #444444;
+      white-space: nowrap;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 34px 34px minmax(0, 1fr);
+      column-gap: 8px;
+      padding: 10px 0;
+    }
+
+    .timeline-item + .timeline-item {
+      border-top: 1px solid #eeeeee;
+    }
+
+    .date-month,
+    .date-day {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #444444;
+      white-space: nowrap;
+    }
+
+    .timeline-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #222222;
+      margin-bottom: 3px;
+    }
+
+    @media (max-width: 480px) {
+      .timeline-head {
+        grid-template-columns: 42px 28px 28px minmax(0, 1fr);
+        column-gap: 5px;
+      }
+
+      .timeline-year-group {
+        grid-template-columns: 42px minmax(0, 1fr);
+        column-gap: 5px;
+      }
+
+      .timeline-item {
+        grid-template-columns: 28px 28px minmax(0, 1fr);
+        column-gap: 5px;
+      }
+
+      .date-year,
+      .date-month,
+      .date-day {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>年表</h1>
+
+    <div class="timeline">
+      <div class="timeline-head" aria-hidden="true">
+        <span>年</span>
+        <span>月</span>
+        <span>日</span>
+        <span></span>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1815">1815</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">ウィーン会議</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1872">1872</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">日本で最初の鉄道開通</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1876">1876</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">ミドハト憲法</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">臥雲辰致がガラ紡発明</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1878">1878</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">大久保利通暗殺</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1880">1880</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">国会期成同盟結成</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">集会条例制定</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1881">1881</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">開拓使官有物払い下げ事件</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">明治十四年の政変</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">自由党結成</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">国会開設の勅諭</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">日本鉄道会社設立</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1882">1882</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">立憲改進党結成</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">福島事件</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">軍人勅諭</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">壬午軍乱</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">共同運輸会社設立</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1883">1883</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">鹿鳴館完成</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">大阪紡績会社開業</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1884">1884</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">秩父事件</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">華族令制定</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">甲申事変</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1885">1885</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">大阪事件</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">内閣制度創設</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">天津条約締結</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">日本郵船会社発足</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1886">1886</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">ノルマントン号事件</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1888">1888</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">枢密院設置</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1889">1889</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month">2</span><span class="date-day">11</span><h2 class="timeline-title">大日本帝国憲法発布</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1890">1890</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">教育勅語</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">外交戦略論</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1891">1891</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">大津事件</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1892">1892</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">鉄道敷設法制定</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1894">1894</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">甲午農民戦争勃発</h2></div>
+          <div class="timeline-item"><span class="date-month">7</span><span class="date-day">16</span><h2 class="timeline-title">日英通商航海条約締結</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">領事裁判権撤廃</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day">23</span><h2 class="timeline-title">朝鮮王宮占領事件</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1895">1895</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month">4</span><span class="date-day">17</span><h2 class="timeline-title">下関条約締結</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day">23</span><h2 class="timeline-title">三国干渉</h2></div>
+          <div class="timeline-item"><span class="date-month">5</span><span class="date-day">29</span><h2 class="timeline-title">台湾征服戦争開戦</h2></div>
+          <div class="timeline-item"><span class="date-month">11</span><span class="date-day">18</span><h2 class="timeline-title">台湾征服戦争終戦</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1896">1896</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">航海奨励法制定</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">造船奨励法制定</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1897">1897</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">大韓帝国に改称</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">豊田佐吉が国産力織機発明</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">金本位制確立</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1898">1898</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">ファショダ事件</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">憲政党結成</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">戊戌の変法</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">戊戌の政変</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1899">1899</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">文官任用令改正</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">『日本之下層社会』</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1900">1900</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">軍部大臣現役武官制制定</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">治安警察法制定</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">立憲政友会結成</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">義和団戦争開戦</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1901">1901</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">北京議定書（辛丑条約）締結</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">官営八幡製鉄所開業</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">社会民主党結成</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1902">1902</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">第一次日英同盟</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1903">1903</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">『職工事情』</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1904">1904</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">英仏協商</h2></div>
+          <div class="timeline-item"><span class="date-month">2</span><span class="date-day"></span><h2 class="timeline-title">日露戦争開戦</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1905">1905</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">第二次日英同盟</h2></div>
+          <div class="timeline-item"><span class="date-month">1</span><span class="date-day"></span><h2 class="timeline-title">血の日曜日事件</h2></div>
+          <div class="timeline-item"><span class="date-month">7</span><span class="date-day"></span><h2 class="timeline-title">桂・タフト協定</h2></div>
+          <div class="timeline-item"><span class="date-month">9</span><span class="date-day"></span><h2 class="timeline-title">ポーツマス条約締結</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">日比谷焼き打ち事件</h2></div>
+          <div class="timeline-item"><span class="date-month">11</span><span class="date-day"></span><h2 class="timeline-title">第二次日韓協約締結</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">統監府設置</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1906">1906</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month">3</span><span class="date-day"></span><h2 class="timeline-title">鉄道国有法制定</h2></div>
+          <div class="timeline-item"><span class="date-month">9</span><span class="date-day"></span><h2 class="timeline-title">関東都督府設置</h2></div>
+          <div class="timeline-item"><span class="date-month">11</span><span class="date-day"></span><h2 class="timeline-title">南満洲鉄道株式会社設立</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1907">1907</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">ハーグ密使事件</h2></div>
+          <div class="timeline-item"><span class="date-month">7</span><span class="date-day"></span><h2 class="timeline-title">第三次日韓協約締結</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1908">1908</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">戊申詔書発布</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">青年トルコ人革命</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1909">1909</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">伊藤博文暗殺</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1910">1910</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">韓国併合条約締結</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">朝鮮総督府設置</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">大逆事件</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1911">1911</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">関税自主権回復</h2></div>
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">工場法制定</h2></div>
+        </div>
+      </div>
+      <div class="timeline-year-group">
+        <time class="date-year" datetime="1940">1940</time>
+        <div class="year-events">
+          <div class="timeline-item"><span class="date-month"></span><span class="date-day"></span><h2 class="timeline-title">大政翼賛会結成</h2></div>
+        </div>
+    </div>
+  </main>
+</body>
+</html>
