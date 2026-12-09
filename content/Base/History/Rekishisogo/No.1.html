@@ -5,26 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>年表</title>
   <style>
-    * {
+    .container,
+    .container * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    body {
+    .container {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: #ffffff;
       color: #222222;
       line-height: 1.35;
       padding: 24px 12px;
-    }
-
-    .container {
       max-width: 980px;
       margin: 0 auto;
     }
 
-    h1 {
+    .container h1 {
       font-size: 1.5rem;
       font-weight: 700;
       text-align: center;
@@ -32,17 +30,17 @@
       margin-bottom: 24px;
     }
 
-    .timeline {
+    .container .timeline {
       border-top: 1px solid #999999;
     }
 
-    .timeline-head {
+    .container .timeline-head {
       display: grid;
       grid-template-columns: 52px 34px 34px minmax(0, 1fr);
       column-gap: 8px;
     }
 
-    .timeline-head {
+    .container .timeline-head {
       padding: 6px 0;
       border-bottom: 1px solid #d4d4d4;
       color: #666666;
@@ -50,18 +48,18 @@
       font-weight: 600;
     }
 
-    .timeline-year-group {
+    .container .timeline-year-group {
       display: grid;
       grid-template-columns: 52px minmax(0, 1fr);
       column-gap: 8px;
       border-bottom: 1px solid #d4d4d4;
     }
 
-    .year-events {
+    .container .year-events {
       min-width: 0;
     }
 
-    .date-year {
+    .container .date-year {
       padding-top: 10px;
       font-size: 0.85rem;
       font-weight: 700;
@@ -69,26 +67,26 @@
       white-space: nowrap;
     }
 
-    .timeline-item {
+    .container .timeline-item {
       display: grid;
       grid-template-columns: 34px 34px minmax(0, 1fr);
       column-gap: 8px;
       padding: 10px 0;
     }
 
-    .timeline-item + .timeline-item {
+    .container .timeline-item + .timeline-item {
       border-top: 1px solid #eeeeee;
     }
 
-    .date-month,
-    .date-day {
+    .container .date-month,
+    .container .date-day {
       font-size: 0.85rem;
       font-weight: 700;
       color: #444444;
       white-space: nowrap;
     }
 
-    .timeline-title {
+    .container .timeline-title {
       font-size: 0.95rem;
       font-weight: 700;
       color: #222222;
@@ -96,25 +94,60 @@
     }
 
     @media (max-width: 480px) {
-      .timeline-head {
+      .container .timeline-head {
         grid-template-columns: 42px 28px 28px minmax(0, 1fr);
         column-gap: 5px;
       }
 
-      .timeline-year-group {
+      .container .timeline-year-group {
         grid-template-columns: 42px minmax(0, 1fr);
         column-gap: 5px;
       }
 
-      .timeline-item {
+      .container .timeline-item {
         grid-template-columns: 28px 28px minmax(0, 1fr);
         column-gap: 5px;
       }
 
-      .date-year,
-      .date-month,
-      .date-day {
+      .container .date-year,
+      .container .date-month,
+      .container .date-day {
         font-size: 0.8rem;
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .container {
+        background-color: #0a0a0a;
+        color: #ededed;
+      }
+
+      .container h1,
+      .container .timeline-title {
+        color: #f5f5f5;
+      }
+
+      .container .timeline {
+        border-color: #555555;
+      }
+
+      .container .timeline-head {
+        border-color: #444444;
+        color: #a3a3a3;
+      }
+
+      .container .timeline-year-group {
+        border-color: #444444;
+      }
+
+      .container .timeline-item + .timeline-item {
+        border-color: #333333;
+      }
+
+      .container .date-year,
+      .container .date-month,
+      .container .date-day {
+        color: #d4d4d4;
       }
     }
   </style>
