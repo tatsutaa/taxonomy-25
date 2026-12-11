@@ -8,6 +8,8 @@ import {
   ARTICLE_TITLE_ZH,
   ARTICLE_TITLE_ES,
   ARTICLE_TITLE_YUE,
+  ARTICLE_TITLE_RU,
+  ARTICLE_TITLE_FR,
   CATEGORY_LABELS,
   CATEGORY_LABELS_MULTI,
   CATEGORY_LABELS_JA,
@@ -16,6 +18,10 @@ import {
   CATEGORY_LABELS_YUE,
   CATEGORY_LABELS_HI,
   CATEGORY_LABELS_AR,
+  CATEGORY_LABELS_BN,
+  CATEGORY_LABELS_PT,
+  CATEGORY_LABELS_RU,
+  CATEGORY_LABELS_FR,
 } from "./categories";
 
 export type TreeNode = {
@@ -84,12 +90,18 @@ function TreeList({
     if (language === "zh") return ARTICLE_TITLE_ZH[title] || title;
     if (language === "es") return ARTICLE_TITLE_ES[title] || title;
     if (language === "yue") return ARTICLE_TITLE_YUE[title] || title;
+    if (language === "ru") return ARTICLE_TITLE_RU[title] || title;
+    if (language === "fr") return ARTICLE_TITLE_FR[title] || title;
     return title;
   };
   const folderLabel = (name: string, displayName: string) =>
     CATEGORY_LABELS_MULTI[language]?.[name]
     || (language === "hi" ? CATEGORY_LABELS_HI[name] : undefined)
     || (language === "ar" ? CATEGORY_LABELS_AR[name] : undefined)
+    || (language === "bn" ? CATEGORY_LABELS_BN[name] : undefined)
+    || (language === "pt" ? CATEGORY_LABELS_PT[name] : undefined)
+    || (language === "ru" ? CATEGORY_LABELS_RU[name] : undefined)
+    || (language === "fr" ? CATEGORY_LABELS_FR[name] : undefined)
     || CATEGORY_LABELS[name]
     || displayName;
   return (
@@ -290,11 +302,19 @@ export function AcademicArticleNav({
           ? (ARTICLE_TITLE_ES[pageTitle] || pageTitle)
           : language === "yue"
             ? (ARTICLE_TITLE_YUE[pageTitle] || pageTitle)
-            : pageTitle;
+            : language === "ru"
+              ? (ARTICLE_TITLE_RU[pageTitle] || pageTitle)
+              : language === "fr"
+                ? (ARTICLE_TITLE_FR[pageTitle] || pageTitle)
+                : pageTitle;
   const folderLabel = (folder: string) =>
     CATEGORY_LABELS_MULTI[language]?.[folder]
     || (language === "hi" ? CATEGORY_LABELS_HI[folder] : undefined)
     || (language === "ar" ? CATEGORY_LABELS_AR[folder] : undefined)
+    || (language === "bn" ? CATEGORY_LABELS_BN[folder] : undefined)
+    || (language === "pt" ? CATEGORY_LABELS_PT[folder] : undefined)
+    || (language === "ru" ? CATEGORY_LABELS_RU[folder] : undefined)
+    || (language === "fr" ? CATEGORY_LABELS_FR[folder] : undefined)
     || CATEGORY_LABELS[folder]
     || folder;
 
