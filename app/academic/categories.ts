@@ -38,3 +38,65 @@ export const CATEGORY_LABELS: Record<string, string> = {
     "Mathematical-Statistics": "数理統計学",
     "Mathematical-Logic": "数理論理学"
 };
+
+export const CATEGORY_LABELS_EN: Record<string, string> = {
+    Base: "Basics",
+    Aesthetics: "Aesthetics",
+    Agriculture: "Agriculture",
+    Anthropology: "Anthropology",
+    Arts: "Arts",
+    Astronomy: "Astronomy",
+    Biology: "Biology",
+    Chemistry: "Chemistry",
+    Computing: "Computing",
+    Economics: "Economics",
+    Engineering: "Engineering",
+    Ethics: "Ethics",
+    Geology: "Geology",
+    History: "History",
+    Law: "Law",
+    Linguistics: "Linguistics",
+    Literature: "Literature",
+    Logic: "Logic",
+    "Formal-Logic": "Formal Logic",
+    "Classical-Logic": "Classical Logic",
+    "Non-Classical-Logic": "Non-Classical Logic",
+    "Infomal-Logic": "Informal Logic",
+    Mathematics: "Mathematics",
+    Medicine: "Medicine",
+    Philosophy: "Philosophy",
+    Physics: "Physics",
+    Politics: "Politics",
+    Psychology: "Psychology",
+    Sociology: "Sociology",
+    Statistics: "Statistics",
+    "Descriptive-Statistics": "Descriptive Statistics",
+    "Inferential-Statistics": "Inferential Statistics",
+    Collaboration: "Collaboration",
+    "Learn-Math-From-Scratch": "Learn Math From Scratch",
+    "Bayesian-Statistics": "Bayesian Statistics",
+    "Mathematical-Statistics": "Mathematical Statistics",
+    "Mathematical-Logic": "Mathematical Logic"
+};
+
+export const CATEGORY_LABELS_ZH: Record<string, string> = {
+    Base: "基础", Aesthetics: "美学", Agriculture: "农业", Anthropology: "人类学",
+    Arts: "艺术学", Astronomy: "天文学", Biology: "生物学", Chemistry: "化学",
+    Computing: "计算机科学", Economics: "经济学", Engineering: "工程学", Ethics: "伦理学",
+    Geology: "地质学", History: "历史学", Law: "法学", Linguistics: "语言学",
+    Literature: "文学", Logic: "逻辑学", Mathematics: "数学", Medicine: "医学",
+    Philosophy: "哲学", Physics: "物理学", Politics: "政治学", Psychology: "心理学",
+    Sociology: "社会学", Statistics: "统计学", Collaboration: "合作",
+};
+
+export const CATEGORY_LABELS_ES: Record<string, string> = {
+    Base: "Fundamentos", Aesthetics: "Estética", Agriculture: "Agricultura",
+    Anthropology: "Antropología", Arts: "Artes", Astronomy: "Astronomía",
+    Biology: "Biología", Chemistry: "Química", Computing: "Informática",
+    Economics: "Economía", Engineering: "Ingeniería", Ethics: "Ética",
+    Geology: "Geología", History: "Historia", Law: "Derecho", Linguistics: "Lingüística",
+    Literature: "Literatura", Logic: "Lógica", Mathematics: "Matemáticas",
+    Medicine: "Medicina", Philosophy: "Filosofía", Physics: "Física",
+    Politics: "Política", Psychology: "Psicología", Sociology: "Sociología",
+    Statistics: "Estadística", Collaboration: "Colaboración",
+};

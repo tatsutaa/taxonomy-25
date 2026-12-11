@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { AcademicExplorer, TreeNode } from "./AcademicExplorer";
+import { AcademicArchiveHeader, AcademicExplorer, TreeNode } from "./AcademicExplorer";
 import { CATEGORY_LABELS } from "./categories"; // ← これを追加
 
 // ※ 元々ここに書いてあった export const CATEGORY_LABELS = { ... }; は削除してください
@@ -66,9 +66,7 @@ export default function ArticlesListPage() {
 
   if (!fs.existsSync(contentDir)) {
     return (
-      <div className="mx-auto max-w-3xl px-6 py-16 text-center text-slate-500">
-        記事フォルダが見つかりませんでした。
-      </div>
+      <AcademicArchiveHeader totalArticles={0} />
     );
   }
 
@@ -78,23 +76,7 @@ export default function ArticlesListPage() {
   return (
     <main className="min-h-screen bg-slate-50/50 dark:bg-slate-950 py-12 px-4 sm:px-6">
       <div className="mx-auto max-w-3xl">
-        {/* ヘッダーセクション */}
-        <header className="mb-8 border-b border-slate-200 dark:border-slate-800 pb-6">
-          <div className="flex items-center justify-between">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
-              Academic Archive
-            </p>
-            <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-              全 {totalArticles} 記事
-            </span>
-          </div>
-          <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-            学術記事・ノート一覧
-          </h1>
-          <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-            カテゴリフォルダをクリックすると下位の記事やサブフォルダが展開されます。
-          </p>
-        </header>
+        <AcademicArchiveHeader totalArticles={totalArticles} />
 
         {/* 検索バー＆ツリー目次 */}
         {tree.length === 0 ? (

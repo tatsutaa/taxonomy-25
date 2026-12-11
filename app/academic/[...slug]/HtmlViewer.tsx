@@ -2,9 +2,11 @@
 
 import { useEffect, useRef } from 'react';
 import renderMathInElement from '../../katex/contrib/auto-render';
+import { useLanguage } from '../../language';
 
 export function HtmlViewer({ html }: { html: string }) {
   const ref = useRef<HTMLDivElement>(null);
+  const { language } = useLanguage();
 
   useEffect(() => {
     const container = ref.current;
@@ -145,6 +147,18 @@ export function HtmlViewer({ html }: { html: string }) {
 
     // 3. モード切り替えボタン（訓読文・白文・書き下し文）の制御
     const buttons = container.querySelectorAll<HTMLButtonElement>('.controls button');
+    buttons.forEach((button) => {
+      const mode = button.dataset.mode;
+      if (language === 'en') {
+        if (mode === 'kundoku') button.textContent = 'Reading';
+        if (mode === 'hakubun') button.textContent = 'Original';
+        if (mode === 'kakikudashi') button.textContent = 'Modern Japanese';
+      } else {
+        if (mode === 'kundoku') button.textContent = '訓読文';
+        if (mode === 'hakubun') button.textContent = '白文';
+        if (mode === 'kakikudashi') button.textContent = '書き下し文';
+      }
+    });
     const handleClick = (e: Event) => {
       const target = e.currentTarget as HTMLButtonElement;
       const mode = target.id.replace('btn-', '');
@@ -167,7 +181,7 @@ export function HtmlViewer({ html }: { html: string }) {
       observer.disconnect();
       buttons.forEach((btn) => btn.removeEventListener('click', handleClick));
     };
-  }, [html]);
+  }, [html, language]);
 
   return <div ref={ref} dangerouslySetInnerHTML={{ __html: html }} />;
 }

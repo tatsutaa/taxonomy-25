@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useLanguage } from "../language";
 
 type Article = {
 	title: string;
@@ -22,6 +23,7 @@ type NewsSource = {
 type CountryOption = { code: string; name: string };
 
 export default function Page() {
+	const { t, language } = useLanguage();
 	const [country, setCountry] = useState("us");
 	const [countries, setCountries] = useState<CountryOption[]>([]);
 	const [sources, setSources] = useState<NewsSource[]>([]);
@@ -40,7 +42,7 @@ export default function Page() {
 				});
 				const data = await response.json();
 				if (!response.ok) {
-					throw new Error(data.error ?? "ニュース配信元を取得できませんでした。");
+					throw new Error(data.error ?? t("newsSourceError"));
 				}
 				const loadedSources = Array.isArray(data.sources) ? data.sources : [];
 				const loadedCountries = Array.isArray(data.countries) ? data.countries : [];
@@ -79,7 +81,7 @@ export default function Page() {
 				});
 				const data = await response.json();
 				if (!response.ok) {
-					throw new Error(data.error ?? "ニュースを取得できませんでした。");
+					throw new Error(data.error ?? t("newsFetchError"));
 				}
 				setArticles(Array.isArray(data.articles) ? data.articles : []);
 			} catch (err) {
@@ -99,12 +101,12 @@ export default function Page() {
 
 	return (
 		<main style={{ maxWidth: 960, margin: "40px auto", padding: 20 }}>
-			<h1>世界のニュース</h1>
+			<h1>{t("newsTitle")}</h1>
 			{loadingSources ? (
-				<p>配信元一覧を読み込み中…</p>
+				<p>{t("newsSourcesLoading")}</p>
 			) : (
 				<>
-					<label htmlFor="country">国で絞り込む：</label>{" "}
+					<label htmlFor="country">{t("newsCountryFilter")}</label>{" "}
 					<select
 						id="country"
 						value={country}
@@ -118,7 +120,7 @@ export default function Page() {
 					</select>
 					{countrySources.length ? (
 						<details style={{ marginTop: 16 }}>
-							<summary>登録配信元 ({countrySources.length})</summary>
+							<summary>{t("newsSourcesRegistered")} ({countrySources.length})</summary>
 							<ul style={{ columns: 2, paddingLeft: 20 }}>
 								{countrySources.map((source) => (
 									<li key={source.id}>
@@ -130,19 +132,19 @@ export default function Page() {
 							</ul>
 						</details>
 					) : (
-						<p style={{ marginTop: 16 }}>この国の記事はGoogle News RSSから取得します。</p>
+						<p style={{ marginTop: 16 }}>{t("newsCountryGoogleNews")}</p>
 					)}
 				</>
 			)}
 
-			{loadingArticles && <p>ニュースを読み込み中…</p>}
+			{loadingArticles && <p>{t("newsLoading")}</p>}
 			{error && <p role="alert">{error}</p>}
 			{!loadingArticles && !error && articles.length === 0 && (
-				<p>ニュースがありません。</p>
+				<p>{t("newsNone")}</p>
 			)}
 
 			<section
-				aria-label="ニュース一覧"
+				aria-label={t("newsListLabel")}
 				style={{ display: "grid", gap: 20, marginTop: 24 }}
 			>
 				{articles.map((article, index) => (
@@ -164,17 +166,17 @@ export default function Page() {
 							{[
 								article.source?.name,
 								article.publishedAt &&
-									new Date(article.publishedAt).toLocaleDateString("ja-JP"),
+									new Date(article.publishedAt).toLocaleDateString(language === "ja" ? "ja-JP" : "en-US"),
 							]
 								.filter(Boolean)
 								.join(" · ")}
 							{article.source?.url && (
 								<a href={article.source.url} target="_blank" rel="noreferrer">
-									配信元サイト
+									{t("newsSourceSite")}
 								</a>
 							)}
 							<a href={article.url} target="_blank" rel="noreferrer">
-								記事を読む ↗
+								{t("newsReadArticle")}
 							</a>
 						</small>
 					</article>

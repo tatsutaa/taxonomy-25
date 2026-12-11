@@ -2,6 +2,8 @@
 
 import { useState, useMemo } from "react";
 import Link from "next/link";
+import { useLanguage } from "../language";
+import { CATEGORY_LABELS, CATEGORY_LABELS_EN, CATEGORY_LABELS_ES, CATEGORY_LABELS_ZH } from "./categories";
 
 export type TreeNode = {
   name: string;
@@ -62,6 +64,7 @@ function TreeList({
   depth?: number;
   isSearching?: boolean;
 }) {
+  const { t, language } = useLanguage();
   return (
     <ul
       className={
@@ -92,9 +95,17 @@ function TreeList({
                       d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"
                     />
                   </svg>
-                  <span>{node.displayName}</span>
+                  <span>
+                    {language === "en"
+                      ? (CATEGORY_LABELS_EN[node.name] || node.displayName)
+                      : language === "zh"
+                        ? (CATEGORY_LABELS_ZH[node.name] || node.displayName)
+                        : language === "es"
+                          ? (CATEGORY_LABELS_ES[node.name] || node.displayName)
+                          : node.displayName}
+                  </span>
                   <span className="ml-1 inline-flex items-center rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 text-xs font-medium text-slate-600 dark:text-slate-300">
-                    {node.articleCount}件
+                    {node.articleCount}{t("articleItemUnit")}
                   </span>
                 </span>
 
@@ -145,7 +156,7 @@ function TreeList({
                 <span>{node.title}</span>
               </span>
               <span className="text-xs text-slate-400 opacity-0 group-hover/link:opacity-100 transition-opacity">
-                読む →
+                {t("academicRead")}
               </span>
             </Link>
           )}
@@ -157,6 +168,7 @@ function TreeList({
 
 export function AcademicExplorer({ initialTree }: { initialTree: TreeNode[] }) {
   const [query, setQuery] = useState("");
+  const { t } = useLanguage();
 
   const filteredTree = useMemo(
     () => filterTree(initialTree, query),
@@ -185,14 +197,14 @@ export function AcademicExplorer({ initialTree }: { initialTree: TreeNode[] }) {
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="タイトルやカテゴリ名で記事を検索..."
+          placeholder={t("academicSearchPlaceholder")}
           className="w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-2.5 pl-10 pr-10 text-sm text-slate-900 dark:text-slate-100 placeholder-slate-400 shadow-xs focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
         />
         {query && (
           <button
             type="button"
             onClick={() => setQuery("")}
-            aria-label="検索をクリア"
+            aria-label={t("academicSearchClear")}
             className="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
           >
             ✕
@@ -202,12 +214,93 @@ export function AcademicExplorer({ initialTree }: { initialTree: TreeNode[] }) {
 
       {filteredTree.length === 0 ? (
         <div className="rounded-xl border border-dashed border-slate-300 dark:border-slate-700 p-12 text-center text-sm text-slate-500">
-          「{query}」に一致する記事は見つかりませんでした。
+          {t("academicSearchNoResult", { query })}
         </div>
       ) : (
         <TreeList nodes={filteredTree} isSearching={query.trim().length > 0} />
       )}
     </div>
+  );
+}
+
+export function AcademicArchiveHeader({ totalArticles }: { totalArticles: number }) {
+  const { t } = useLanguage();
+
+  return (
+    <header className="mb-8 border-b border-slate-200 dark:border-slate-800 pb-6">
+      <div className="flex items-center justify-between">
+        <p className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
+          {t("academicArchive")}
+        </p>
+        <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+          {t("academicArticleCount", { count: totalArticles })}
+        </span>
+      </div>
+      <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+        {t("academicTitle")}
+      </h1>
+      <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
+        {t("academicDescription")}
+      </p>
+    </header>
+  );
+}
+
+export function AcademicArticleNav({
+  folderSegments,
+  pageTitle,
+}: {
+  folderSegments: string[];
+  pageTitle: string;
+}) {
+  const { t, language } = useLanguage();
+  const folderLabel = (folder: string) =>
+    language === "en"
+      ? CATEGORY_LABELS_EN[folder] || folder
+      : language === "zh"
+        ? CATEGORY_LABELS_ZH[folder] || folder
+        : language === "es"
+          ? CATEGORY_LABELS_ES[folder] || folder
+          : CATEGORY_LABELS[folder] || folder;
+
+  return (
+    <nav
+      aria-label={t("articleBreadcrumb")}
+      className="border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xs sticky top-0 z-10"
+    >
+      <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
+        <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+          <li>
+            <Link
+              href="/academic"
+              className="font-medium text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+            >
+              {t("articleList")}
+            </Link>
+          </li>
+          {folderSegments.map((folder, index) => (
+            <li key={index} className="flex items-center gap-1.5">
+              <span className="text-slate-300 dark:text-slate-600">/</span>
+              <span className="font-medium text-slate-600 dark:text-slate-300">
+                {folderLabel(folder)}
+              </span>
+            </li>
+          ))}
+          <li className="flex items-center gap-1.5">
+            <span className="text-slate-300 dark:text-slate-600">/</span>
+            <span className="font-semibold text-slate-900 dark:text-white truncate max-w-[200px] sm:max-w-xs">
+              {pageTitle}
+            </span>
+          </li>
+        </ol>
+        <Link
+          href="/academic"
+          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 shadow-2xs hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors"
+        >
+          {t("backToArticleList")}
+        </Link>
+      </div>
+    </nav>
   );
 }
 
