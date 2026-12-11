@@ -3,7 +3,20 @@
 import { useState, useMemo } from "react";
 import Link from "next/link";
 import { useLanguage } from "../language";
-import { CATEGORY_LABELS, CATEGORY_LABELS_EN, CATEGORY_LABELS_ES, CATEGORY_LABELS_ZH } from "./categories";
+import {
+  ARTICLE_TITLE_JA,
+  ARTICLE_TITLE_ZH,
+  ARTICLE_TITLE_ES,
+  ARTICLE_TITLE_YUE,
+  CATEGORY_LABELS,
+  CATEGORY_LABELS_MULTI,
+  CATEGORY_LABELS_JA,
+  CATEGORY_LABELS_ZH,
+  CATEGORY_LABELS_ES,
+  CATEGORY_LABELS_YUE,
+  CATEGORY_LABELS_HI,
+  CATEGORY_LABELS_AR,
+} from "./categories";
 
 export type TreeNode = {
   name: string;
@@ -65,6 +78,20 @@ function TreeList({
   isSearching?: boolean;
 }) {
   const { t, language } = useLanguage();
+  const articleTitle = (title?: string) => {
+    if (!title) return title;
+    if (language === "ja") return ARTICLE_TITLE_JA[title] || title;
+    if (language === "zh") return ARTICLE_TITLE_ZH[title] || title;
+    if (language === "es") return ARTICLE_TITLE_ES[title] || title;
+    if (language === "yue") return ARTICLE_TITLE_YUE[title] || title;
+    return title;
+  };
+  const folderLabel = (name: string, displayName: string) =>
+    CATEGORY_LABELS_MULTI[language]?.[name]
+    || (language === "hi" ? CATEGORY_LABELS_HI[name] : undefined)
+    || (language === "ar" ? CATEGORY_LABELS_AR[name] : undefined)
+    || CATEGORY_LABELS[name]
+    || displayName;
   return (
     <ul
       className={
@@ -95,17 +122,9 @@ function TreeList({
                       d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"
                     />
                   </svg>
-                  <span>
-                    {language === "en"
-                      ? (CATEGORY_LABELS_EN[node.name] || node.displayName)
-                      : language === "zh"
-                        ? (CATEGORY_LABELS_ZH[node.name] || node.displayName)
-                        : language === "es"
-                          ? (CATEGORY_LABELS_ES[node.name] || node.displayName)
-                          : node.displayName}
-                  </span>
+                  <span>{node.isDirectory ? folderLabel(node.name, node.displayName) : node.displayName}</span>
                   <span className="ml-1 inline-flex items-center rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 text-xs font-medium text-slate-600 dark:text-slate-300">
-                    {node.articleCount}{t("articleItemUnit")}
+                            {node.articleCount}{t("articleItemUnit")}
                   </span>
                 </span>
 
@@ -153,7 +172,7 @@ function TreeList({
                     d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
                   />
                 </svg>
-                <span>{node.title}</span>
+                <span>{articleTitle(node.title)}</span>
               </span>
               <span className="text-xs text-slate-400 opacity-0 group-hover/link:opacity-100 transition-opacity">
                 {t("academicRead")}
@@ -225,7 +244,6 @@ export function AcademicExplorer({ initialTree }: { initialTree: TreeNode[] }) {
 
 export function AcademicArchiveHeader({ totalArticles }: { totalArticles: number }) {
   const { t } = useLanguage();
-
   return (
     <header className="mb-8 border-b border-slate-200 dark:border-slate-800 pb-6">
       <div className="flex items-center justify-between">
@@ -246,6 +264,15 @@ export function AcademicArchiveHeader({ totalArticles }: { totalArticles: number
   );
 }
 
+export function AcademicEmptyState() {
+  const { t } = useLanguage();
+  return (
+    <div className="rounded-xl border border-dashed border-slate-300 dark:border-slate-700 p-12 text-center text-slate-500">
+      {t("academicNone")}
+    </div>
+  );
+}
+
 export function AcademicArticleNav({
   folderSegments,
   pageTitle,
@@ -254,14 +281,22 @@ export function AcademicArticleNav({
   pageTitle: string;
 }) {
   const { t, language } = useLanguage();
-  const folderLabel = (folder: string) =>
-    language === "en"
-      ? CATEGORY_LABELS_EN[folder] || folder
+  const localizedPageTitle =
+    language === "ja"
+      ? (ARTICLE_TITLE_JA[pageTitle] || pageTitle)
       : language === "zh"
-        ? CATEGORY_LABELS_ZH[folder] || folder
+        ? (ARTICLE_TITLE_ZH[pageTitle] || pageTitle)
         : language === "es"
-          ? CATEGORY_LABELS_ES[folder] || folder
-          : CATEGORY_LABELS[folder] || folder;
+          ? (ARTICLE_TITLE_ES[pageTitle] || pageTitle)
+          : language === "yue"
+            ? (ARTICLE_TITLE_YUE[pageTitle] || pageTitle)
+            : pageTitle;
+  const folderLabel = (folder: string) =>
+    CATEGORY_LABELS_MULTI[language]?.[folder]
+    || (language === "hi" ? CATEGORY_LABELS_HI[folder] : undefined)
+    || (language === "ar" ? CATEGORY_LABELS_AR[folder] : undefined)
+    || CATEGORY_LABELS[folder]
+    || folder;
 
   return (
     <nav
@@ -289,7 +324,7 @@ export function AcademicArticleNav({
           <li className="flex items-center gap-1.5">
             <span className="text-slate-300 dark:text-slate-600">/</span>
             <span className="font-semibold text-slate-900 dark:text-white truncate max-w-[200px] sm:max-w-xs">
-              {pageTitle}
+              {localizedPageTitle}
             </span>
           </li>
         </ol>

@@ -69,7 +69,7 @@ export default async function ArticlePage({
   const bodyContent = bodyMatch ? bodyMatch[1] : rawHtml;
 
   return (
-    <div className="min-h-screen bg-slate-50/40 dark:bg-slate-950">
+    <div data-academic-page="true" className="min-h-screen bg-slate-50/40 dark:bg-slate-950">
       <AcademicArticleNav folderSegments={folderSegments} pageTitle={pageTitle} />
 
       {/* 記事本体 */}

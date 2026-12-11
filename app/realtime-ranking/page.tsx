@@ -43,9 +43,9 @@ export default function RealtimeRankingPage() {
   const sortedItems = [...items].sort((a, b) => b.score - a.score);
 
   return (
-    <div className="max-w-md mx-auto min-h-screen p-6 bg-gray-50 flex flex-col justify-center">
+    <div className="max-w-md w-full mx-auto min-h-screen p-3 sm:p-6 bg-gray-50 flex flex-col justify-center">
       <div className="p-6 bg-white rounded-2xl shadow-xl border border-gray-100">
-        <h1 className="text-xl font-black text-gray-800 mb-2 text-center flex items-center justify-center gap-2">
+        <h1 className="break-words text-lg sm:text-xl font-black text-gray-800 mb-2 text-center flex items-center justify-center gap-2">
           {t("rankingTitle")}
         </h1>
         <p className="text-xs text-gray-400 mb-6 text-center">
@@ -60,8 +60,8 @@ export default function RealtimeRankingPage() {
               // Array indexes start at zero, so add one for the displayed rank.
               const rank = index + 1;
               return (
-                <div key={item.id} className="flex items-center justify-between p-3 bg-gray-50 rounded-xl border border-gray-100 animate-fade-in">
-                  <div className="flex items-center gap-3">
+                <div key={item.id} className="flex min-w-0 items-center justify-between gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 animate-fade-in">
+                  <div className="flex min-w-0 items-center gap-3">
                     <span className={`font-black text-xs w-5 h-5 flex items-center justify-center rounded-full ${
                       rank === 1 ? "bg-amber-400 text-white" :
                       rank === 2 ? "bg-gray-300 text-gray-700" :
@@ -69,7 +69,7 @@ export default function RealtimeRankingPage() {
                     }`}>
                       {rank}
                     </span>
-                    <span className="font-bold text-gray-700 text-sm">{item.name}</span>
+                    <span className="min-w-0 break-words font-bold text-gray-700 text-sm">{item.name}</span>
                   </div>
                   <div className="text-right">
                     <span className="text-sm font-black text-red-500">{item.score} {t("points")}</span>

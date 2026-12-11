@@ -4,19 +4,19 @@ import React from "react";
 import { useLanguage } from "./language";
 
 export default function Home() {
-  const { t } = useLanguage();
+  const { t, s } = useLanguage();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 font-sans flex flex-col justify-center items-center p-4">
       {/* Main welcome panel */}
-      <main className="w-full max-w-xl bg-white/10 backdrop-blur-md rounded-3xl shadow-2xl border border-white/10 p-6 sm:p-8 text-center text-white">
+      <main className="w-full max-w-xl min-w-0 bg-white/10 backdrop-blur-md rounded-3xl shadow-2xl border border-white/10 p-4 sm:p-8 text-center text-white">
         
         {/* Exhibition title and introduction */}
         <div className="mb-8 animate-fade-in">
-          <h1 className="mt-3 text-3xl sm:text-4xl font-black tracking-tight bg-gradient-to-r from-amber-200 via-orange-300 to-amber-200 bg-clip-text text-transparent">
+          <h1 className="home-title mt-3 max-w-full break-words px-1 py-1 text-2xl leading-[1.35] sm:text-4xl sm:leading-[1.35] font-black tracking-normal bg-gradient-to-r from-amber-200 via-orange-300 to-amber-200 bg-clip-text text-transparent">
             {t("siteTitle")}
           </h1>
-          <p className="mt-2 text-xs text-slate-300 font-medium">
+          <p className="mt-0.5 text-xs text-slate-300 font-medium">
             {t("homeIntro")}
           </p>
         </div>
@@ -38,7 +38,7 @@ export default function Home() {
                   <span className="font-extrabold text-sm sm:text-base tracking-wide">{t("newsLink")}</span>
                   <p className="text-[10px] text-cyan-200/90 font-medium mt-0.5">{t("newsLinkDescription")}</p>
                 </div>
-                <span className="text-xs bg-white/20 px-2.5 py-1 rounded-full font-bold group-hover:bg-white/30 transition-colors">NEWS ➔</span>
+                <span className="text-xs bg-white/20 px-2.5 py-1 rounded-full font-bold group-hover:bg-white/30 transition-colors">NEWS {s("arrowRight")}</span>
               </a>
 
               <a
@@ -50,7 +50,7 @@ export default function Home() {
                   <span className="font-extrabold text-sm sm:text-base tracking-wide">{t("academicLink")}</span>
                   <p className="text-[10px] text-purple-200/90 font-medium mt-0.5">{t("academicLinkDescription")}</p>
                 </div>
-                <span className="text-xs bg-white/20 px-2.5 py-1 rounded-full font-bold group-hover:bg-white/30 transition-colors">ACADEMIC ➔</span>
+                <span className="text-xs bg-white/20 px-2.5 py-1 rounded-full font-bold group-hover:bg-white/30 transition-colors">ACADEMIC {s("arrowRight")}</span>
               </a>
             </div>
           </section>
@@ -70,7 +70,7 @@ export default function Home() {
                   <span className="font-bold text-sm tracking-wide">{t("ticketLink")}</span>
                   <p className="text-[10px] text-blue-200/80 font-medium mt-0.5">{t("ticketLinkDescription")}</p>
                 </div>
-                <span className="text-xs bg-white/10 px-2 py-1 rounded-full font-bold group-hover:bg-white/20 transition-colors">GO ➔</span>
+                <span className="text-xs bg-white/10 px-2 py-1 rounded-full font-bold group-hover:bg-white/20 transition-colors">GO {s("arrowRight")}</span>
               </a>
 
               <a
@@ -82,7 +82,7 @@ export default function Home() {
                   <span className="font-bold text-sm tracking-wide">{t("playLink")}</span>
                   <p className="text-[10px] text-emerald-200/80 font-medium mt-0.5">{t("playLinkDescription")}</p>
                 </div>
-                <span className="text-xs bg-white/10 px-2 py-1 rounded-full font-bold group-hover:bg-white/20 transition-colors">PLAY ➔</span>
+                <span className="text-xs bg-white/10 px-2 py-1 rounded-full font-bold group-hover:bg-white/20 transition-colors">PLAY {s("arrowRight")}</span>
               </a>
 
               <a
@@ -94,7 +94,7 @@ export default function Home() {
                   <span className="font-bold text-sm tracking-wide">{t("rankingLink")}</span>
                   <p className="text-[10px] text-amber-200/80 font-medium mt-0.5">{t("rankingLinkDescription")}</p>
                 </div>
-                <span className="text-xs bg-white/10 px-2 py-1 rounded-full font-bold group-hover:bg-white/20 transition-colors">RANK ➔</span>
+                <span className="text-xs bg-white/10 px-2 py-1 rounded-full font-bold group-hover:bg-white/20 transition-colors">RANK {s("arrowRight")}</span>
               </a>
 
               <a

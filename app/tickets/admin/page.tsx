@@ -10,7 +10,7 @@ import type { MessageKey } from "../../language";
 const ADMIN_UID = process.env.NEXT_PUBLIC_ADMIN_UID;
 
 export default function AdminTicketPage() {
-  const { t } = useLanguage();
+  const { t, s } = useLanguage();
   const [issuedTickets, setIssuedTickets] = useState<number[]>([]); 
   const [calledNumbers, setCalledNumbers] = useState<number[]>([]); 
   const [cancelledNumbers, setCancelledNumbers] = useState<number[]>([]); 
@@ -189,7 +189,7 @@ export default function AdminTicketPage() {
   }
 
   return (
-    <div className="max-w-md mx-auto min-h-screen p-4 bg-red-50/30 flex flex-col gap-4">
+    <div className="max-w-md w-full mx-auto min-h-screen p-2 sm:p-4 bg-red-50/30 flex flex-col gap-4">
       <div className="p-5 bg-white rounded-2xl shadow-xl border border-red-100">
         <div className="flex justify-between mb-4">
           <span className="text-xs bg-gray-100 px-2 py-1 rounded text-gray-500 font-bold">{t("adminBoard")}</span>
@@ -221,7 +221,7 @@ export default function AdminTicketPage() {
         </div>
 
         <div className="bg-gray-900 p-4 rounded-2xl mb-6">
-          <div className="bg-black text-right text-green-400 font-mono text-3xl p-3 rounded-lg mb-4 h-14 flex items-center justify-end">{calculatorInput || "0"}<span className="text-sm text-gray-500 ml-1">番</span></div>
+          <div className="bg-black text-right text-green-400 font-mono text-3xl p-3 rounded-lg mb-4 h-14 flex items-center justify-end">{calculatorInput || "0"}<span className="text-sm text-gray-500 ml-1">{s("numberSuffix")}</span></div>
           <div className="grid grid-cols-3 gap-2 mb-2">
             {["1","2","3","4","5","6","7","8","9"].map(n => <button key={n} onClick={() => setCalculatorInput(p => p + n)} className="py-3 bg-gray-800 text-white font-black text-xl rounded-xl">{n}</button>)}
             <button onClick={() => setCalculatorInput("")} className="py-3 bg-gray-600 text-white font-black text-xl rounded-xl">C</button>
@@ -239,9 +239,9 @@ export default function AdminTicketPage() {
               issuedTickets.map((num) => {
                 const isCalled = calledNumbers.includes(num);
                 return (
-                  <div key={num} className={`flex items-center justify-between p-2 rounded-xl border text-xs ${isCalled ? "bg-green-50 border-green-200" : "bg-gray-50 border-gray-150"}`}>
-                    <span className="font-black text-gray-700 w-16">{t("ticketNumber", { num })} {isCalled && "📢"}</span>
-                    <div className="flex gap-1">
+                  <div key={num} className={`flex flex-wrap items-center justify-between gap-2 p-2 rounded-xl border text-xs ${isCalled ? "bg-green-50 border-green-200" : "bg-gray-50 border-gray-150"}`}>
+                    <span className="min-w-16 break-words font-black text-gray-700">{t("ticketNumber", { num })} {isCalled && "📢"}</span>
+                    <div className="flex flex-wrap gap-1">
                       <button onClick={() => executeCall(num)} className={`px-2 py-1 rounded font-bold text-[10px] ${isCalled ? "bg-green-600 text-white" : "bg-white border text-green-600"}`}>{t("call")}</button>
                       <button onClick={() => executeUndoCall(num)} disabled={!isCalled} className="px-2 py-1 bg-white border text-red-500 disabled:opacity-30 rounded font-bold text-[10px]">{t("undoCall")}</button>
                       <button onClick={() => executeUndoIssue(num)} disabled={isCalled} className="px-2 py-1 bg-white border text-orange-600 disabled:opacity-30 rounded font-bold text-[10px]">{t("undoIssue")}</button>

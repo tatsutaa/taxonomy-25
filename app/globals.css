@@ -27,5 +27,117 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family:
+    var(--font-geist-sans),
+    "Noto Sans Devanagari",
+    "Noto Sans Bengali",
+    "Noto Sans Gujarati",
+    "Noto Sans Gurmukhi",
+    "Noto Sans Kannada",
+    "Noto Sans Tamil",
+    "Noto Sans Telugu",
+    "Nirmala UI",
+    "Arial Unicode MS",
+    Arial,
+    sans-serif;
 }
+
+[lang="hi"],
+[lang="mr"],
+[lang="ne"],
+[lang="mai"],
+[lang="bho"],
+[lang="doi"],
+[lang="kok"],
+[lang="sa"],
+[lang="ks"] {
+  font-family: var(--font-noto-devanagari), "Nirmala UI", "Noto Sans Devanagari", Arial, sans-serif;
+}
+
+[lang="bn"],
+[lang="as"],
+[lang="mni"] {
+  font-family: var(--font-noto-bengali), "Nirmala UI", "Noto Sans Bengali", Arial, sans-serif;
+}
+
+[lang="gu"] {
+  font-family: var(--font-noto-gujarati), "Nirmala UI", "Noto Sans Gujarati", Arial, sans-serif;
+}
+
+[lang="pa"] {
+  font-family: var(--font-noto-gurmukhi), "Nirmala UI", "Noto Sans Gurmukhi", Arial, sans-serif;
+}
+
+[lang="kn"] {
+  font-family: var(--font-noto-kannada), "Nirmala UI", "Noto Sans Kannada", Arial, sans-serif;
+}
+
+[lang="ta"] {
+  font-family: var(--font-noto-tamil), "Nirmala UI", "Noto Sans Tamil", Arial, sans-serif;
+}
+
+[lang="te"] {
+  font-family: var(--font-noto-telugu), "Nirmala UI", "Noto Sans Telugu", Arial, sans-serif;
+}
+
+[lang="hi"] .home-title,
+[lang="mr"] .home-title,
+[lang="ne"] .home-title,
+[lang="mai"] .home-title,
+[lang="bho"] .home-title,
+[lang="doi"] .home-title,
+[lang="kok"] .home-title,
+[lang="sa"] .home-title,
+[lang="ks"] .home-title,
+[lang="bn"] .home-title,
+[lang="as"] .home-title,
+[lang="mni"] .home-title,
+[lang="gu"] .home-title,
+[lang="pa"] .home-title,
+[lang="kn"] .home-title,
+[lang="ta"] .home-title,
+[lang="te"] .home-title {
+  overflow: visible;
+  min-height: 2.2em;
+  display: block;
+  line-height: 1.35;
+  letter-spacing: 0;
+  padding-block: 0.12em;
+}
+
+/* Keep translated UI readable regardless of language and viewport width. */
+[lang] h1,
+[lang] h2,
+[lang] h3,
+[lang] p,
+[lang] span,
+[lang] button,
+[lang] label,
+[lang] summary,
+[lang] a {
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+[lang] button,
+[lang] a {
+  min-width: 0;
+  white-space: normal;
+}
+
+[lang] input,
+[lang] textarea,
+[lang] select {
+  min-width: 0;
+}
+
+[lang] h1,
+[lang] h2,
+[lang] h3 {
+  max-width: 100%;
+  text-wrap: balance;
+  line-height: 1.25;
+  letter-spacing: 0;
+  padding-inline: 0.05em;
+}
+

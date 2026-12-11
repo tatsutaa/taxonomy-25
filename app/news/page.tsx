@@ -100,7 +100,7 @@ export default function Page() {
 	const countrySources = sources.filter((source) => source.country === country);
 
 	return (
-		<main style={{ maxWidth: 960, margin: "40px auto", padding: 20 }}>
+		<main className="mx-auto w-full max-w-[960px] px-3 py-6 sm:px-5 sm:py-10">
 			<h1>{t("newsTitle")}</h1>
 			{loadingSources ? (
 				<p>{t("newsSourcesLoading")}</p>

@@ -147,7 +147,7 @@ export default function TicketPage() {
   const isMyTurn = myNumber !== null && calledNumbers.includes(myNumber);
 
   return (
-    <div className="max-w-md mx-auto min-h-screen p-6 bg-blue-50/50 flex flex-col justify-center">
+    <div className="max-w-md w-full mx-auto min-h-screen p-3 sm:p-6 bg-blue-50/50 flex flex-col justify-center">
       <div className="p-6 bg-white rounded-2xl shadow-xl border border-gray-150">
         <h1 className="text-xl font-black text-blue-600 mb-6 text-center">{t("ticketPageTitle")}</h1>
         
@@ -159,14 +159,14 @@ export default function TicketPage() {
         </div>
 
         {myNumber !== null && (
-          <div className={`p-4 rounded-xl mb-4 border flex items-center justify-between transition-all ${isSoundEnabled ? "bg-green-50 border-green-200" : "bg-red-50 border-red-100 animate-pulse"}`}>
-            <div className="flex flex-col"><span className="text-xs font-black text-gray-700">{isSoundEnabled ? t("soundOn") : t("soundOff")}</span><span className="text-[10px] text-gray-400 font-bold mt-0.5">{isSoundEnabled ? t("soundEnabledHint") : t("soundDisabledHint")}</span></div>
+          <div className={`p-4 rounded-xl mb-4 border flex flex-wrap items-center justify-between gap-3 transition-all ${isSoundEnabled ? "bg-green-50 border-green-200" : "bg-red-50 border-red-100 animate-pulse"}`}>
+            <div className="flex min-w-0 flex-1 flex-col"><span className="break-words text-xs font-black text-gray-700">{isSoundEnabled ? t("soundOn") : t("soundOff")}</span><span className="break-words text-[10px] text-gray-400 font-bold mt-0.5">{isSoundEnabled ? t("soundEnabledHint") : t("soundDisabledHint")}</span></div>
             <button onClick={toggleSoundSwitch} aria-label={isSoundEnabled ? t("soundOff") : t("soundOn")} className={`w-12 h-6 flex items-center rounded-full p-1 duration-300 ${isSoundEnabled ? "bg-green-500 justify-end" : "bg-gray-300 justify-start"}`}><div className="bg-white w-4 h-4 rounded-full shadow-md"></div></button>
           </div>
         )}
 
         {myNumber === null ? (
-          <button onClick={handleIssueTicket} className="w-full py-4 bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-xl shadow-md text-lg">{t("issueTicket")}</button>
+          <button onClick={handleIssueTicket} className="w-full min-h-14 py-3 sm:py-4 bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-xl shadow-md text-base sm:text-lg break-words">{t("issueTicket")}</button>
         ) : (
           <div className="text-center border-2 border-dashed border-blue-200 p-5 rounded-xl bg-blue-50/30 mb-4">
             <p className="text-xs text-gray-500 font-bold">{t("yourTicket")}</p><p className="text-6xl font-black text-blue-700 my-3">{t("ticketNumber", { num: myNumber })}</p>

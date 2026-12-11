@@ -134,9 +134,9 @@ export default function ShootingGamePage() {
   };
 
   return (
-    <div className="max-w-md mx-auto min-h-screen p-6 bg-slate-900 text-white flex flex-col justify-center">
+    <div className="max-w-md w-full mx-auto min-h-screen p-3 sm:p-6 bg-slate-900 text-white flex flex-col justify-center">
       <div className="p-6 bg-slate-800 rounded-2xl shadow-2xl border border-slate-700 text-center">
-        <h1 className="text-2xl font-black text-amber-400 mb-2 flex items-center justify-center gap-2">
+        <h1 className="break-words text-xl sm:text-2xl font-black text-amber-400 mb-2 flex items-center justify-center gap-2">
           {t("shootingTitle")}
         </h1>
         <p className="text-xs text-slate-400 mb-6">{t("shootingIntro")}</p>

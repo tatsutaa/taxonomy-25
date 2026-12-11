@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
-import { AcademicArchiveHeader, AcademicExplorer, TreeNode } from "./AcademicExplorer";
-import { CATEGORY_LABELS } from "./categories"; // ← これを追加
+import { AcademicArchiveHeader, AcademicEmptyState, AcademicExplorer, TreeNode } from "./AcademicExplorer";
+import { ARTICLE_TITLE_JA, CATEGORY_LABELS } from "./categories"; // ← これを追加
 
 // ※ 元々ここに書いてあった export const CATEGORY_LABELS = { ... }; は削除してください
 
@@ -74,15 +74,13 @@ export default function ArticlesListPage() {
   const totalArticles = tree.reduce((sum, node) => sum + node.articleCount, 0);
 
   return (
-    <main className="min-h-screen bg-slate-50/50 dark:bg-slate-950 py-12 px-4 sm:px-6">
+    <main data-academic-page="true" className="min-h-screen bg-slate-50/50 dark:bg-slate-950 py-12 px-4 sm:px-6">
       <div className="mx-auto max-w-3xl">
         <AcademicArchiveHeader totalArticles={totalArticles} />
 
         {/* 検索バー＆ツリー目次 */}
         {tree.length === 0 ? (
-          <div className="rounded-xl border border-dashed border-slate-300 dark:border-slate-700 p-12 text-center text-slate-500">
-            記事がまだありません。
-          </div>
+          <AcademicEmptyState />
         ) : (
           <AcademicExplorer initialTree={tree} />
         )}

@@ -1,45 +1,4 @@
 export const CATEGORY_LABELS: Record<string, string> = {
-    Base: "基礎",
-    Aesthetics: "美学",
-    Agriculture: "農学",
-    Anthropology: "人類学",
-    Arts: "芸術学",
-    Astronomy: "天文学",
-    Biology: "生物学",
-    Chemistry: "化学",
-    Computing: "情報学",
-    Economics: "経済学",
-    Engineering: "工学",
-    Ethics: "倫理学",
-    Geology: "地質学",
-    History: "歴史学",
-    Law: "法学",
-    Linguistics: "言語学",
-    Literature: "文学",
-    Logic: "論理学",
-    "Formal-Logic": "形式論理学",
-    "Classical-Logic": "古典論理学",
-    "Non-Classical-Logic": "非古典論理学",
-    "Infomal-Logic": "非形式論理学",
-    Mathematics: "数学",
-    Medicine: "医学",
-    Philosophy: "哲学",
-    Physics: "物理学",
-    Politics: "政治学",
-    Psychology: "心理学",
-    Sociology: "社会学",
-    Statistics: "統計学",
-    "Descriptive-Statistics": "記述統計学",
-    "Inferential-Statistics": "推測統計学",
-
-    Collaboration: "応用",
-    "Learn-Math-From-Scratch": "数学を一から構築してみよう",
-    "Bayesian-Statistics": "ベイズ統計学",
-    "Mathematical-Statistics": "数理統計学",
-    "Mathematical-Logic": "数理論理学"
-};
-
-export const CATEGORY_LABELS_EN: Record<string, string> = {
     Base: "Basics",
     Aesthetics: "Aesthetics",
     Agriculture: "Agriculture",
@@ -72,11 +31,55 @@ export const CATEGORY_LABELS_EN: Record<string, string> = {
     Statistics: "Statistics",
     "Descriptive-Statistics": "Descriptive Statistics",
     "Inferential-Statistics": "Inferential Statistics",
+
     Collaboration: "Collaboration",
     "Learn-Math-From-Scratch": "Learn Math From Scratch",
     "Bayesian-Statistics": "Bayesian Statistics",
     "Mathematical-Statistics": "Mathematical Statistics",
     "Mathematical-Logic": "Mathematical Logic"
+};
+
+export const CATEGORY_LABELS_JA: Record<string, string> = {
+    Base: "基礎",
+    Aesthetics: "美学",
+    Agriculture: "農学",
+    Anthropology: "人類学",
+    Arts: "芸術学",
+    Astronomy: "天文学",
+    Biology: "生物学",
+    Chemistry: "化学",
+    Computing: "情報学",
+    Economics: "経済学",
+    Engineering: "工学",
+    Ethics: "倫理学",
+    Geology: "地質学",
+    History: "歴史学",
+    Law: "法学",
+    Linguistics: "言語学",
+    Literature: "文学",
+    Logic: "論理学",
+    "Formal-Logic": "形式論理学",
+    "Classical-Logic": "古典論理学",
+    "Non-Classical-Logic": "非古典論理学",
+    "Infomal-Logic": "非形式論理学",
+    Mathematics: "数学",
+    Medicine: "医学",
+    Philosophy: "哲学",
+    Physics: "物理学",
+    Politics: "政治学",
+    Psychology: "心理学",
+    Sociology: "社会学",
+    Statistics: "統計学",
+    "Descriptive-Statistics": "記述統計学",
+    "Inferential-Statistics": "推測統計学",
+    Collaboration: "応用",
+    "Learn-Math-From-Scratch": "数学を一から構築してみよう",
+    "Bayesian-Statistics": "ベイズ統計学",
+    "Mathematical-Statistics": "数理統計学",
+    "Mathematical-Logic": "数理論理学"
+    ,Architecture: "建築",
+    Gastronomy: "美食学",
+    Sports: "スポーツ"
 };
 
 export const CATEGORY_LABELS_ZH: Record<string, string> = {
@@ -87,6 +90,8 @@ export const CATEGORY_LABELS_ZH: Record<string, string> = {
     Literature: "文学", Logic: "逻辑学", Mathematics: "数学", Medicine: "医学",
     Philosophy: "哲学", Physics: "物理学", Politics: "政治学", Psychology: "心理学",
     Sociology: "社会学", Statistics: "统计学", Collaboration: "合作",
+    "Learn-Math-From-Scratch": "从零开始学数学", "Bayesian-Statistics": "贝叶斯统计",
+    "Mathematical-Statistics": "数理统计", "Mathematical-Logic": "数理逻辑"
 };
 
 export const CATEGORY_LABELS_ES: Record<string, string> = {
@@ -99,4 +104,151 @@ export const CATEGORY_LABELS_ES: Record<string, string> = {
     Medicine: "Medicina", Philosophy: "Filosofía", Physics: "Física",
     Politics: "Política", Psychology: "Psicología", Sociology: "Sociología",
     Statistics: "Estadística", Collaboration: "Colaboración",
+};
+
+export const CATEGORY_LABELS_YUE: Record<string, string> = {
+    Base: "基礎", Aesthetics: "美學", Agriculture: "農業", Anthropology: "人類學",
+    Arts: "藝術學", Astronomy: "天文學", Biology: "生物學", Chemistry: "化學",
+    Computing: "計算機科學", Economics: "經濟學", Engineering: "工程學", Ethics: "倫理學",
+    Geology: "地質學", History: "歷史學", Law: "法學", Linguistics: "語言學",
+    Literature: "文學", Logic: "邏輯學", Mathematics: "數學", Medicine: "醫學",
+    Philosophy: "哲學", Physics: "物理學", Politics: "政治學", Psychology: "心理學",
+    Sociology: "社會學", Statistics: "統計學", Collaboration: "合作",
+};
+
+export const CATEGORY_LABELS_HI: Record<string, string> = {
+    Base: "आधार",
+    Aesthetics: "सौंदर्यशास्त्र",
+    Agriculture: "कृषिविज्ञान",
+    Anthropology: "मानवविज्ञान",
+    Arts: "कला",
+    Astronomy: "खगोल विज्ञान",
+    Biology: "जीव विज्ञान",
+    Chemistry: "रसायन विज्ञान",
+    Computing: "कम्प्यूटिंग",
+    Economics: "अर्थशास्त्र",
+    Engineering: "अभियांत्रिकी",
+    Ethics: "नीतिशास्त्र",
+    Geology: "भूविज्ञान",
+    History: "इतिहास",
+    Law: "कानून",
+    Linguistics: "भाषाविज्ञान",
+    Literature: "साहित्य",
+    Logic: "तर्कशास्त्र",
+    "Formal-Logic": "औपचारिक तर्कशास्त्र",
+    "Classical-Logic": "शास्त्रीय तर्कशास्त्र",
+    "Non-Classical-Logic": "अशास्त्रीय तर्कशास्त्र",
+    "Infomal-Logic": "अनौपचारिक तर्कशास्त्र",
+    Mathematics: "गणित",
+    Medicine: "चिकित्सा",
+    Philosophy: "दर्शन",
+    Physics: "भौतिक विज्ञान",
+    Politics: "राजनीति",
+    Psychology: "मनोविज्ञान",
+    Sociology: "समाजशास्त्र",
+    Statistics: "सांख्यिकी",
+    "Descriptive-Statistics": "वर्णनात्मक सांख्यिकी",
+    "Inferential-Statistics": "अनुमानात्मक सांख्यिकी",
+    Collaboration: "सहयोग",
+    "Learn-Math-From-Scratch": "शून्य से गणित सीखें",
+    "Bayesian-Statistics": "बायेसियन सांख्यिकी",
+    "Mathematical-Statistics": "गणितीय सांख्यिकी",
+    "Mathematical-Logic": "गणितीय तर्कशास्त्र",
+    Architecture: "वास्तुकला",
+    Gastronomy: "भोजनविद्या",
+    Sports: "खेल",
+};
+
+export const CATEGORY_LABELS_AR: Record<string, string> = {
+    Base: "الأساسيات",
+    Aesthetics: "علم الجمال",
+    Agriculture: "علم الزراعة",
+    Anthropology: "علم الإنسان",
+    Arts: "الفنون",
+    Astronomy: "علم الفلك",
+    Biology: "علم الأحياء",
+    Chemistry: "الكيمياء",
+    Computing: "علم الحاسوب",
+    Economics: "الاقتصاد",
+    Engineering: "الهندسة",
+    Ethics: "أخلاقيات",
+    Geology: "علم الجيولوجيا",
+    History: "التاريخ",
+    Law: "القانون",
+    Linguistics: "اللسانيات",
+    Literature: "الأدب",
+    Logic: "منطق",
+    "Formal-Logic": "المنطق الصوري",
+    "Classical-Logic": "المنطق الكلاسيكي",
+    "Non-Classical-Logic": "المنطق غير الكلاسيكي",
+    "Infomal-Logic": "المنطق غير الصوري",
+    Mathematics: "الرياضيات",
+    Medicine: "الطب",
+    Philosophy: "الفلسفة",
+    Physics: "الفيزياء",
+    Politics: "السياسة",
+    Psychology: "علم النفس",
+    Sociology: "علم الاجتماع",
+    Statistics: "الإحصاء",
+    "Descriptive-Statistics": "الإحصاء الوصفي",
+    "Inferential-Statistics": "الإحصاء الاستدلالي",
+    Collaboration: "التعاون",
+    "Learn-Math-From-Scratch": "تعلم الرياضيات من الصفر",
+    "Bayesian-Statistics": "الإحصاء البايزي",
+    "Mathematical-Statistics": "الإحصاء الرياضي",
+    "Mathematical-Logic": "المنطق الرياضي",
+    Architecture: "الهندسة المعمارية",
+    Gastronomy: "فن الطهو",
+    Sports: "الرياضة",
+};
+
+export const CATEGORY_LABELS_MULTI: Record<string, Record<string, string>> = {
+  ja: CATEGORY_LABELS_JA,
+  zh: CATEGORY_LABELS_ZH,
+  es: CATEGORY_LABELS_ES,
+  yue: CATEGORY_LABELS_YUE,
+  en: CATEGORY_LABELS,
+};
+
+export const ARTICLE_TITLE_JA: Record<string, string> = {
+    "Definition of Truth Value": "真理値の定義",
+    "First-Order Predicate Logic": "一階述語論理",
+    "Linear Algebra": "線形代数",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "漁夫之利",
+    "Machibuse": "待ち伏せ",
+    "年表": "年表",
+};
+
+export const ARTICLE_TITLE_ZH: Record<string, string> = {
+    "Definition of Truth Value": "真值的定义",
+    "First-Order Predicate Logic": "一阶谓词逻辑",
+    "Linear Algebra": "线性代数",
+    "Gyofunori": "渔夫之利",
+    "Machibuse": "伏击",
+};
+
+export const ARTICLE_TITLE_ES: Record<string, string> = {
+    "Definition of Truth Value": "Definición del valor de verdad",
+    "First-Order Predicate Logic": "Lógica de predicados de primer orden",
+    "Linear Algebra": "Álgebra lineal",
+    "Gyofunori": "La ventaja del pescador",
+    "Machibuse": "Emboscada",
+};
+
+export const ARTICLE_TITLE_YUE: Record<string, string> = {
+    "Definition of Truth Value": "真值嘅定義",
+    "First-Order Predicate Logic": "一階謂詞邏輯",
+    "Linear Algebra": "線性代數",
+    "Gyofunori": "漁夫之利",
+    "Machibuse": "伏擊",
+};
+
+export const COLLABORATION_ARTICLE_TITLE_JA: Record<string, string> = {
+    "Architecture": "建築",
+    "Gastronomy": "美食学",
+    "Sports": "スポーツ",
+    "Bayesian Statistics": "ベイズ統計学",
+    "Mathematical Statistics": "数理統計学",
+    "Mathematical Logic": "数理論理学",
 };

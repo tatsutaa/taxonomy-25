@@ -6,7 +6,7 @@ import { useLanguage } from '../../language';
 
 export function HtmlViewer({ html }: { html: string }) {
   const ref = useRef<HTMLDivElement>(null);
-  const { language } = useLanguage();
+  const { t } = useLanguage();
 
   useEffect(() => {
     const container = ref.current;
@@ -22,6 +22,14 @@ export function HtmlViewer({ html }: { html: string }) {
     });
 
     const area = container.querySelector<HTMLElement>('#kanbun-area');
+    if (area) {
+      area.dataset.preserveTranslation = 'true';
+      area.setAttribute('data-preserve-translation', 'true');
+    }
+    container.querySelectorAll('.katex, .katex-display, .kakikudashi-text, .kundoku-text, ruby, rt, rp')
+      .forEach((element) => {
+        element.setAttribute('data-preserve-translation', 'true');
+      });
     if (!area) return;
 
     // ★ 書き下し文のテキスト・<ruby>を1文字(1単位)ずつの <span> に分解して段組み可能にする準備
@@ -149,15 +157,9 @@ export function HtmlViewer({ html }: { html: string }) {
     const buttons = container.querySelectorAll<HTMLButtonElement>('.controls button');
     buttons.forEach((button) => {
       const mode = button.dataset.mode;
-      if (language === 'en') {
-        if (mode === 'kundoku') button.textContent = 'Reading';
-        if (mode === 'hakubun') button.textContent = 'Original';
-        if (mode === 'kakikudashi') button.textContent = 'Modern Japanese';
-      } else {
-        if (mode === 'kundoku') button.textContent = '訓読文';
-        if (mode === 'hakubun') button.textContent = '白文';
-        if (mode === 'kakikudashi') button.textContent = '書き下し文';
-      }
+      if (mode === 'kundoku') button.textContent = t('readingMode');
+      if (mode === 'hakubun') button.textContent = t('originalMode');
+      if (mode === 'kakikudashi') button.textContent = t('modernJapaneseMode');
     });
     const handleClick = (e: Event) => {
       const target = e.currentTarget as HTMLButtonElement;
@@ -170,6 +172,12 @@ export function HtmlViewer({ html }: { html: string }) {
       if (mode !== 'kundoku') {
         area.classList.add(`mode-${mode}`);
       }
+      buttons.forEach((button) => {
+        const buttonMode = button.dataset.mode;
+        if (buttonMode === 'kundoku') button.textContent = t('readingMode');
+        if (buttonMode === 'hakubun') button.textContent = t('originalMode');
+        if (buttonMode === 'kakikudashi') button.textContent = t('modernJapaneseMode');
+      });
       // どのモード（訓読・白文・書き下し）に切り替えても即座に段組みを計算
       requestAnimationFrame(layoutAllModes);
     };
@@ -181,7 +189,7 @@ export function HtmlViewer({ html }: { html: string }) {
       observer.disconnect();
       buttons.forEach((btn) => btn.removeEventListener('click', handleClick));
     };
-  }, [html, language]);
+  }, [html, t]);
 
   return <div ref={ref} dangerouslySetInnerHTML={{ __html: html }} />;
 }
