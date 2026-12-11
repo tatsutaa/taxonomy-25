@@ -82,6 +82,54 @@ import {
   ARTICLE_TITLE_MK,
   ARTICLE_TITLE_NY,
   ARTICLE_TITLE_SN,
+  ARTICLE_TITLE_RW,
+  ARTICLE_TITLE_RN,
+  ARTICLE_TITLE_LG,
+  ARTICLE_TITLE_AK,
+  ARTICLE_TITLE_FF,
+  ARTICLE_TITLE_BM,
+  ARTICLE_TITLE_WO,
+  ARTICLE_TITLE_LN,
+  ARTICLE_TITLE_KG,
+  ARTICLE_TITLE_SG,
+  ARTICLE_TITLE_TN,
+  ARTICLE_TITLE_TS,
+  ARTICLE_TITLE_SS,
+  ARTICLE_TITLE_VE,
+  ARTICLE_TITLE_ST,
+  ARTICLE_TITLE_NSO,
+  ARTICLE_TITLE_BO,
+  ARTICLE_TITLE_AS,
+  ARTICLE_TITLE_OR,
+  ARTICLE_TITLE_MAI,
+  ARTICLE_TITLE_BHO,
+  ARTICLE_TITLE_DOI,
+  ARTICLE_TITLE_KOK,
+  ARTICLE_TITLE_KS,
+  ARTICLE_TITLE_SD,
+  ARTICLE_TITLE_SAT,
+  ARTICLE_TITLE_MNI,
+  ARTICLE_TITLE_PAM,
+  ARTICLE_TITLE_PAG,
+  ARTICLE_TITLE_ILO,
+  ARTICLE_TITLE_BCL,
+  ARTICLE_TITLE_WAR,
+  ARTICLE_TITLE_HIL,
+  ARTICLE_TITLE_HNI,
+  ARTICLE_TITLE_ZZA,
+  ARTICLE_TITLE_TK,
+  ARTICLE_TITLE_KY,
+  ARTICLE_TITLE_TT,
+  ARTICLE_TITLE_BA,
+  ARTICLE_TITLE_CV,
+  ARTICLE_TITLE_TG,
+  ARTICLE_TITLE_GN,
+  ARTICLE_TITLE_QU,
+  ARTICLE_TITLE_AY,
+  ARTICLE_TITLE_SU,
+  ARTICLE_TITLE_BUG,
+  ARTICLE_TITLE_MIN,
+  ARTICLE_TITLE_ACE,
   CATEGORY_LABELS,
   CATEGORY_LABELS_MULTI,
   CATEGORY_LABELS_YUE,
@@ -239,6 +287,54 @@ function TreeList({
     if (language === "mk") return ARTICLE_TITLE_MK[title] || title;
     if (language === "ny") return ARTICLE_TITLE_NY[title] || title;
     if (language === "sn") return ARTICLE_TITLE_SN[title] || title;
+    if (language === "rw") return ARTICLE_TITLE_RW[title] || title;
+    if (language === "rn") return ARTICLE_TITLE_RN[title] || title;
+    if (language === "lg") return ARTICLE_TITLE_LG[title] || title;
+    if (language === "ak") return ARTICLE_TITLE_AK[title] || title;
+    if (language === "ff") return ARTICLE_TITLE_FF[title] || title;
+    if (language === "bm") return ARTICLE_TITLE_BM[title] || title;
+    if (language === "wo") return ARTICLE_TITLE_WO[title] || title;
+    if (language === "ln") return ARTICLE_TITLE_LN[title] || title;
+    if (language === "kg") return ARTICLE_TITLE_KG[title] || title;
+    if (language === "sg") return ARTICLE_TITLE_SG[title] || title;
+    if (language === "tn") return ARTICLE_TITLE_TN[title] || title;
+    if (language === "ts") return ARTICLE_TITLE_TS[title] || title;
+    if (language === "ss") return ARTICLE_TITLE_SS[title] || title;
+    if (language === "ve") return ARTICLE_TITLE_VE[title] || title;
+    if (language === "st") return ARTICLE_TITLE_ST[title] || title;
+    if (language === "nso") return ARTICLE_TITLE_NSO[title] || title;
+    if (language === "bo") return ARTICLE_TITLE_BO[title] || title;
+    if (language === "as") return ARTICLE_TITLE_AS[title] || title;
+    if (language === "or") return ARTICLE_TITLE_OR[title] || title;
+    if (language === "mai") return ARTICLE_TITLE_MAI[title] || title;
+    if (language === "bho") return ARTICLE_TITLE_BHO[title] || title;
+    if (language === "doi") return ARTICLE_TITLE_DOI[title] || title;
+    if (language === "kok") return ARTICLE_TITLE_KOK[title] || title;
+    if (language === "ks") return ARTICLE_TITLE_KS[title] || title;
+    if (language === "sd") return ARTICLE_TITLE_SD[title] || title;
+    if (language === "sat") return ARTICLE_TITLE_SAT[title] || title;
+    if (language === "mni") return ARTICLE_TITLE_MNI[title] || title;
+    if (language === "pam") return ARTICLE_TITLE_PAM[title] || title;
+    if (language === "pag") return ARTICLE_TITLE_PAG[title] || title;
+    if (language === "ilo") return ARTICLE_TITLE_ILO[title] || title;
+    if (language === "bcl") return ARTICLE_TITLE_BCL[title] || title;
+    if (language === "war") return ARTICLE_TITLE_WAR[title] || title;
+    if (language === "hil") return ARTICLE_TITLE_HIL[title] || title;
+    if (language === "hni") return ARTICLE_TITLE_HNI[title] || title;
+    if (language === "zza") return ARTICLE_TITLE_ZZA[title] || title;
+    if (language === "tk") return ARTICLE_TITLE_TK[title] || title;
+    if (language === "ky") return ARTICLE_TITLE_KY[title] || title;
+    if (language === "tt") return ARTICLE_TITLE_TT[title] || title;
+    if (language === "ba") return ARTICLE_TITLE_BA[title] || title;
+    if (language === "cv") return ARTICLE_TITLE_CV[title] || title;
+    if (language === "tg") return ARTICLE_TITLE_TG[title] || title;
+    if (language === "gn") return ARTICLE_TITLE_GN[title] || title;
+    if (language === "qu") return ARTICLE_TITLE_QU[title] || title;
+    if (language === "ay") return ARTICLE_TITLE_AY[title] || title;
+    if (language === "su") return ARTICLE_TITLE_SU[title] || title;
+    if (language === "bug") return ARTICLE_TITLE_BUG[title] || title;
+    if (language === "min") return ARTICLE_TITLE_MIN[title] || title;
+    if (language === "ace") return ARTICLE_TITLE_ACE[title] || title;
     return title;
   };
   const folderLabel = (name: string, displayName: string) =>
@@ -524,6 +620,54 @@ export function AcademicArticleNav({
     mk: ARTICLE_TITLE_MK,
     ny: ARTICLE_TITLE_NY,
     sn: ARTICLE_TITLE_SN,
+    rw: ARTICLE_TITLE_RW,
+    rn: ARTICLE_TITLE_RN,
+    lg: ARTICLE_TITLE_LG,
+    ak: ARTICLE_TITLE_AK,
+    ff: ARTICLE_TITLE_FF,
+    bm: ARTICLE_TITLE_BM,
+    wo: ARTICLE_TITLE_WO,
+    ln: ARTICLE_TITLE_LN,
+    kg: ARTICLE_TITLE_KG,
+    sg: ARTICLE_TITLE_SG,
+    tn: ARTICLE_TITLE_TN,
+    ts: ARTICLE_TITLE_TS,
+    ss: ARTICLE_TITLE_SS,
+    ve: ARTICLE_TITLE_VE,
+    st: ARTICLE_TITLE_ST,
+    nso: ARTICLE_TITLE_NSO,
+    bo: ARTICLE_TITLE_BO,
+    as: ARTICLE_TITLE_AS,
+    or: ARTICLE_TITLE_OR,
+    mai: ARTICLE_TITLE_MAI,
+    bho: ARTICLE_TITLE_BHO,
+    doi: ARTICLE_TITLE_DOI,
+    kok: ARTICLE_TITLE_KOK,
+    ks: ARTICLE_TITLE_KS,
+    sd: ARTICLE_TITLE_SD,
+    sat: ARTICLE_TITLE_SAT,
+    mni: ARTICLE_TITLE_MNI,
+    pam: ARTICLE_TITLE_PAM,
+    pag: ARTICLE_TITLE_PAG,
+    ilo: ARTICLE_TITLE_ILO,
+    bcl: ARTICLE_TITLE_BCL,
+    war: ARTICLE_TITLE_WAR,
+    hil: ARTICLE_TITLE_HIL,
+    hni: ARTICLE_TITLE_HNI,
+    zza: ARTICLE_TITLE_ZZA,
+    tk: ARTICLE_TITLE_TK,
+    ky: ARTICLE_TITLE_KY,
+    tt: ARTICLE_TITLE_TT,
+    ba: ARTICLE_TITLE_BA,
+    cv: ARTICLE_TITLE_CV,
+    tg: ARTICLE_TITLE_TG,
+    gn: ARTICLE_TITLE_GN,
+    qu: ARTICLE_TITLE_QU,
+    ay: ARTICLE_TITLE_AY,
+    su: ARTICLE_TITLE_SU,
+    bug: ARTICLE_TITLE_BUG,
+    min: ARTICLE_TITLE_MIN,
+    ace: ARTICLE_TITLE_ACE,
     th: ARTICLE_TITLE_TH,
     gu: ARTICLE_TITLE_GU,
     pl: ARTICLE_TITLE_PL,

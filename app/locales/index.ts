@@ -84,6 +84,54 @@ import cebMessages from "./ceb";
 import afMessages from "./af";
 import nyMessages from "./ny";
 import snMessages from "./sn";
+import rwMessages from "./rw";
+import rnMessages from "./rn";
+import lgMessages from "./lg";
+import akMessages from "./ak";
+import ffMessages from "./ff";
+import bmMessages from "./bm";
+import woMessages from "./wo";
+import lnMessages from "./ln";
+import kgMessages from "./kg";
+import sgMessages from "./sg";
+import tnMessages from "./tn";
+import tsMessages from "./ts";
+import ssMessages from "./ss";
+import veMessages from "./ve";
+import stMessages from "./st";
+import nsoMessages from "./nso";
+import boMessages from "./bo";
+import asMessages from "./as";
+import orMessages from "./or";
+import maiMessages from "./mai";
+import bhoMessages from "./bho";
+import doiMessages from "./doi";
+import kokMessages from "./kok";
+import ksMessages from "./ks";
+import sdMessages from "./sd";
+import satMessages from "./sat";
+import mniMessages from "./mni";
+import pamMessages from "./pam";
+import pagMessages from "./pag";
+import iloMessages from "./ilo";
+import bclMessages from "./bcl";
+import warMessages from "./war";
+import hilMessages from "./hil";
+import hniMessages from "./hni";
+import zzaMessages from "./zza";
+import tkMessages from "./tk";
+import kyMessages from "./ky";
+import ttMessages from "./tt";
+import baMessages from "./ba";
+import cvMessages from "./cv";
+import tgMessages from "./tg";
+import gnMessages from "./gn";
+import quMessages from "./qu";
+import ayMessages from "./ay";
+import suMessages from "./su";
+import bugMessages from "./bug";
+import minMessages from "./min";
+import aceMessages from "./ace";
 
 export const additionalMessages = {
   zh: zhMessages,
@@ -167,4 +215,52 @@ export const additionalMessages = {
   af: afMessages,
   ny: nyMessages,
   sn: snMessages,
+  rw: rwMessages,
+  rn: rnMessages,
+  lg: lgMessages,
+  ak: akMessages,
+  ff: ffMessages,
+  bm: bmMessages,
+  wo: woMessages,
+  ln: lnMessages,
+  kg: kgMessages,
+  sg: sgMessages,
+  tn: tnMessages,
+  ts: tsMessages,
+  ss: ssMessages,
+  ve: veMessages,
+  st: stMessages,
+  nso: nsoMessages,
+  bo: boMessages,
+  as: asMessages,
+  or: orMessages,
+  mai: maiMessages,
+  bho: bhoMessages,
+  doi: doiMessages,
+  kok: kokMessages,
+  ks: ksMessages,
+  sd: sdMessages,
+  sat: satMessages,
+  mni: mniMessages,
+  pam: pamMessages,
+  pag: pagMessages,
+  ilo: iloMessages,
+  bcl: bclMessages,
+  war: warMessages,
+  hil: hilMessages,
+  hni: hniMessages,
+  zza: zzaMessages,
+  tk: tkMessages,
+  ky: kyMessages,
+  tt: ttMessages,
+  ba: baMessages,
+  cv: cvMessages,
+  tg: tgMessages,
+  gn: gnMessages,
+  qu: quMessages,
+  ay: ayMessages,
+  su: suMessages,
+  bug: bugMessages,
+  min: minMessages,
+  ace: aceMessages,
 } as const;

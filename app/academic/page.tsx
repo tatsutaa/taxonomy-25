@@ -1,9 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { AcademicArchiveHeader, AcademicEmptyState, AcademicExplorer, TreeNode } from "./AcademicExplorer";
-import { ARTICLE_TITLE_JA, CATEGORY_LABELS } from "./categories"; // ← これを追加
-
-// ※ 元々ここに書いてあった export const CATEGORY_LABELS = { ... }; は削除してください
+import { CATEGORY_LABELS } from "./categories";
 
 function buildFileTree(dir: string, baseDir: string = dir): TreeNode[] {
   const entries = fs.readdirSync(dir, { withFileTypes: true });

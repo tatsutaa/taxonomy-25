@@ -1845,6 +1845,918 @@ export const CATEGORY_LABELS_SN: Record<string, string> = {
     Gastronomy: "Gastronomy", Sports: "Mitambo",
 };
 
+export const CATEGORY_LABELS_RW: Record<string, string> = {
+    Base: "Ishingiro", Aesthetics: "Ubwiza", Agriculture: "Ubuhinzi",
+    Anthropology: "Ibya muntu", Arts: "Ubuhanzi", Astronomy: "Iby'inyenyeri",
+    Biology: "Ibinyabuzima", Chemistry: "Imiti", Computing: "Iby'ikoranabuhanga",
+    Economics: "Ubukungu", Engineering: "Ubuhanga", Ethics: "Imyitwarire",
+    Geology: "Ibya ubutaka", History: "Amateka", Law: "Amategeko",
+    Linguistics: "Indimi", Literature: "Ubuvanganzo", Logic: "Imitekerereze",
+    "Formal-Logic": "Imitekerereze isanzwe", "Classical-Logic": "Imitekerereze ya kera",
+    "Non-Classical-Logic": "Imitekerereze idakurikira iya kera", "Infomal-Logic": "Imitekerereze itemejwe",
+    Mathematics: "Imibare", Medicine: "Ubuvuzi", Philosophy: "Filozofi",
+    Physics: "Fiziki", Politics: "Politiki", Psychology: "Psychologiya",
+    Sociology: "Sociologiya", Statistics: "Ibarurishamibare",
+    "Descriptive-Statistics": "Ibarurishamibare risobanura", "Inferential-Statistics": "Ibarurishamibare risuzuma",
+    Collaboration: "Ubufatanye", "Learn-Math-From-Scratch": "Kwiga imibare uhereye ku ntangiriro",
+    "Bayesian-Statistics": "Ibarurishamibare rya Bayes", "Mathematical-Statistics": "Ibarurishamibare ry'imibare",
+    "Mathematical-Logic": "Imitekerereze y'imibare", Architecture: "Ubwubatsi",
+    Gastronomy: "Gastronomiya", Sports: "Siporo",
+};
+
+export const CATEGORY_LABELS_RN: Record<string, string> = {
+    Base: "Intango", Aesthetics: "Ubwiza", Agriculture: "Ubuhinzi",
+    Anthropology: "Ivya muntu", Arts: "Ubuhanzi", Astronomy: "Ivy'inyenyeri",
+    Biology: "Ivy'ubuzima", Chemistry: "Imiti", Computing: "Ubuhinga bwa none",
+    Economics: "Ubukungu", Engineering: "Ubuhinga", Ethics: "Imyitwarire",
+    Geology: "Ivy'isi", History: "Amateka", Law: "Amategeko",
+    Linguistics: "Indimi", Literature: "Ivyandikano", Logic: "Imitekerereze",
+    "Formal-Logic": "Imitekerereze isanzwe", "Classical-Logic": "Imitekerereze ya kera",
+    "Non-Classical-Logic": "Imitekerereze idakurikira iya kera", "Infomal-Logic": "Imitekerereze itemejwe",
+    Mathematics: "Imibare", Medicine: "Ubuvuzi", Philosophy: "Filozofi",
+    Physics: "Fiziki", Politics: "Politike", Psychology: "Psychologiya",
+    Sociology: "Sociologiya", Statistics: "Ibarurishamibare",
+    "Descriptive-Statistics": "Ibarurishamibare risobanura", "Inferential-Statistics": "Ibarurishamibare risuzuma",
+    Collaboration: "Ubufatanye", "Learn-Math-From-Scratch": "Kwiga imibare uhereye ku ntango",
+    "Bayesian-Statistics": "Ibarurishamibare rya Bayes", "Mathematical-Statistics": "Ibarurishamibare ry'imibare",
+    "Mathematical-Logic": "Imitekerereze y'imibare", Architecture: "Ubwubatsi",
+    Gastronomy: "Gastronomiya", Sports: "Imikino",
+};
+
+export const CATEGORY_LABELS_LG: Record<string, string> = {
+    Base: "Emisingi", Aesthetics: "Obulungi", Agriculture: "Eby'obulimi",
+    Anthropology: "Eby'omuntu", Arts: "Eby'obuwangwa", Astronomy: "Emmunyeenye",
+    Biology: "Eby'obulamu", Chemistry: "Kemikal", Computing: "Sayansi ya kompyuta",
+    Economics: "Eby'enfuna", Engineering: "Obubazzi", Ethics: "Enneeyisa",
+    Geology: "Eby'ettaka", History: "Amateeka", Law: "Etteeka",
+    Linguistics: "Eby'ennimi", Literature: "Empandiika", Logic: "Okutegeera",
+    "Formal-Logic": "Okutegeera okwekaliriza", "Classical-Logic": "Okutegeera kwa bakadde",
+    "Non-Classical-Logic": "Okutegeera okutali kwa bakadde", "Infomal-Logic": "Okutegeera okutali kutongozebwa",
+    Mathematics: "Emibalo", Medicine: "Eby'obujjanjabi", Philosophy: "Eby'amagezi",
+    Physics: "Fiziki", Politics: "Byobufuzi", Psychology: "Ssaayansi y'amagezi",
+    Sociology: "Eby'abantu", Statistics: "Ebibalo",
+    "Descriptive-Statistics": "Ebibalo eby'okunnonyola", "Inferential-Statistics": "Ebibalo eby'okusalawo",
+    Collaboration: "Okukolagana", "Learn-Math-From-Scratch": "Yiga emibalo okuva ku ntandikwa",
+    "Bayesian-Statistics": "Ebibalo bya Bayes", "Mathematical-Statistics": "Ebibalo eby'emibalo",
+    "Mathematical-Logic": "Okutegeera kw'emibalo", Architecture: "Enzimba",
+    Gastronomy: "Eby'emere", Sports: "Emizannyo",
+};
+
+export const CATEGORY_LABELS_AK: Record<string, string> = {
+    Base: "Mfitiase", Aesthetics: "Nhwɛsoɔ", Agriculture: "Kuadwuma",
+    Anthropology: "Nnipa adesua", Arts: "Nnwuma", Astronomy: "Nsoroma ho nimdeɛ",
+    Biology: "Awe nimdeɛ", Chemistry: "Kemistri", Computing: "Computa nimdeɛ",
+    Economics: "Sikasɛm", Engineering: "Mfiridwuma", Ethics: "Nneyɛe pa",
+    Geology: "Asase ho nimdeɛ", History: "Abakɔsɛm", Law: "Mmara",
+    Linguistics: "Kasa ho nimdeɛ", Literature: "Nnwoma", Logic: "Adwene",
+    "Formal-Logic": "Adwene a wɔahyɛ da", "Classical-Logic": "Tete adwene",
+    "Non-Classical-Logic": "Adwene a ɛnyɛ tete", "Infomal-Logic": "Adwene a wɔnnhyɛ",
+    Mathematics: "Akontabuo", Medicine: "Ayaresa", Philosophy: "Nyansapɛ",
+    Physics: "Fisiki", Politics: "Amanyɔ", Psychology: "Adwene ho nimdeɛ",
+    Sociology: "Nnipa asetena", Statistics: "Akontaakonta",
+    "Descriptive-Statistics": "Akontaakonta a ɛkyerɛkyerɛ", "Inferential-Statistics": "Akontaakonta a edi mu",
+    Collaboration: "Nnipa nyinaa adwuma", "Learn-Math-From-Scratch": "Sua akontabuo fi mfitiase",
+    "Bayesian-Statistics": "Bayes akontaakonta", "Mathematical-Statistics": "Akontaakonta a ɛyɛ akontabuo",
+    "Mathematical-Logic": "Akontabuo adwene", Architecture: "Adansi",
+    Gastronomy: "Adidie", Sports: "Agorɔ",
+};
+
+export const CATEGORY_LABELS_FF: Record<string, string> = {
+    Base: "Fuɗɗorde", Aesthetics: "Ɗeeral", Agriculture: "Remre",
+    Anthropology: "Gansunal neɗɗo", Arts: "Arte", Astronomy: "Astronomii",
+    Biology: "Biyoloojii", Chemistry: "Kimiya", Computing: "Kompiitar",
+    Economics: "Darde", Engineering: "Enginyerii", Ethics: "Akhalaaq",
+    Geology: "Leydi", History: "Asal", Law: "Laawol",
+    Linguistics: "Linguwistik", Literature: "Binndi", Logic: "Mantiq",
+    "Formal-Logic": "Mantiq resmi", "Classical-Logic": "Mantiq klasik",
+    "Non-Classical-Logic": "Mantiq njaɓaa", "Infomal-Logic": "Mantiq alresmi",
+    Mathematics: "Limngal", Medicine: "Lekki", Philosophy: "Falsafa",
+    Physics: "Fiziik", Politics: "Siyaasa", Psychology: "Niyye",
+    Sociology: "Sosiyoloojii", Statistics: "Statistik",
+    "Descriptive-Statistics": "Statistik cifol", "Inferential-Statistics": "Statistik seerndungal",
+    Collaboration: "Golle e jokkondiral", "Learn-Math-From-Scratch": "Janng limngal e fuɗɗorde",
+    "Bayesian-Statistics": "Statistik Bayes", "Mathematical-Statistics": "Statistik limngal",
+    "Mathematical-Logic": "Mantiq limngal", Architecture: "Maɓɓude",
+    Gastronomy: "Neɗɗe", Sports: "Doggi",
+};
+
+export const CATEGORY_LABELS_BM: Record<string, string> = {
+    Base: "Basingo", Aesthetics: "Nisɔdiyɛ", Agriculture: "Sɛnɛ",
+    Anthropology: "Hadamadenya", Arts: "Nɛgɛmaw", Astronomy: "Dugu kɔrɔ",
+    Biology: "Biologi", Chemistry: "Kemikari", Computing: "Ordinatɛri",
+    Economics: "Ekonomi", Engineering: "Injeneri", Ethics: "Nimakɛ",
+    Geology: "Duguyɛlɛ", History: "Tariku", Law: "Sariya",
+    Linguistics: "Kanɲɛ", Literature: "Sɛbɛnni", Logic: "Hakilitigiya",
+    "Formal-Logic": "Hakilitigiya sabatilen", "Classical-Logic": "Hakilitigiya kɔrɔ",
+    "Non-Classical-Logic": "Hakilitigiya min tɛ kɔrɔ", "Infomal-Logic": "Hakilitigiya sabatilen",
+    Mathematics: "Jatebɔ", Medicine: "Fura", Philosophy: "Hakilijate",
+    Physics: "Fiziki", Politics: "Politiki", Psychology: "Hakiliɲa",
+    Sociology: "Jamanaɲa", Statistics: "Jateminɛ",
+    "Descriptive-Statistics": "Jateminɛ ɲɛfɔlen", "Inferential-Statistics": "Jateminɛ hakili",
+    Collaboration: "Jɛkafɔ", "Learn-Math-From-Scratch": "Ka jatebɔ kalan fɔlɔ",
+    "Bayesian-Statistics": "Bayes jateminɛ", "Mathematical-Statistics": "Jateminɛ jatebɔ",
+    "Mathematical-Logic": "Jatebɔ hakilitigiya", Architecture: "Bɔrɔ",
+    Gastronomy: "Domuniɲa", Sports: "Tarabiso",
+};
+
+export const CATEGORY_LABELS_WO: Record<string, string> = {
+    Base: "Suuf", Aesthetics: "Rafé", Agriculture: "Baykat",
+    Anthropology: "Waxantu", Arts: "Càdd", Astronomy: "Kaw",
+    Biology: "Xeltu", Chemistry: "Kimi", Computing: "Ordinateer",
+    Economics: "Kàllu", Engineering: "Injeenir", Ethics: "Cosaan",
+    Geology: "Suuf", History: "Tarix", Law: "Yoonu",
+    Linguistics: "Wax", Literature: "Bind", Logic: "Xalaat",
+    "Formal-Logic": "Xalaat jàmm", "Classical-Logic": "Xalaat cosaan",
+    "Non-Classical-Logic": "Xalaat bu ñuul", "Infomal-Logic": "Xalaat bu amul",
+    Mathematics: "Jukki", Medicine: "Paj", Philosophy: "Filosofi",
+    Physics: "Fizik", Politics: "Politik", Psychology: "Xel",
+    Sociology: "Mbooloo", Statistics: "Statistik",
+    "Descriptive-Statistics": "Statistik ci wone", "Inferential-Statistics": "Statistik ci xalaat",
+    Collaboration: "Jàppale", "Learn-Math-From-Scratch": "Jàng jukki dalal",
+    "Bayesian-Statistics": "Statistik Bayes", "Mathematical-Statistics": "Statistik jukki",
+    "Mathematical-Logic": "Xalaat jukki", Architecture: "Tabax",
+    Gastronomy: "Gastronomi", Sports: "Sport",
+};
+
+export const CATEGORY_LABELS_LN: Record<string, string> = {
+    Base: "Bandingeli", Aesthetics: "Botondi", Agriculture: "Kosala bilanga",
+    Anthropology: "Bato", Arts: "Bikambo", Astronomy: "Minzoto",
+    Biology: "Bomoi", Chemistry: "Chimia", Computing: "Ordinateur",
+    Economics: "Ekonomi", Engineering: "Batikeli", Ethics: "Mibele",
+    Geology: "Mabele", History: "Lisolo", Law: "Mibeko",
+    Linguistics: "Minɔkɔ", Literature: "Makomi", Logic: "Bonganga",
+    "Formal-Logic": "Bonganga ya sembo", "Classical-Logic": "Bonganga ya kala",
+    "Non-Classical-Logic": "Bonganga ya sika", "Infomal-Logic": "Bonganga ya ndenge te",
+    Mathematics: "Bɔtɔn", Medicine: "Linganga", Philosophy: "Boyebi",
+    Physics: "Fizik", Politics: "Politiki", Psychology: "Banyateli",
+    Sociology: "Sosio", Statistics: "Statistik",
+    "Descriptive-Statistics": "Statistik ya bokani", "Inferential-Statistics": "Statistik ya bososoli",
+    Collaboration: "Boyangani", "Learn-Math-From-Scratch": "Koteya bɔtɔn banda ebandeli",
+    "Bayesian-Statistics": "Statistik ya Bayes", "Mathematical-Statistics": "Statistik ya bɔtɔn",
+    "Mathematical-Logic": "Bonganga ya bɔtɔn", Architecture: "Botongi",
+    Gastronomy: "Bilei", Sports: "Masano",
+};
+
+export const CATEGORY_LABELS_KG: Record<string, string> = {
+    Base: "Bantete", Aesthetics: "Kitoko", Agriculture: "Nzoloko",
+    Anthropology: "Bantu", Arts: "Art", Astronomy: "Nyenyenye",
+    Biology: "Moyo", Chemistry: "Kimi", Computing: "Ordinateur",
+    Economics: "Ekonomi", Engineering: "Bikusu", Ethics: "Lukumu",
+    Geology: "Ntoto", History: "Masolo", Law: "Nkanu",
+    Linguistics: "Ndinga", Literature: "Makanda", Logic: "Mayele",
+    "Formal-Logic": "Mayele ya nsɛ", "Classical-Logic": "Mayele ya ntama",
+    "Non-Classical-Logic": "Mayele ya ntama ve", "Infomal-Logic": "Mayele ya bula",
+    Mathematics: "Matematiki", Medicine: "Nkisi", Philosophy: "Filozofi",
+    Physics: "Fiziki", Politics: "Politiki", Psychology: "Buele",
+    Sociology: "Bantu", Statistics: "Statistik",
+    "Descriptive-Statistics": "Statistik ya kutanga", "Inferential-Statistics": "Statistik ya kubaka",
+    Collaboration: "Kusala mosi", "Learn-Math-From-Scratch": "Longuka matematiki banda na ntete",
+    "Bayesian-Statistics": "Statistik ya Bayes", "Mathematical-Statistics": "Statistik ya matematiki",
+    "Mathematical-Logic": "Mayele ya matematiki", Architecture: "Bongisi",
+    Gastronomy: "Madia", Sports: "Sport",
+};
+
+export const CATEGORY_LABELS_SG: Record<string, string> = {
+    Base: "Pendâ", Aesthetics: "Ndârê", Agriculture: "Fê sôngö",
+    Anthropology: "Zo", Arts: "Ndarä", Astronomy: "Bingi",
+    Biology: "Moî", Chemistry: "Kimia", Computing: "Ordinateur",
+    Economics: "Ekonomi", Engineering: "Ingénierie", Ethics: "Tënë",
+    Geology: "Pâsë", History: "Sango", Law: "Kode",
+    Linguistics: "Yângi", Literature: "Bâgbi", Logic: "Ngumbi",
+    "Formal-Logic": "Ngumbi tî ndârâ", "Classical-Logic": "Ngumbi tî ndâ",
+    "Non-Classical-Logic": "Ngumbi mbênî", "Infomal-Logic": "Ngumbi pëpe",
+    Mathematics: "Mathématiques", Medicine: "Môngo", Philosophy: "Pêlê",
+    Physics: "Fizik", Politics: "Politik", Psychology: "Bôngö",
+    Sociology: "Zo", Statistics: "Statistik",
+    "Descriptive-Statistics": "Statistik tî pöpö", "Inferential-Statistics": "Statistik tî mëngö",
+    Collaboration: "Kûngba", "Learn-Math-From-Scratch": "Mbi mathématiques na ngbê",
+    "Bayesian-Statistics": "Statistik tî Bayes", "Mathematical-Statistics": "Statistik tî mathématiques",
+    "Mathematical-Logic": "Ngumbi tî mathématiques", Architecture: "Ndû",
+    Gastronomy: "Ndâ", Sports: "Sport",
+};
+
+export const CATEGORY_LABELS_TN: Record<string, string> = {
+    Base: "Matseno", Aesthetics: "Botlhale", Agriculture: "Temothuo",
+    Anthropology: "Anthropoloji", Arts: "Botsweretshi", Astronomy: "Astronomi",
+    Biology: "Bioloji", Chemistry: "Khemistri", Computing: "Kompiutha",
+    Economics: "Ikonomi", Engineering: "Boenjineri", Ethics: "Melao ya boitsholo",
+    Geology: "Geoloji", History: "Hisitori", Law: "Molao",
+    Linguistics: "Dipuo", Literature: "Dikanegelo", Logic: "Logic",
+    "Formal-Logic": "Logic ya semolao", "Classical-Logic": "Logic ya bogologolo",
+    "Non-Classical-Logic": "Logic e seng ya bogologolo", "Infomal-Logic": "Logic e seng semolao",
+    Mathematics: "Dipalo", Medicine: "Bongaka", Philosophy: "Filosofi",
+    Physics: "Fisiki", Politics: "Dipolotiki", Psychology: "Psycholoji",
+    Sociology: "Sosioloji", Statistics: "Dipalopalo",
+    "Descriptive-Statistics": "Dipalopalo tse tlhalosang", "Inferential-Statistics": "Dipalopalo tsa diphetho",
+    Collaboration: "Tirisano", "Learn-Math-From-Scratch": "Ithute dipalo go simolola",
+    "Bayesian-Statistics": "Dipalopalo tsa Bayes", "Mathematical-Statistics": "Dipalopalo tsa dipalo",
+    "Mathematical-Logic": "Logic ya dipalo", Architecture: "Boagi",
+    Gastronomy: "Gastronomi", Sports: "Metshameko",
+};
+
+export const CATEGORY_LABELS_TS: Record<string, string> = {
+    Base: "Masungulo", Aesthetics: "Nchumu", Agriculture: "Vurimi",
+    Anthropology: "Anthropoloji", Arts: "Vutshila", Astronomy: "Astronomi",
+    Biology: "Bioloji", Chemistry: "Khemistri", Computing: "Sayense ya khompyuta",
+    Economics: "Ikonomi", Engineering: "Vuinjhiniyara", Ethics: "Mahanyelo",
+    Geology: "Geoloji", History: "Matimu", Law: "Nawu",
+    Linguistics: "Swivulavulelo", Literature: "Tsalwa", Logic: "Logic",
+    "Formal-Logic": "Logic ya ximfumo", "Classical-Logic": "Logic ya khale",
+    "Non-Classical-Logic": "Logic leyi nga riki ya khale", "Infomal-Logic": "Logic leyi nga riki ya ximfumo",
+    Mathematics: "Tinhlayo", Medicine: "Xitsonga", Philosophy: "Filosofi",
+    Physics: "Fisiki", Politics: "Tipholitiki", Psychology: "Psykoloji",
+    Sociology: "Sosiyoloji", Statistics: "Tinhlayo",
+    "Descriptive-Statistics": "Tinhlayo ta nhlamuselo", "Inferential-Statistics": "Tinhlayo ta masungulo",
+    Collaboration: "Ntirhisano", "Learn-Math-From-Scratch": "Dyondza tinhlayo kusukela ekusunguleni",
+    "Bayesian-Statistics": "Tinhlayo ta Bayes", "Mathematical-Statistics": "Tinhlayo ta matematiki",
+    "Mathematical-Logic": "Logic ya matematiki", Architecture: "Vaka",
+    Gastronomy: "Gastronomi", Sports: "Mitlangu",
+};
+
+export const CATEGORY_LABELS_SS: Record<string, string> = {
+    Base: "Emasiko", Aesthetics: "Buhle", Agriculture: "Kulima",
+    Anthropology: "Anthropoloji", Arts: "Buciko", Astronomy: "Astronomi",
+    Biology: "Bioloji", Chemistry: "Khemistri", Computing: "Ikhompyutha",
+    Economics: "Ikonomi", Engineering: "Bunjiniyela", Ethics: "Kutiphatsa",
+    Geology: "Geoloji", History: "Tindzaba", Law: "Mthetho",
+    Linguistics: "Tilimi", Literature: "Kubhala", Logic: "Logic",
+    "Formal-Logic": "Logic lesemphi", "Classical-Logic": "Logic lendvulo",
+    "Non-Classical-Logic": "Logic lengasi lendvulo", "Infomal-Logic": "Logic lengakacinani",
+    Mathematics: "Tibalo", Medicine: "Umsebenti wetenyango", Philosophy: "Filosofi",
+    Physics: "Fisiki", Politics: "Temibuso", Psychology: "Psykoloji",
+    Sociology: "Sosiyoloji", Statistics: "Tibalo",
+    "Descriptive-Statistics": "Tibalo letichazako", "Inferential-Statistics": "Tibalo temphumelelo",
+    Collaboration: "Kusebenzisana", "Learn-Math-From-Scratch": "Funda tibalo kusukela ekucaleni",
+    "Bayesian-Statistics": "Tibalo taseBayes", "Mathematical-Statistics": "Tibalo temathemathikhi",
+    "Mathematical-Logic": "Logic temathemathikhi", Architecture: "Kwakha",
+    Gastronomy: "Gastronomi", Sports: "Timidlalo",
+};
+
+export const CATEGORY_LABELS_VE: Record<string, string> = {
+    Base: "Zwiga", Aesthetics: "Lunako", Agriculture: "Vhulimi",
+    Anthropology: "Anthropoloji", Arts: "Zwiṱalula", Astronomy: "Astronomi",
+    Biology: "Bioloji", Chemistry: "Khemistri", Computing: "Khompwita",
+    Economics: "Ikonomi", Engineering: "U enzhinia", Ethics: "Maitele",
+    Geology: "Geoloji", History: "Histori", Law: "Mulayo",
+    Linguistics: "Luambo", Literature: "Maṅwalo", Logic: "Logic",
+    "Formal-Logic": "Logic ya mulayo", "Classical-Logic": "Logic ya kale",
+    "Non-Classical-Logic": "Logic i si ya kale", "Infomal-Logic": "Logic i si ya mulayo",
+    Mathematics: "Matekha", Medicine: "Vhuṱumbani", Philosophy: "Filosofi",
+    Physics: "Fisiki", Politics: "Politiki", Psychology: "Psykoloji",
+    Sociology: "Sosiyoloji", Statistics: "Manomboro",
+    "Descriptive-Statistics": "Manomboro a u ṱalusa", "Inferential-Statistics": "Manomboro a u dikana",
+    Collaboration: "Tshumelano", "Learn-Math-From-Scratch": "Gudza matekha u bva tshitanḓadzi",
+    "Bayesian-Statistics": "Manomboro a Bayes", "Mathematical-Statistics": "Manomboro a matekha",
+    "Mathematical-Logic": "Logic ya matekha", Architecture: "U fhaṱa",
+    Gastronomy: "Gastronomi", Sports: "Mitambo",
+};
+
+export const CATEGORY_LABELS_ST: Record<string, string> = {
+    Base: "Metheo", Aesthetics: "Bofe", Agriculture: "Temothuo",
+    Anthropology: "Anthropoloji", Arts: "Botaki", Astronomy: "Astronomi",
+    Biology: "Bioloji", Chemistry: "Khemistri", Computing: "Khomphutha",
+    Economics: "Ikonomi", Engineering: "Boenjineri", Ethics: "Melao",
+    Geology: "Geoloji", History: "Histori", Law: "Molao",
+    Linguistics: "Dipuo", Literature: "Litemana", Logic: "Logic",
+    "Formal-Logic": "Logic ya semolao", "Classical-Logic": "Logic ya boholo",
+    "Non-Classical-Logic": "Logic eseng ya boholo", "Infomal-Logic": "Logic eseng semolao",
+    Mathematics: "Lipalo", Medicine: "Mokgwa wa bongaka", Philosophy: "Filosofi",
+    Physics: "Fisiki", Politics: "Lipolotiki", Psychology: "Psycholoji",
+    Sociology: "Sosioloji", Statistics: "Lipalo",
+    "Descriptive-Statistics": "Lipalo tse hlalosang", "Inferential-Statistics": "Lipalo tsa diphetho",
+    Collaboration: "Tshwaragano", "Learn-Math-From-Scratch": "Ithute lipalo ho tloha qalong",
+    "Bayesian-Statistics": "Lipalo tsa Bayes", "Mathematical-Statistics": "Lipalo tsa lipalo",
+    "Mathematical-Logic": "Logic ya lipalo", Architecture: "Moralo",
+    Gastronomy: "Gastronomi", Sports: "Metshameko",
+};
+
+export const CATEGORY_LABELS_NSO: Record<string, string> = {
+    Base: "Motheo", Aesthetics: "Botsebi", Agriculture: "Temo",
+    Anthropology: "Anthropoloji", Arts: "Bokgabo", Astronomy: "Astronomi",
+    Biology: "Bioloji", Chemistry: "Khemistri", Computing: "Khomputara",
+    Economics: "Ekonomi", Engineering: "Boenjineri", Ethics: "Melao ya boitshwaro",
+    Geology: "Geoloji", History: "Histori", Law: "Molao",
+    Linguistics: "Dipolelo", Literature: "Dingwalwa", Logic: "Lojiki",
+    "Formal-Logic": "Lojiki ya semmušo", "Classical-Logic": "Lojiki ya bogologolo",
+    "Non-Classical-Logic": "Lojiki yeo e sego ya bogologolo", "Infomal-Logic": "Lojiki ya go se be semmušo",
+    Mathematics: "Dipalo", Medicine: "Bongaka", Philosophy: "Filosofi",
+    Physics: "Fisiki", Politics: "Dipolotiki", Psychology: "Psycholoji",
+    Sociology: "Sosioloji", Statistics: "Dipalopalo",
+    "Descriptive-Statistics": "Dipalopalo tša tlhaloso", "Inferential-Statistics": "Dipalopalo tša kgopolo",
+    Collaboration: "Tšhomišano", "Learn-Math-From-Scratch": "Ithute dipalo go tloga mathomong",
+    "Bayesian-Statistics": "Dipalopalo tša Bayes", "Mathematical-Statistics": "Dipalopalo tša dipalo",
+    "Mathematical-Logic": "Lojiki ya dipalo", Architecture: "Boagi",
+    Gastronomy: "Gastronomi", Sports: "Dipapadi",
+};
+
+export const CATEGORY_LABELS_BO: Record<string, string> = {
+    Base: "གཞི་རྩ", Aesthetics: "མཛེས་རིག", Agriculture: "རྩི་ཤིང་རིག",
+    Anthropology: "མིའི་རིགས་རིག", Arts: "རྩེད་གཞས", Astronomy: "གནམ་རིག",
+    Biology: "སྲོག་ཆགས་རིག", Chemistry: "རྫས་འགྱུར་རིག", Computing: "རྩིས་འཁོར་རིག",
+    Economics: "དཔལ་འབྱོར་རིག", Engineering: "ལག་རིག", Ethics: "སྙིང་སྟོབས",
+    Geology: "ས་རིག", History: "ལོ་རྒྱུས", Law: "ཁྲིམས",
+    Linguistics: "སྐད་རིག", Literature: "རྩོམ་རིག", Logic: "དཔྱད་རིག",
+    "Formal-Logic": "དཔྱད་རིག་རྒྱུན་སྲོལ", "Classical-Logic": "དཔྱད་རིག་སྲོལ་རྙིང",
+    "Non-Classical-Logic": "དཔྱད་རིག་སྲོལ་རྙིང་མིན", "Infomal-Logic": "དཔྱད་རིག་འཆར་མེད",
+    Mathematics: "རྩིས་རིག", Medicine: "སྨན་རིག", Philosophy: "དབུ་མ",
+    Physics: "འགྲོན་རིག", Politics: "སྲིད་དོན", Psychology: "སེམས་རིག",
+    Sociology: "སྤྱི་ཚོགས་རིག", Statistics: "གྲངས་རྩིས",
+    "Descriptive-Statistics": "ངོ་སྤྲོད་གྲངས་རྩིས", "Inferential-Statistics": "དོན་བསམ་གྲངས་རྩིས",
+    Collaboration: "མཉམ་རུབ", "Learn-Math-From-Scratch": "རྩིས་རིག་གཞི་ནས་སློབ",
+    "Bayesian-Statistics": "བེས་གྲངས་རྩིས", "Mathematical-Statistics": "རྩིས་རིག་གྲངས་རྩིས",
+    "Mathematical-Logic": "རྩིས་རིག་དཔྱད་རིག", Architecture: "ཁང་རིག",
+    Gastronomy: "ཟས་རིག", Sports: "རྩེད་རིག",
+};
+
+export const CATEGORY_LABELS_AS: Record<string, string> = {
+    Base: "ভিত্তি", Aesthetics: "নন্দনতত্ত্ব", Agriculture: "কৃষি",
+    Anthropology: "মানববিদ্যা", Arts: "কলাসমূহ", Astronomy: "জ্যোতিষ",
+    Biology: "জীৱবিজ্ঞান", Chemistry: "ৰসায়ন", Computing: "কম্পিউটিং",
+    Economics: "অৰ্থনীতি", Engineering: "অভিযান্ত্ৰিক", Ethics: "নীতিশাস্ত্ৰ",
+    Geology: "ভূতত্ত্ব", History: "ইতিহাস", Law: "আইন",
+    Linguistics: "ভাষাবিজ্ঞান", Literature: "সাহিত্য", Logic: "যুক্তিবিদ্যা",
+    "Formal-Logic": "আনুষ্ঠানিক যুক্তিবিদ্যা", "Classical-Logic": "ক্লাসিকেল যুক্তিবিদ্যা",
+    "Non-Classical-Logic": "অ-ক্লাসিকেল যুক্তিবিদ্যা", "Infomal-Logic": "অনানুষ্ঠানিক যুক্তিবিদ্যা",
+    Mathematics: "গণিত", Medicine: "চিকিৎসা", Philosophy: "দৰ্শন",
+    Physics: "পদাৰ্থবিজ্ঞান", Politics: "ৰাজনীতি", Psychology: "মনোবিজ্ঞান",
+    Sociology: "সমাজবিজ্ঞান", Statistics: "পৰিসংখ্যা",
+    "Descriptive-Statistics": "বৰ্ণনামূলক পৰিসংখ্যা", "Inferential-Statistics": "অনুমানমূলক পৰিসংখ্যা",
+    Collaboration: "সহযোগিতা", "Learn-Math-From-Scratch": "শুৰুৰ পৰা গণিত শিকক",
+    "Bayesian-Statistics": "বেইছীয়ান পৰিসংখ্যা", "Mathematical-Statistics": "গাণিতিক পৰিসংখ্যা",
+    "Mathematical-Logic": "গাণিতিক যুক্তিবিদ্যা", Architecture: "স্থাপত্য",
+    Gastronomy: "ৰন্ধনশিল্প", Sports: "ক্ৰীড়া",
+};
+
+export const CATEGORY_LABELS_OR: Record<string, string> = {
+    Base: "ମୂଳ", Aesthetics: "ସୌନ୍ଦର୍ଯ୍ୟ", Agriculture: "କୃଷି",
+    Anthropology: "ମାନବବିଜ୍ଞାନ", Arts: "କଳା", Astronomy: "ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ",
+    Biology: "ଜୀବବିଜ୍ଞାନ", Chemistry: "ରସାୟନ", Computing: "କମ୍ପ୍ୟୁଟିଂ",
+    Economics: "ଅର୍ଥନୀତି", Engineering: "ଇଞ୍ଜିନିୟରିଂ", Ethics: "ନୀତିବିଜ୍ଞାନ",
+    Geology: "ଭୂବିଜ୍ଞାନ", History: "ଇତିହାସ", Law: "ଆଇନ",
+    Linguistics: "ଭାଷାବିଜ୍ଞାନ", Literature: "ସାହିତ୍ୟ", Logic: "ତର୍କଶାସ୍ତ୍ର",
+    "Formal-Logic": "ଆନୁଷ୍ଠାନିକ ତର୍କ", "Classical-Logic": "କ୍ଲାସିକାଲ ତର୍କ",
+    "Non-Classical-Logic": "ଅକ୍ଲାସିକାଲ ତର୍କ", "Infomal-Logic": "ଅନାନୁଷ୍ଠାନିକ ତର୍କ",
+    Mathematics: "ଗଣିତ", Medicine: "ଚିକିତ୍ସା", Philosophy: "ଦର୍ଶନ",
+    Physics: "ପଦାର୍ଥବିଜ୍ଞାନ", Politics: "ରାଜନୀତି", Psychology: "ମନୋବିଜ୍ଞାନ",
+    Sociology: "ସମାଜବିଜ୍ଞାନ", Statistics: "ପରିସଂଖ୍ୟାନ",
+    "Descriptive-Statistics": "ବର୍ଣ୍ଣନାତ୍ମକ ପରିସଂଖ୍ୟାନ", "Inferential-Statistics": "ଅନୁମାନାତ୍ମକ ପରିସଂଖ୍ୟାନ",
+    Collaboration: "ସହଯୋଗ", "Learn-Math-From-Scratch": "ପ୍ରଥମରୁ ଗଣିତ ଶିଖନ୍ତୁ",
+    "Bayesian-Statistics": "ବେସିଆନ ପରିସଂଖ୍ୟାନ", "Mathematical-Statistics": "ଗାଣିତିକ ପରିସଂଖ୍ୟାନ",
+    "Mathematical-Logic": "ଗାଣିତିକ ତର୍କଶାସ୍ତ୍ର", Architecture: "ସ୍ଥାପତ୍ୟ",
+    Gastronomy: "ପାକଶାଳା", Sports: "କ୍ରୀଡ଼ା",
+};
+
+export const CATEGORY_LABELS_MAI: Record<string, string> = {
+    Base: "आधार", Aesthetics: "सौन्दर्यशास्त्र", Agriculture: "कृषि",
+    Anthropology: "मानवविज्ञान", Arts: "कला", Astronomy: "खगोल विज्ञान",
+    Biology: "जीव विज्ञान", Chemistry: "रसायन विज्ञान", Computing: "कम्प्यूटिंग",
+    Economics: "अर्थशास्त्र", Engineering: "इंजीनियरिंग", Ethics: "नीतिशास्त्र",
+    Geology: "भूविज्ञान", History: "इतिहास", Law: "कानून",
+    Linguistics: "भाषाविज्ञान", Literature: "साहित्य", Logic: "तर्कशास्त्र",
+    "Formal-Logic": "औपचारिक तर्क", "Classical-Logic": "क्लासिकल तर्क",
+    "Non-Classical-Logic": "अक्लासिकल तर्क", "Infomal-Logic": "अनौपचारिक तर्क",
+    Mathematics: "गणित", Medicine: "चिकित्सा", Philosophy: "दर्शन",
+    Physics: "भौतिक विज्ञान", Politics: "राजनीति", Psychology: "मनविज्ञान",
+    Sociology: "समाजशास्त्र", Statistics: "सांख्यिकी",
+    "Descriptive-Statistics": "वर्णनात्मक सांख्यिकी", "Inferential-Statistics": "अनुमानात्मक सांख्यिकी",
+    Collaboration: "सहयोग", "Learn-Math-From-Scratch": "शुरू सँ गणित सीखू",
+    "Bayesian-Statistics": "बेसीयन सांख्यिकी", "Mathematical-Statistics": "गणितीय सांख्यिकी",
+    "Mathematical-Logic": "गणितीय तर्क", Architecture: "वास्तुकला",
+    Gastronomy: "पाककला", Sports: "खेल",
+};
+
+export const CATEGORY_LABELS_BHO: Record<string, string> = {
+    Base: "आधार", Aesthetics: "सौन्दर्यशास्त्र", Agriculture: "कृषि",
+    Anthropology: "मानवविज्ञान", Arts: "कला", Astronomy: "खगोल विज्ञान",
+    Biology: "जीव विज्ञान", Chemistry: "रसायन विज्ञान", Computing: "कम्प्यूटिंग",
+    Economics: "अर्थशास्त्र", Engineering: "इंजीनियरिंग", Ethics: "नीतिशास्त्र",
+    Geology: "भूविज्ञान", History: "इतिहास", Law: "कानून",
+    Linguistics: "भाषाविज्ञान", Literature: "साहित्य", Logic: "तर्कशास्त्र",
+    "Formal-Logic": "औपचारिक तर्क", "Classical-Logic": "क्लासिकल तर्क",
+    "Non-Classical-Logic": "अक्लासिकल तर्क", "Infomal-Logic": "अनौपचारिक तर्क",
+    Mathematics: "गणित", Medicine: "चिकित्सा", Philosophy: "दर्शन",
+    Physics: "भौतिक विज्ञान", Politics: "राजनीति", Psychology: "मनोविज्ञान",
+    Sociology: "समाजशास्त्र", Statistics: "सांख्यिकी",
+    "Descriptive-Statistics": "वर्णनात्मक सांख्यिकी", "Inferential-Statistics": "अनुमानात्मक सांख्यिकी",
+    Collaboration: "सहयोग", "Learn-Math-From-Scratch": "शुरू से गणित सीखीं",
+    "Bayesian-Statistics": "बायेसियन सांख्यिकी", "Mathematical-Statistics": "गणितीय सांख्यिकी",
+    "Mathematical-Logic": "गणितीय तर्क", Architecture: "वास्तुकला",
+    Gastronomy: "पाककला", Sports: "खेल",
+};
+
+export const CATEGORY_LABELS_DOI: Record<string, string> = {
+    Base: "आधार", Aesthetics: "सौंदर्यशास्त्र", Agriculture: "कृषि",
+    Anthropology: "मानवविज्ञान", Arts: "कला", Astronomy: "खगोल विज्ञान",
+    Biology: "जीव विज्ञान", Chemistry: "रसायन विज्ञान", Computing: "कम्प्यूटिंग",
+    Economics: "अर्थशास्त्र", Engineering: "इंजीनियरिंग", Ethics: "नीतिशास्त्र",
+    Geology: "भूविज्ञान", History: "इतिहास", Law: "कानून",
+    Linguistics: "भाषाविज्ञान", Literature: "साहित्य", Logic: "तर्कशास्त्र",
+    "Formal-Logic": "औपचारिक तर्क", "Classical-Logic": "क्लासिकल तर्क",
+    "Non-Classical-Logic": "अक्लासिकल तर्क", "Infomal-Logic": "अनौपचारिक तर्क",
+    Mathematics: "गणित", Medicine: "चिकित्सा", Philosophy: "दर्शन",
+    Physics: "भौतिक विज्ञान", Politics: "राजनीति", Psychology: "मनोविज्ञान",
+    Sociology: "समाजशास्त्र", Statistics: "सांख्यिकी",
+    "Descriptive-Statistics": "वर्णनात्मक सांख्यिकी", "Inferential-Statistics": "अनुमानात्मक सांख्यिकी",
+    Collaboration: "सहयोग", "Learn-Math-From-Scratch": "शुरुआत तोलैं गणित सिको",
+    "Bayesian-Statistics": "बायेसियन सांख्यिकी", "Mathematical-Statistics": "गणितीय सांख्यिकी",
+    "Mathematical-Logic": "गणितीय तर्क", Architecture: "वास्तुकला",
+    Gastronomy: "पाककला", Sports: "खेल",
+};
+
+export const CATEGORY_LABELS_KOK: Record<string, string> = {
+    Base: "पाय", Aesthetics: "सौंदर्यशास्त्र", Agriculture: "कृषि",
+    Anthropology: "मानवविज्ञान", Arts: "कला", Astronomy: "खगोलशास्त्र",
+    Biology: "जीवशास्त्र", Chemistry: "रसायनशास्त्र", Computing: "संगणकीकरण",
+    Economics: "अर्थशास्त्र", Engineering: "अभियंत्रिकी", Ethics: "नीतिशास्त्र",
+    Geology: "भूविज्ञान", History: "इतिहास", Law: "कायदा",
+    Linguistics: "भाषाशास्त्र", Literature: "साहित्य", Logic: "तर्कशास्त्र",
+    "Formal-Logic": "औपचारिक तर्कशास्त्र", "Classical-Logic": "शास्त्रीय तर्कशास्त्र",
+    "Non-Classical-Logic": "अशास्त्रीय तर्कशास्त्र", "Infomal-Logic": "अनौपचारिक तर्कशास्त्र",
+    Mathematics: "गणित", Medicine: "वैद्यकशास्त्र", Philosophy: "तत्त्वज्ञान",
+    Physics: "भौतिकशास्त्र", Politics: "राजकारण", Psychology: "मानसशास्त्र",
+    Sociology: "समाजशास्त्र", Statistics: "सांख्यिकी",
+    "Descriptive-Statistics": "वर्णनात्मक सांख्यिकी", "Inferential-Statistics": "अनुमानात्मक सांख्यिकी",
+    Collaboration: "सहकार्य", "Learn-Math-From-Scratch": "आदिंतले गणित शिकात",
+    "Bayesian-Statistics": "बायेसियन सांख्यिकी", "Mathematical-Statistics": "गणितीय सांख्यिकी",
+    "Mathematical-Logic": "गणितीय तर्कशास्त्र", Architecture: "वास्तुकला",
+    Gastronomy: "पाककला", Sports: "क्रीडा",
+};
+
+export const CATEGORY_LABELS_KS: Record<string, string> = {
+    Base: "بنیاد", Aesthetics: "جماليات", Agriculture: "زراعت",
+    Anthropology: "انسانیات", Arts: "فن", Astronomy: "فلکیات",
+    Biology: "حياتیات", Chemistry: "کیمیا", Computing: "کمپیوٹنگ",
+    Economics: "اقتصاديات", Engineering: "انجینئرنگ", Ethics: "اخلاقیات",
+    Geology: "زمینيات", History: "تواريخ", Law: "قانون",
+    Linguistics: "لسانیات", Literature: "ادب", Logic: "منطق",
+    "Formal-Logic": "رسمی منطق", "Classical-Logic": "کلاسیکی منطق",
+    "Non-Classical-Logic": "غیر کلاسیکی منطق", "Infomal-Logic": "غیر رسمی منطق",
+    Mathematics: "رياضيات", Medicine: "طب", Philosophy: "فلسفہ",
+    Physics: "طبیعات", Politics: "سیاست", Psychology: "نفسیات",
+    Sociology: "سماجيات", Statistics: "شماريات",
+    "Descriptive-Statistics": "تفصیلی شماريات", "Inferential-Statistics": "استنباطی شماريات",
+    Collaboration: "تعاون", "Learn-Math-From-Scratch": "ریاضیات ابتدا سے سیکھو",
+    "Bayesian-Statistics": "بایسی شماريات", "Mathematical-Statistics": "ریاضی شماريات",
+    "Mathematical-Logic": "ریاضی منطق", Architecture: "تعمیرات",
+    Gastronomy: "خوراکیات", Sports: "کھيل",
+};
+
+export const CATEGORY_LABELS_SD: Record<string, string> = {
+    Base: "بنياد", Aesthetics: "سعوديتي", Agriculture: "زراعت",
+    Anthropology: "انسانيات", Arts: "فن", Astronomy: "فلڪيات",
+    Biology: "حياتيات", Chemistry: "کيميا", Computing: "کمپيوٽنگ",
+    Economics: "اقتصاديات", Engineering: "انجنيئرنگ", Ethics: "اخلاقيات",
+    Geology: "زمينيات", History: "تاريخ", Law: "قانون",
+    Linguistics: "لسانيات", Literature: "ادب", Logic: "منطق",
+    "Formal-Logic": "رسمي منطق", "Classical-Logic": "ڪلاسيکي منطق",
+    "Non-Classical-Logic": "غير ڪلاسيکي منطق", "Infomal-Logic": "غير رسمي منطق",
+    Mathematics: "رياضيات", Medicine: "طب", Philosophy: "فلسفو",
+    Physics: "طبيعات", Politics: "سياست", Psychology: "نفسيات",
+    Sociology: "سماجيات", Statistics: "شماريات",
+    "Descriptive-Statistics": "تفصيلي شماريات", "Inferential-Statistics": "استنباطي شماريات",
+    Collaboration: "تعاون", "Learn-Math-From-Scratch": "رياضيات ابتدا کان سکيو",
+    "Bayesian-Statistics": "بيئيشن شماريات", "Mathematical-Statistics": "رياضي شماريات",
+    "Mathematical-Logic": "رياضي منطق", Architecture: "تعميريات",
+    Gastronomy: "خوراکيات", Sports: "راند",
+};
+
+export const CATEGORY_LABELS_SAT: Record<string, string> = {
+    Base: "ᱢᱩᱞ", Aesthetics: "ᱥᱩᱱᱫᱚᱨ", Agriculture: "ᱪᱟᱥ",
+    Anthropology: "ᱦᱚᱲ ᱥᱟᱭᱮᱱᱥ", Arts: "ᱠᱚᱞᱟ", Astronomy: "ᱧᱩᱨ ᱥᱟᱭᱮᱱᱥ",
+    Biology: "ᱡᱤᱣ ᱥᱟᱭᱮᱱᱥ", Chemistry: "ᱨᱟᱥᱟᱭᱱ", Computing: "ᱠᱚᱢᱯᱭᱩᱴᱟᱨ",
+    Economics: "ᱮᱠᱚᱱᱚᱢᱤᱠᱥ", Engineering: "ᱤᱱᱡᱤᱱᱤᱭᱟᱨᱤᱝ", Ethics: "ᱮᱛᱷᱤᱠ",
+    Geology: "ᱵᱷᱩ ᱥᱟᱭᱮᱱᱥ", History: "ᱤᱛᱤᱦᱟᱥ", Law: "ᱠᱟᱱᱩᱱ",
+    Linguistics: "ᱯᱟᱹᱨᱥᱤ ᱥᱟᱭᱮᱱᱥ", Literature: "ᱥᱟᱦᱤᱛᱭ", Logic: "ᱞᱚᱡᱤᱠ",
+    "Formal-Logic": "ᱯᱷᱚᱨᱢᱟᱞ ᱞᱚᱡᱤᱠ", "Classical-Logic": "ᱠᱞᱟᱥᱤᱠᱟᱞ ᱞᱚᱡᱤᱠ",
+    "Non-Classical-Logic": "ᱠᱞᱟᱥᱤᱠᱟᱞ ᱵᱟᱝ ᱞᱚᱡᱤᱠ", "Infomal-Logic": "ᱵᱟᱝ ᱯᱷᱚᱨᱢᱟᱞ ᱞᱚᱡᱤᱠ",
+    Mathematics: "ᱢᱟᱛᱷ", Medicine: "ᱫᱟᱹᱣᱟᱹ ᱥᱟᱭᱮᱱᱥ", Philosophy: "ᱯᱷᱤᱞᱚᱥᱚᱯᱷ",
+    Physics: "ᱯᱷᱤᱡᱤᱠᱥ", Politics: "ᱨᱟᱡᱽᱱᱤᱛᱤ", Psychology: "ᱢᱚᱱ ᱥᱟᱭᱮᱱᱥ",
+    Sociology: "ᱥᱚᱥᱤᱭᱚᱞᱚᱡᱤ", Statistics: "ᱥᱟᱝᱠᱷᱭᱟ",
+    "Descriptive-Statistics": "ᱵᱚᱨᱱᱚᱱ ᱥᱟᱝᱠᱷᱭᱟ", "Inferential-Statistics": "ᱚᱱᱩᱢᱟᱱ ᱥᱟᱝᱠᱷᱭᱟ",
+    Collaboration: "ᱥᱟᱹᱭᱚᱜ", "Learn-Math-From-Scratch": "ᱢᱟᱛᱷ ᱥᱮᱲᱮ ᱪᱮᱫ",
+    "Bayesian-Statistics": "ᱵᱮᱭᱮᱥ ᱥᱟᱝᱠᱷᱭᱟ", "Mathematical-Statistics": "ᱢᱟᱛᱷ ᱥᱟᱝᱠᱷᱭᱟ",
+    "Mathematical-Logic": "ᱢᱟᱛᱷ ᱞᱚᱡᱤᱠ", Architecture: "ᱵᱤᱞᱰᱤᱝ",
+    Gastronomy: "ᱡᱚᱢᱟᱜ", Sports: "ᱠᱷᱮᱞ",
+};
+
+export const CATEGORY_LABELS_MNI: Record<string, string> = {
+    Base: "মরক", Aesthetics: "সৌন্দর্যশাস্ত্র", Agriculture: "লোকশিং",
+    Anthropology: "মীওইব", Arts: "ইশিগল", Astronomy: "থওনমি",
+    Biology: "জীববিজ্ঞান", Chemistry: "রসায়ন", Computing: "কম্পিউটিং",
+    Economics: "অর্থনীতি", Engineering: "ইঞ্জিনিয়ারিং", Ethics: "নীতি",
+    Geology: "লাইপাক", History: "নমদিস", Law: "লইশাব",
+    Linguistics: "লোলবিজ্ঞান", Literature: "লিরিক", Logic: "তর্ক",
+    "Formal-Logic": "ফরমাল লজিক", "Classical-Logic": "ক্লাসিকল লজিক",
+    "Non-Classical-Logic": "নন-ক্লাসিকল লজিক", "Infomal-Logic": "ইনফরমাল লজিক",
+    Mathematics: "মাশিক", Medicine: "হীৎ", Philosophy: "দর্শন",
+    Physics: "ফিজিক্স", Politics: "রাজনীতি", Psychology: "মনোবিজ্ঞান",
+    Sociology: "সমাজবিজ্ঞান", Statistics: "পরিসংখ্যা",
+    "Descriptive-Statistics": "বর্ণনামূলক পরিসংখ্যা", "Inferential-Statistics": "অনুমানমূলক পরিসংখ্যা",
+    Collaboration: "খোন্নব", "Learn-Math-From-Scratch": "আহাঙ্কি মাশিক লাম",
+    "Bayesian-Statistics": "বেইজিয়ান পরিসংখ্যা", "Mathematical-Statistics": "গাণিতিক পরিসংখ্যা",
+    "Mathematical-Logic": "গাণিতিক তর্ক", Architecture: "থ্রুং",
+    Gastronomy: "চকচৈ", Sports: "খেল",
+};
+
+export const CATEGORY_LABELS_PAM: Record<string, string> = {
+    Base: "Pundasyun", Aesthetics: "Estetika", Agriculture: "Agrikultura",
+    Anthropology: "Antropolohiya", Arts: "Sining", Astronomy: "Astronomiya",
+    Biology: "Biyolohiya", Chemistry: "Kemika", Computing: "Kompyuter",
+    Economics: "Ekonomiya", Engineering: "Inhenyeriya", Ethics: "Etika",
+    Geology: "Heolohiya", History: "Kasaysayan", Law: "Batas",
+    Linguistics: "Lingguwistika", Literature: "Literatura", Logic: "Lohika",
+    "Formal-Logic": "Pormal a lohika", "Classical-Logic": "Klasikal a lohika",
+    "Non-Classical-Logic": "Non-klasikal a lohika", "Infomal-Logic": "Impormal a lohika",
+    Mathematics: "Matematika", Medicine: "Medisina", Philosophy: "Pilosopiya",
+    Physics: "Pisika", Politics: "Pulitika", Psychology: "Sikolohiya",
+    Sociology: "Sosyolohiya", Statistics: "Estadistika",
+    "Descriptive-Statistics": "Deskriptibong estadistika", "Inferential-Statistics": "Inferensyal a estadistika",
+    Collaboration: "Pagtutulungan", "Learn-Math-From-Scratch": "Magturu Matematika manibat",
+    "Bayesian-Statistics": "Bayesian estadistika", "Mathematical-Statistics": "Matematikal estadistika",
+    "Mathematical-Logic": "Matematikal lohika", Architecture: "Arkitektura",
+    Gastronomy: "Gastronomiya", Sports: "Isports",
+};
+
+export const CATEGORY_LABELS_PAG: Record<string, string> = {
+    Base: "Salog", Aesthetics: "Estetika", Agriculture: "Agrikultura",
+    Anthropology: "Antropolohiya", Arts: "Arte", Astronomy: "Astronomiya",
+    Biology: "Biyolohiya", Chemistry: "Kemika", Computing: "Kompyuter",
+    Economics: "Ekonomiya", Engineering: "Inhenyeriya", Ethics: "Etika",
+    Geology: "Heolohiya", History: "Historia", Law: "Batas",
+    Linguistics: "Linggwistika", Literature: "Literatura", Logic: "Lohika",
+    "Formal-Logic": "Formal a lohika", "Classical-Logic": "Klasikal a lohika",
+    "Non-Classical-Logic": "Agawat klasikal a lohika", "Infomal-Logic": "Informal a lohika",
+    Mathematics: "Matematika", Medicine: "Medisina", Philosophy: "Pilosopiya",
+    Physics: "Pisika", Politics: "Politika", Psychology: "Sikolohiya",
+    Sociology: "Sosyolohiya", Statistics: "Estadistika",
+    "Descriptive-Statistics": "Deskriptibo estadistika", "Inferential-Statistics": "Inferensyal estadistika",
+    Collaboration: "Tulungan", "Learn-Math-From-Scratch": "Matematika manlapud ugor",
+    "Bayesian-Statistics": "Bayesian estadistika", "Mathematical-Statistics": "Matematikal estadistika",
+    "Mathematical-Logic": "Matematikal lohika", Architecture: "Arkitektura",
+    Gastronomy: "Gastronomiya", Sports: "Isports",
+};
+
+export const CATEGORY_LABELS_ILO: Record<string, string> = {
+    Base: "Pudno", Aesthetics: "Estetika", Agriculture: "Agrikultura",
+    Anthropology: "Antropolohiya", Arts: "Sining", Astronomy: "Astronomiya",
+    Biology: "Biolohia", Chemistry: "Kemika", Computing: "Kompyuter",
+    Economics: "Ekonomika", Engineering: "Inhenieria", Ethics: "Etika",
+    Geology: "Heolohia", History: "Pakasaritaan", Law: "Linteg",
+    Linguistics: "Linggwistika", Literature: "Literatura", Logic: "Lohika",
+    "Formal-Logic": "Pormal a lohika", "Classical-Logic": "Klasikal a lohika",
+    "Non-Classical-Logic": "Saan a klasikal a lohika", "Infomal-Logic": "Di pormal a lohika",
+    Mathematics: "Matematika", Medicine: "Medisina", Philosophy: "Pilosopia",
+    Physics: "Pisika", Politics: "Politika", Psychology: "Sikolohia",
+    Sociology: "Sosiolohia", Statistics: "Estadistika",
+    "Descriptive-Statistics": "Deskriptibo a estadistika", "Inferential-Statistics": "Inferensial a estadistika",
+    Collaboration: "Kooperasion", "Learn-Math-From-Scratch": "Agsursuro ti matematika manipud iti rugi",
+    "Bayesian-Statistics": "Bayesian estadistika", "Mathematical-Statistics": "Matematikal estadistika",
+    "Mathematical-Logic": "Matematikal lohika", Architecture: "Arkitektura",
+    Gastronomy: "Gastronomiya", Sports: "Ay-ay",
+};
+
+export const CATEGORY_LABELS_BCL: Record<string, string> = {
+    Base: "Mga pundasyon", Aesthetics: "Estetika", Agriculture: "Agrikultura",
+    Anthropology: "Antropolohiya", Arts: "Mga Sining", Astronomy: "Astronomiya",
+    Biology: "Biyolohiya", Chemistry: "Kimika", Computing: "Kompyuter",
+    Economics: "Ekonomiya", Engineering: "Inhenyeriya", Ethics: "Etika",
+    Geology: "Heolohiya", History: "Kasaysayan", Law: "Batas",
+    Linguistics: "Lingguwistika", Literature: "Literatura", Logic: "Lohika",
+    "Formal-Logic": "Pormal na Lohika", "Classical-Logic": "Klasikal na Lohika",
+    "Non-Classical-Logic": "Dai-klasikal na Lohika", "Infomal-Logic": "Impormal na Lohika",
+    Mathematics: "Matematika", Medicine: "Medisina", Philosophy: "Pilosopiya",
+    Physics: "Pisika", Politics: "Politika", Psychology: "Sikolohiya",
+    Sociology: "Sosyolohiya", Statistics: "Estadistika",
+    "Descriptive-Statistics": "Deskriptibong Estadistika", "Inferential-Statistics": "Inferensyal na Estadistika",
+    Collaboration: "Kooperasyon", "Learn-Math-From-Scratch": "Magadanay nin Matematika gikan sa simulaan",
+    "Bayesian-Statistics": "Bayesian Estadistika", "Mathematical-Statistics": "Matematikal na Estadistika",
+    "Mathematical-Logic": "Matematikal na Lohika", Architecture: "Arkitektura",
+    Gastronomy: "Gastronomiya", Sports: "Isports",
+};
+
+export const CATEGORY_LABELS_WAR: Record<string, string> = {
+    Base: "Mga pundasyon", Aesthetics: "Estetika", Agriculture: "Agrikultura",
+    Anthropology: "Antropolohiya", Arts: "Mga Arte", Astronomy: "Astronomiya",
+    Biology: "Biyolohiya", Chemistry: "Kimika", Computing: "Kompyuter",
+    Economics: "Ekonomiya", Engineering: "Inhenyeriya", Ethics: "Etika",
+    Geology: "Heolohiya", History: "Kasaysayan", Law: "Balaod",
+    Linguistics: "Lingguwistika", Literature: "Literatura", Logic: "LoHika",
+    "Formal-Logic": "Pormal nga Lohika", "Classical-Logic": "Klasikal nga Lohika",
+    "Non-Classical-Logic": "Diri-klasikal nga Lohika", "Infomal-Logic": "Impormal nga Lohika",
+    Mathematics: "Matematika", Medicine: "Medisina", Philosophy: "Pilosopiya",
+    Physics: "Pisika", Politics: "Politika", Psychology: "Sikolohiya",
+    Sociology: "Sosyolohiya", Statistics: "Estadistika",
+    "Descriptive-Statistics": "Deskriptibo nga Estadistika", "Inferential-Statistics": "Inferensyal nga Estadistika",
+    Collaboration: "Kooperasyon", "Learn-Math-From-Scratch": "Pag-aram han Matematika tikang ha pagtikang",
+    "Bayesian-Statistics": "Bayesian nga Estadistika", "Mathematical-Statistics": "Matematika nga Estadistika",
+    "Mathematical-Logic": "Matematika nga Lohika", Architecture: "Arkitektura",
+    Gastronomy: "Gastronomiya", Sports: "Isports",
+};
+
+export const CATEGORY_LABELS_HIL: Record<string, string> = {
+    Base: "Mga pundasyon", Aesthetics: "Estetika", Agriculture: "Agrikultura",
+    Anthropology: "Antropolohiya", Arts: "Mga Sining", Astronomy: "Astronomiya",
+    Biology: "Biyolohiya", Chemistry: "Kimika", Computing: "Kompyuter",
+    Economics: "Ekonomiya", Engineering: "Inhenyeriya", Ethics: "Etika",
+    Geology: "Heolohiya", History: "Kasaysayan", Law: "Balaod",
+    Linguistics: "Lingguwistika", Literature: "Literatura", Logic: "Lohika",
+    "Formal-Logic": "Pormal nga Lohika", "Classical-Logic": "Klasikal nga Lohika",
+    "Non-Classical-Logic": "Dili-klasikal nga Lohika", "Infomal-Logic": "Impormal nga Lohika",
+    Mathematics: "Matematika", Medicine: "Medisina", Philosophy: "Pilosopiya",
+    Physics: "Pisika", Politics: "Politika", Psychology: "Sikolohiya",
+    Sociology: "Sosyolohiya", Statistics: "Estadistika",
+    "Descriptive-Statistics": "Deskriptibo nga Estadistika", "Inferential-Statistics": "Inferensyal nga Estadistika",
+    Collaboration: "Kooperasyon", "Learn-Math-From-Scratch": "Pagtuon sang Matematika halin sa sugod",
+    "Bayesian-Statistics": "Bayesian nga Estadistika", "Mathematical-Statistics": "Matematikal nga Estadistika",
+    "Mathematical-Logic": "Matematikal nga Lohika", Architecture: "Arkitektura",
+    Gastronomy: "Gastronomiya", Sports: "Isports",
+};
+
+export const CATEGORY_LABELS_HNI: Record<string, string> = {
+    Base: "Base", Aesthetics: "Aesthetics", Agriculture: "Agriculture",
+    Anthropology: "Anthropology", Arts: "Arts", Astronomy: "Astronomy",
+    Biology: "Biology", Chemistry: "Chemistry", Computing: "Computing",
+    Economics: "Economics", Engineering: "Engineering", Ethics: "Ethics",
+    Geology: "Geology", History: "History", Law: "Law",
+    Linguistics: "Linguistics", Literature: "Literature", Logic: "Logic",
+    "Formal-Logic": "Formal Logic", "Classical-Logic": "Classical Logic",
+    "Non-Classical-Logic": "Non-Classical Logic", "Infomal-Logic": "Informal Logic",
+    Mathematics: "Mathematics", Medicine: "Medicine", Philosophy: "Philosophy",
+    Physics: "Physics", Politics: "Politics", Psychology: "Psychology",
+    Sociology: "Sociology", Statistics: "Statistics",
+    "Descriptive-Statistics": "Descriptive Statistics", "Inferential-Statistics": "Inferential Statistics",
+    Collaboration: "Collaboration", "Learn-Math-From-Scratch": "Learn Math From Scratch",
+    "Bayesian-Statistics": "Bayesian Statistics", "Mathematical-Statistics": "Mathematical Statistics",
+    "Mathematical-Logic": "Mathematical Logic", Architecture: "Architecture",
+    Gastronomy: "Gastronomy", Sports: "Sports",
+};
+
+export const CATEGORY_LABELS_ZZA: Record<string, string> = {
+    Base: "Bingeh", Aesthetics: "Estetîk", Agriculture: "Çandini",
+    Anthropology: "Antropolojî", Arts: "Huner", Astronomy: "Stêrknasî",
+    Biology: "Biyolojî", Chemistry: "Kîmya", Computing: "Kompîtur",
+    Economics: "Aborî", Engineering: "Endezyarî", Ethics: "Exlaq",
+    Geology: "Jeolojî", History: "Dîrok", Law: "Hiqûq",
+    Linguistics: "Zimannasî", Literature: "Wêje", Logic: "Mantıq",
+    "Formal-Logic": "Mantıqê fermî", "Classical-Logic": "Mantıqê klasîk",
+    "Non-Classical-Logic": "Mantıqê neklasîk", "Infomal-Logic": "Mantıqê nefermî",
+    Mathematics: "Matematîk", Medicine: "Bijîşkî", Philosophy: "Felsefe",
+    Physics: "Fîzîk", Politics: "Siyaset", Psychology: "Psîkolojî",
+    Sociology: "Civaknasî", Statistics: "Îstatîstîk",
+    "Descriptive-Statistics": "Îstatîstîka tarîfî", "Inferential-Statistics": "Îstatîstîka encamî",
+    Collaboration: "Hevkarî", "Learn-Math-From-Scratch": "Matematîk ji sıfır fêr bibe",
+    "Bayesian-Statistics": "Îstatîstîka Bayesî", "Mathematical-Statistics": "Îstatîstîka matematîkî",
+    "Mathematical-Logic": "Mantıqê matematîkî", Architecture: "Mîmarî",
+    Gastronomy: "Gastronomî", Sports: "Werzîş",
+};
+
+export const CATEGORY_LABELS_TK: Record<string, string> = {
+    Base: "Esasylar", Aesthetics: "Estetika", Agriculture: "Oba hojalyk",
+    Anthropology: "Antropologiýa", Arts: "Çeperçilik", Astronomy: "Astronomiýa",
+    Biology: "Biologiýa", Chemistry: "Himiýa", Computing: "Kompýuter ylymlary",
+    Economics: "Ykdysadyýet", Engineering: "Inženerçilik", Ethics: "Etika",
+    Geology: "Geologiýa", History: "Taryh", Law: "Hukuk",
+    Linguistics: "Dilbilim", Literature: "Edebiýat", Logic: "Logika",
+    "Formal-Logic": "Formal logika", "Classical-Logic": "Klassik logika",
+    "Non-Classical-Logic": "Klassik däl logika", "Infomal-Logic": "Resmi däl logika",
+    Mathematics: "Matematika", Medicine: "Medisin", Philosophy: "Filosofiýa",
+    Physics: "Fizika", Politics: "Syýasat", Psychology: "Psihologiýa",
+    Sociology: "Sosiologiýa", Statistics: "Statistika",
+    "Descriptive-Statistics": "Düşündirişli statistika", "Inferential-Statistics": "Çykaryjy statistika",
+    Collaboration: "Hyzmatdaşlyk", "Learn-Math-From-Scratch": "Matematiki basdan öwren",
+    "Bayesian-Statistics": "Baýesi statistika", "Mathematical-Statistics": "Matematiki statistika",
+    "Mathematical-Logic": "Matematiki logika", Architecture: "Arhitektura",
+    Gastronomy: "Gastronomiýa", Sports: "Sport",
+};
+
+export const CATEGORY_LABELS_KY: Record<string, string> = {
+    Base: "Негиздер", Aesthetics: "Эстетика", Agriculture: "Айыл чарба",
+    Anthropology: "Антропология", Arts: "Өнөр", Astronomy: "Астрономия",
+    Biology: "Биология", Chemistry: "Химия", Computing: "Компьютер илими",
+    Economics: "Экономика", Engineering: "Инженерия", Ethics: "Этика",
+    Geology: "Геология", History: "Тарых", Law: "Кукук",
+    Linguistics: "Тил илими", Literature: "Адабият", Logic: "Логика",
+    "Formal-Logic": "Формалдык логика", "Classical-Logic": "Классикалык логика",
+    "Non-Classical-Logic": "Классикалык эмес логика", "Infomal-Logic": "Формалдык эмес логика",
+    Mathematics: "Математика", Medicine: "Медицина", Philosophy: "Философия",
+    Physics: "Физика", Politics: "Саясат", Psychology: "Психология",
+    Sociology: "Социология", Statistics: "Статистика",
+    "Descriptive-Statistics": "Сыпаттоочу статистика", "Inferential-Statistics": "Корутунду статистика",
+    Collaboration: "Кызматташуу", "Learn-Math-From-Scratch": "Математиканы башынан үйрөнүү",
+    "Bayesian-Statistics": "Байес статистикасы", "Mathematical-Statistics": "Математикалык статистика",
+    "Mathematical-Logic": "Математикалык логика", Architecture: "Архитектура",
+    Gastronomy: "Гастрономия", Sports: "Спорт",
+};
+
+export const CATEGORY_LABELS_TT: Record<string, string> = {
+    Base: "Нигезләр", Aesthetics: "Эстетика", Agriculture: "Авыл хуҗалыгы",
+    Anthropology: "Антропология", Arts: "Сәнгать", Astronomy: "Астрономия",
+    Biology: "Биология", Chemistry: "Химия", Computing: "Информатика",
+    Economics: "Икътисад", Engineering: "Инженерия", Ethics: "Этика",
+    Geology: "Геология", History: "Тарих", Law: "Хокук",
+    Linguistics: "Тел белеме", Literature: "Әдәбият", Logic: "Логика",
+    "Formal-Logic": "Формаль логика", "Classical-Logic": "Классик логика",
+    "Non-Classical-Logic": "Классик булмаган логика", "Infomal-Logic": "Формаль булмаган логика",
+    Mathematics: "Математика", Medicine: "Медицина", Philosophy: "Фәлсәфә",
+    Physics: "Физика", Politics: "Сәясәт", Psychology: "Психология",
+    Sociology: "Социология", Statistics: "Статистика",
+    "Descriptive-Statistics": "Тасвирлау статистикасы", "Inferential-Statistics": "Чыгару статистикасы",
+    Collaboration: "Хезмәттәшлек", "Learn-Math-From-Scratch": "Математиканы башыннан өйрән",
+    "Bayesian-Statistics": "Байес статистикасы", "Mathematical-Statistics": "Математик статистика",
+    "Mathematical-Logic": "Математик логика", Architecture: "Архитектура",
+    Gastronomy: "Гастрономия", Sports: "Спорт",
+};
+
+export const CATEGORY_LABELS_BA: Record<string, string> = {
+    Base: "Нигеҙҙәр", Aesthetics: "Эстетика", Agriculture: "Ауыл хужалығы",
+    Anthropology: "Антропология", Arts: "Сәнғәт", Astronomy: "Астрономия",
+    Biology: "Биология", Chemistry: "Химия", Computing: "Информатика",
+    Economics: "Иҡтисад", Engineering: "Инженерия", Ethics: "Этика",
+    Geology: "Геология", History: "Тарих", Law: "Хоҡуҡ",
+    Linguistics: "Тел белеме", Literature: "Әҙәбиәт", Logic: "Логика",
+    "Formal-Logic": "Формаль логика", "Classical-Logic": "Классик логика",
+    "Non-Classical-Logic": "Классик булмаған логика", "Infomal-Logic": "Формаль булмаған логика",
+    Mathematics: "Математика", Medicine: "Медицина", Philosophy: "Фәлсәфә",
+    Physics: "Физика", Politics: "Сәйәсәт", Psychology: "Психология",
+    Sociology: "Социология", Statistics: "Статистика",
+    "Descriptive-Statistics": "Тасуирлау статистикаһы", "Inferential-Statistics": "Ҡыйынылыҡтар статистикаһы",
+    Collaboration: "Хеҙмәттәшлек", "Learn-Math-From-Scratch": "Математиканы башынан өйрәнеү",
+    "Bayesian-Statistics": "Байес статистикаһы", "Mathematical-Statistics": "Математик статистика",
+    "Mathematical-Logic": "Математик логика", Architecture: "Архитектура",
+    Gastronomy: "Гастрономия", Sports: "Спорт",
+};
+
+export const CATEGORY_LABELS_CV: Record<string, string> = {
+    Base: "Никӗссем", Aesthetics: "Эстетика", Agriculture: "Ата хуҫалӑх",
+    Anthropology: "Антропологи", Arts: "Ӑса туйӑм", Astronomy: "Астрономи",
+    Biology: "Биологи", Chemistry: "Хими", Computing: "Информатика",
+    Economics: "Экономика", Engineering: "Инженери", Ethics: "Этика",
+    Geology: "Геологи", History: "Истори", Law: "Хуҫалӑх",
+    Linguistics: "Чӗлхе илмӗш", Literature: "Литература", Logic: "Логика",
+    "Formal-Logic": "Формаллӑ логика", "Classical-Logic": "Классиллӗ логика",
+    "Non-Classical-Logic": "Классакан мар логика", "Infomal-Logic": "Формаллӑ мар логика",
+    Mathematics: "Математика", Medicine: "Медицина", Philosophy: "Философи",
+    Physics: "Физика", Politics: "Политика", Psychology: "Психологи",
+    Sociology: "Социологи", Statistics: "Статистика",
+    "Descriptive-Statistics": "Тӑрӑхлаштарни статистика", "Inferential-Statistics": "Тӑвӑмлӑ статистика",
+    Collaboration: "Хӑвасса", "Learn-Math-From-Scratch": "Математика пуҫламашран вӗрен",
+    "Bayesian-Statistics": "Байес статистика", "Mathematical-Statistics": "Математика статистика",
+    "Mathematical-Logic": "Математика логика", Architecture: "Архитектура",
+    Gastronomy: "Гастрономи", Sports: "Спорт",
+};
+
+export const CATEGORY_LABELS_TG: Record<string, string> = {
+    Base: "Асосҳо", Aesthetics: "Эстетика", Agriculture: "Кишоварзӣ",
+    Anthropology: "Антропология", Arts: "Санъат", Astronomy: "Ахтаршиносӣ",
+    Biology: "Биология", Chemistry: "Кимё", Computing: "Информатика",
+    Economics: "Иқтисод", Engineering: "Муҳандисӣ", Ethics: "Ахлоқ",
+    Geology: "Геология", History: "Таърих", Law: "Ҳуқуқ",
+    Linguistics: "Забоншиносӣ", Literature: "Адабиёт", Logic: "Мантиқ",
+    "Formal-Logic": "Мантиқи расмӣ", "Classical-Logic": "Мантиқи классикӣ",
+    "Non-Classical-Logic": "Мантиқи ғайриклассикӣ", "Infomal-Logic": "Мантиқи ғайрирасмӣ",
+    Mathematics: "Математика", Medicine: "Пизишкӣ", Philosophy: "Фалсафа",
+    Physics: "Физика", Politics: "Сиёсат", Psychology: "Равоншиносӣ",
+    Sociology: "Ҷомеашиносӣ", Statistics: "Омор",
+    "Descriptive-Statistics": "Омори тавсифӣ", "Inferential-Statistics": "Омори хулосавӣ",
+    Collaboration: "Ҳамкорӣ", "Learn-Math-From-Scratch": "Математикаро аз аввал омӯхтан",
+    "Bayesian-Statistics": "Омори Байесӣ", "Mathematical-Statistics": "Омори риёзӣ",
+    "Mathematical-Logic": "Мантиқи риёзӣ", Architecture: "Меъморӣ",
+    Gastronomy: "Гастрономия", Sports: "Варзиш",
+};
+
+export const CATEGORY_LABELS_GN: Record<string, string> = {
+    Base: "Ypykue", Aesthetics: "Estética", Agriculture: "Agro",
+    Anthropology: "Antropolojía", Arts: "Arte", Astronomy: "Astronomía",
+    Biology: "Biolojía", Chemistry: "Kimika", Computing: "Informática",
+    Economics: "Economía", Engineering: "Ingeniería", Ethics: "Ética",
+    Geology: "Geolojía", History: "Tembiasakue", Law: "Derecho",
+    Linguistics: "Lingüística", Literature: "Literatura", Logic: "Lógica",
+    "Formal-Logic": "Lógica formal", "Classical-Logic": "Lógica clásica",
+    "Non-Classical-Logic": "Lógica no clásica", "Infomal-Logic": "Lógica informal",
+    Mathematics: "Matemática", Medicine: "Pohã", Philosophy: "Filosofía",
+    Physics: "Física", Politics: "Política", Psychology: "Psikolojía",
+    Sociology: "Sosiolojía", Statistics: "Estadística",
+    "Descriptive-Statistics": "Estadística descriptiva", "Inferential-Statistics": "Estadística inferencial",
+    Collaboration: "Ñopytyvõ", "Learn-Math-From-Scratch": "Eikuaa matemática oñepyrũ guive",
+    "Bayesian-Statistics": "Estadística bayesiana", "Mathematical-Statistics": "Estadística matemática",
+    "Mathematical-Logic": "Lógica matemática", Architecture: "Arquitectura",
+    Gastronomy: "Gastronomía", Sports: "Jokuái",
+};
+
+export const CATEGORY_LABELS_QU: Record<string, string> = {
+    Base: "Qallariy", Aesthetics: "Estética", Agriculture: "Allpa llamk'ay",
+    Anthropology: "Anthropolojía", Arts: "Arte", Astronomy: "Astronomía",
+    Biology: "Biolojía", Chemistry: "Kimika", Computing: "Computación",
+    Economics: "Economía", Engineering: "Ingeniería", Ethics: "Etica",
+    Geology: "Geolojía", History: "Historia", Law: "Ley",
+    Linguistics: "Simi yachay", Literature: "Literatura", Logic: "Lójica",
+    "Formal-Logic": "Lójica formal", "Classical-Logic": "Lójica clásica",
+    "Non-Classical-Logic": "Mana clásica lójica", "Infomal-Logic": "Lójica informal",
+    Mathematics: "Matemática", Medicine: "Hampi", Philosophy: "Filosofía",
+    Physics: "Física", Politics: "Política", Psychology: "Psikolojía",
+    Sociology: "Sosiolojía", Statistics: "Estadística",
+    "Descriptive-Statistics": "Estadística descriptiva", "Inferential-Statistics": "Estadística inferencial",
+    Collaboration: "Yanapanakuy", "Learn-Math-From-Scratch": "Matemáticata qallariymanta yachay",
+    "Bayesian-Statistics": "Estadística bayesiana", "Mathematical-Statistics": "Estadística matemática",
+    "Mathematical-Logic": "Lójica matemática", Architecture: "Arquitectura",
+    Gastronomy: "Gastronomía", Sports: "Pukllay",
+};
+
+export const CATEGORY_LABELS_AY: Record<string, string> = {
+    Base: "Qalltawi", Aesthetics: "Estética", Agriculture: "Aywa",
+    Anthropology: "Antropolojía", Arts: "Arti", Astronomy: "Astronomía",
+    Biology: "Biolojía", Chemistry: "Kimika", Computing: "Computación",
+    Economics: "Economía", Engineering: "Ingeniería", Ethics: "Ética",
+    Geology: "Geolojía", History: "Historia", Law: "Ley",
+    Linguistics: "Arunaka", Literature: "Litratura", Logic: "Lójika",
+    "Formal-Logic": "Lójika formal", "Classical-Logic": "Lójika clásica",
+    "Non-Classical-Logic": "Mana clásica lójika", "Infomal-Logic": "Lójika informal",
+    Mathematics: "Matemática", Medicine: "Hampi", Philosophy: "Filosofía",
+    Physics: "Física", Politics: "Política", Psychology: "Psikolojía",
+    Sociology: "Sosiolojía", Statistics: "Estadística",
+    "Descriptive-Statistics": "Estadística descriptiva", "Inferential-Statistics": "Estadística inferencial",
+    Collaboration: "Yanapiña", "Learn-Math-From-Scratch": "Matemática qalltat q'uma",
+    "Bayesian-Statistics": "Estadística bayesiana", "Mathematical-Statistics": "Estadística matemática",
+    "Mathematical-Logic": "Lójika matemática", Architecture: "Arquitectura",
+    Gastronomy: "Gastronomía", Sports: "Pukllaña",
+};
+
+export const CATEGORY_LABELS_SU: Record<string, string> = {
+    Base: "Dasar", Aesthetics: "Éstétika", Agriculture: "Tatanén",
+    Anthropology: "Antropologi", Arts: "Kaseni", Astronomy: "Astronomi",
+    Biology: "Biologi", Chemistry: "Kimia", Computing: "Komputasi",
+    Economics: "Ékonomi", Engineering: "Téknik", Ethics: "Ética",
+    Geology: "Géologi", History: "Sajarah", Law: "Hukum",
+    Linguistics: "Lingguistik", Literature: "Sastra", Logic: "Logika",
+    "Formal-Logic": "Logika formal", "Classical-Logic": "Logika klasik",
+    "Non-Classical-Logic": "Logika non-klasik", "Infomal-Logic": "Logika informal",
+    Mathematics: "Matematika", Medicine: "Pengobatan", Philosophy: "Filosofi",
+    Physics: "Fisika", Politics: "Pulitik", Psychology: "Psikologi",
+    Sociology: "Sosiologi", Statistics: "Statistika",
+    "Descriptive-Statistics": "Statistika deskriptif", "Inferential-Statistics": "Statistika inferensial",
+    Collaboration: "Kolaborasi", "Learn-Math-From-Scratch": "Diajar matematika ti awal",
+    "Bayesian-Statistics": "Statistika Bayes", "Mathematical-Statistics": "Statistika matematika",
+    "Mathematical-Logic": "Logika matematika", Architecture: "Arsitektur",
+    Gastronomy: "Gastronomi", Sports: "Olahraga",
+};
+
+export const CATEGORY_LABELS_BUG: Record<string, string> = {
+    Base: "Dasar", Aesthetics: "Estetika", Agriculture: "Pertanian",
+    Anthropology: "Antropologi", Arts: "Seni", Astronomy: "Astronomi",
+    Biology: "Biologi", Chemistry: "Kimia", Computing: "Komputasi",
+    Economics: "Ekonomi", Engineering: "Teknik", Ethics: "Etika",
+    Geology: "Geologi", History: "Sejarah", Law: "Hukum",
+    Linguistics: "Linguistik", Literature: "Sastra", Logic: "Logika",
+    "Formal-Logic": "Logika formal", "Classical-Logic": "Logika klasik",
+    "Non-Classical-Logic": "Logika non-klasik", "Infomal-Logic": "Logika informal",
+    Mathematics: "Matematika", Medicine: "Pengobatan", Philosophy: "Filsafat",
+    Physics: "Fisika", Politics: "Politik", Psychology: "Psikologi",
+    Sociology: "Sosiologi", Statistics: "Statistika",
+    "Descriptive-Statistics": "Statistika deskriptif", "Inferential-Statistics": "Statistika inferensial",
+    Collaboration: "Kolaborasi", "Learn-Math-From-Scratch": "Belajar matematika dari awal",
+    "Bayesian-Statistics": "Statistika Bayes", "Mathematical-Statistics": "Statistika matematika",
+    "Mathematical-Logic": "Logika matematika", Architecture: "Arsitektur",
+    Gastronomy: "Gastronomi", Sports: "Olahraga",
+};
+
+export const CATEGORY_LABELS_MIN: Record<string, string> = {
+    Base: "Dasar", Aesthetics: "Estetika", Agriculture: "Pertanian",
+    Anthropology: "Antropologi", Arts: "Seni", Astronomy: "Astronomi",
+    Biology: "Biologi", Chemistry: "Kimia", Computing: "Komputasi",
+    Economics: "Ekonomi", Engineering: "Teknik", Ethics: "Etika",
+    Geology: "Geologi", History: "Sejarah", Law: "Hukum",
+    Linguistics: "Linguistik", Literature: "Sastra", Logic: "Logika",
+    "Formal-Logic": "Logika formal", "Classical-Logic": "Logika klasik",
+    "Non-Classical-Logic": "Logika non-klasik", "Infomal-Logic": "Logika informal",
+    Mathematics: "Matematika", Medicine: "Pengobatan", Philosophy: "Filsafat",
+    Physics: "Fisika", Politics: "Politik", Psychology: "Psikologi",
+    Sociology: "Sosiologi", Statistics: "Statistika",
+    "Descriptive-Statistics": "Statistika deskriptif", "Inferential-Statistics": "Statistika inferensial",
+    Collaboration: "Kolaborasi", "Learn-Math-From-Scratch": "Belajar matematika dari awal",
+    "Bayesian-Statistics": "Statistika Bayes", "Mathematical-Statistics": "Statistika matematika",
+    "Mathematical-Logic": "Logika matematika", Architecture: "Arsitektur",
+    Gastronomy: "Gastronomi", Sports: "Olahraga",
+};
+
+export const CATEGORY_LABELS_ACE: Record<string, string> = {
+    Base: "Dasar", Aesthetics: "Estetika", Agriculture: "Pertanian",
+    Anthropology: "Antropologi", Arts: "Seni", Astronomy: "Astronomi",
+    Biology: "Biologi", Chemistry: "Kimia", Computing: "Komputasi",
+    Economics: "Ekonomi", Engineering: "Teknik", Ethics: "Etika",
+    Geology: "Geologi", History: "Sejarah", Law: "Hukum",
+    Linguistics: "Linguistik", Literature: "Sastra", Logic: "Logika",
+    "Formal-Logic": "Logika formal", "Classical-Logic": "Logika klasik",
+    "Non-Classical-Logic": "Logika non-klasik", "Infomal-Logic": "Logika informal",
+    Mathematics: "Matematika", Medicine: "Pengobatan", Philosophy: "Filsafat",
+    Physics: "Fisika", Politics: "Politik", Psychology: "Psikologi",
+    Sociology: "Sosiologi", Statistics: "Statistika",
+    "Descriptive-Statistics": "Statistika deskriptif", "Inferential-Statistics": "Statistika inferensial",
+    Collaboration: "Kolaborasi", "Learn-Math-From-Scratch": "Belajar matematika dari awal",
+    "Bayesian-Statistics": "Statistika Bayes", "Mathematical-Statistics": "Statistika matematika",
+    "Mathematical-Logic": "Logika matematika", Architecture: "Arsitektur",
+    Gastronomy: "Gastronomi", Sports: "Olahraga",
+};
+
 export const CATEGORY_LABELS_MULTI: Record<string, Record<string, string>> = {
   ja: CATEGORY_LABELS_JA,
   zh: CATEGORY_LABELS_ZH,
@@ -1925,6 +2837,54 @@ export const CATEGORY_LABELS_MULTI: Record<string, Record<string, string>> = {
   mk: CATEGORY_LABELS_MK,
   ny: CATEGORY_LABELS_NY,
   sn: CATEGORY_LABELS_SN,
+  rw: CATEGORY_LABELS_RW,
+  rn: CATEGORY_LABELS_RN,
+  lg: CATEGORY_LABELS_LG,
+  ak: CATEGORY_LABELS_AK,
+  ff: CATEGORY_LABELS_FF,
+  bm: CATEGORY_LABELS_BM,
+  wo: CATEGORY_LABELS_WO,
+  ln: CATEGORY_LABELS_LN,
+  kg: CATEGORY_LABELS_KG,
+  sg: CATEGORY_LABELS_SG,
+  tn: CATEGORY_LABELS_TN,
+  ts: CATEGORY_LABELS_TS,
+  ss: CATEGORY_LABELS_SS,
+  ve: CATEGORY_LABELS_VE,
+  st: CATEGORY_LABELS_ST,
+  nso: CATEGORY_LABELS_NSO,
+  bo: CATEGORY_LABELS_BO,
+  as: CATEGORY_LABELS_AS,
+  or: CATEGORY_LABELS_OR,
+  mai: CATEGORY_LABELS_MAI,
+  bho: CATEGORY_LABELS_BHO,
+  doi: CATEGORY_LABELS_DOI,
+  kok: CATEGORY_LABELS_KOK,
+  ks: CATEGORY_LABELS_KS,
+  sd: CATEGORY_LABELS_SD,
+  sat: CATEGORY_LABELS_SAT,
+  mni: CATEGORY_LABELS_MNI,
+  pam: CATEGORY_LABELS_PAM,
+  pag: CATEGORY_LABELS_PAG,
+  ilo: CATEGORY_LABELS_ILO,
+  bcl: CATEGORY_LABELS_BCL,
+  war: CATEGORY_LABELS_WAR,
+  hil: CATEGORY_LABELS_HIL,
+  hni: CATEGORY_LABELS_HNI,
+  zza: CATEGORY_LABELS_ZZA,
+  tk: CATEGORY_LABELS_TK,
+  ky: CATEGORY_LABELS_KY,
+  tt: CATEGORY_LABELS_TT,
+  ba: CATEGORY_LABELS_BA,
+  cv: CATEGORY_LABELS_CV,
+  tg: CATEGORY_LABELS_TG,
+  gn: CATEGORY_LABELS_GN,
+  qu: CATEGORY_LABELS_QU,
+  ay: CATEGORY_LABELS_AY,
+  su: CATEGORY_LABELS_SU,
+  bug: CATEGORY_LABELS_BUG,
+  min: CATEGORY_LABELS_MIN,
+  ace: CATEGORY_LABELS_ACE,
 };
 
 export const ARTICLE_TITLE_JA: Record<string, string> = {
@@ -2629,6 +3589,486 @@ export const ARTICLE_TITLE_SN: Record<string, string> = {
     "Gyofunori": "Kubatsira kwemubati wehove",
     "Machibuse": "Kunovandira",
     "年表": "Nguva yezvakaitika",
+};
+
+export const ARTICLE_TITLE_RW: Record<string, string> = {
+    "Definition of Truth Value": "Ibisobanuro by'agaciro k'ukuri",
+    "First-Order Predicate Logic": "Imitekerereze ya predicate yo ku rwego rwa mbere",
+    "Linear Algebra": "Algebra y'umurongo",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Inyungu y'umurobyi",
+    "Machibuse": "Gutegeka",
+    "年表": "Amateka y'ibihe",
+};
+
+export const ARTICLE_TITLE_RN: Record<string, string> = {
+    "Definition of Truth Value": "Insobanuro y'agaciro k'ukuri",
+    "First-Order Predicate Logic": "Imitekerereze ya predicate yo ku rwego rwa mbere",
+    "Linear Algebra": "Algebra y'umurongo",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Inyungu y'umusinzi",
+    "Machibuse": "Gutegeka",
+    "年表": "Amateka y'ibihe",
+};
+
+export const ARTICLE_TITLE_LG: Record<string, string> = {
+    "Definition of Truth Value": "Ennyonyola y'omugaso gw'amazima",
+    "First-Order Predicate Logic": "Logic ya predicate ey'olunyiriri olwa kusooka",
+    "Linear Algebra": "Algebra ya layini",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Omugaso gw'omuvubi",
+    "Machibuse": "Okuteega",
+    "年表": "Olukalala lw'ebiseera",
+};
+
+export const ARTICLE_TITLE_AK: Record<string, string> = {
+    "Definition of Truth Value": "Nokwasɛm a ɛkyerɛ nokorɛ dɔ",
+    "First-Order Predicate Logic": "Predicate logic a ɛto so mmiɛnsa",
+    "Linear Algebra": "Linear algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Ɔnamonamfoo so",
+    "Machibuse": "Nsiesie",
+    "年表": "Berɛ nhyehyɛe",
+};
+
+export const ARTICLE_TITLE_FF: Record<string, string> = {
+    "Definition of Truth Value": "Cifol koɗol goonga",
+    "First-Order Predicate Logic": "Mantiq predicate daraja gadan",
+    "Linear Algebra": "Algebra jooro",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Naftorde liɓo",
+    "Machibuse": "Keeɓal",
+    "年表": "Limngal sahaa",
+};
+
+export const ARTICLE_TITLE_BM: Record<string, string> = {
+    "Definition of Truth Value": "Tigɛya sɔrɔlan jate",
+    "First-Order Predicate Logic": "Predikat hakilitigiya fɔlɔ",
+    "Linear Algebra": "Algebra siɲɛ",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Jɛgɛsɔmɔgɔ nafa",
+    "Machibuse": "Mura",
+    "年表": "Waati jate",
+};
+
+export const ARTICLE_TITLE_WO: Record<string, string> = {
+    "Definition of Truth Value": "Teggal dëgg",
+    "First-Order Predicate Logic": "Logic bu njël",
+    "Linear Algebra": "Aljebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Nafey jëngkat",
+    "Machibuse": "Gana",
+    "年表": "Tarix",
+};
+
+export const ARTICLE_TITLE_LN: Record<string, string> = {
+    "Definition of Truth Value": "Ndimbola ya bokoki",
+    "First-Order Predicate Logic": "Bonganga ya predicate ya liboso",
+    "Linear Algebra": "Algebra ya molongo",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Lisungi ya mokangi",
+    "Machibuse": "Bokoti",
+    "年表": "Lisolo ya ntango",
+};
+
+export const ARTICLE_TITLE_KG: Record<string, string> = {
+    "Definition of Truth Value": "Ntatika ya nkaka ya mbote",
+    "First-Order Predicate Logic": "Mayele ya predicate ya ntete",
+    "Linear Algebra": "Algebra ya nzila",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Mbono ya mukungi",
+    "Machibuse": "Kubumba",
+    "年表": "Masolo ya ntangu",
+};
+
+export const ARTICLE_TITLE_SG: Record<string, string> = {
+    "Definition of Truth Value": "Sïrî tî kue",
+    "First-Order Predicate Logic": "Ngumbi tî predicate tî yâmbâ",
+    "Linear Algebra": "Algebra tî nzɛ",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Fa tî ngbâ",
+    "Machibuse": "Kôbé",
+    "年表": "Sango tî ngbê",
+};
+
+export const ARTICLE_TITLE_TN: Record<string, string> = {
+    "Definition of Truth Value": "Tlhaloso ya boleng jwa boammaaruri",
+    "First-Order Predicate Logic": "Logic ya predicate ya maemo a ntlha",
+    "Linear Algebra": "Algebra ya mela",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Mosola wa molwetsi",
+    "Machibuse": "Go lala",
+    "年表": "Tlhago ya nako",
+};
+
+export const ARTICLE_TITLE_TS: Record<string, string> = {
+    "Definition of Truth Value": "Nhlamuselo ya nkoka wa ntiyiso",
+    "First-Order Predicate Logic": "Logic ya predicate ya xiyimo xo sungula",
+    "Linear Algebra": "Algebra ya tilayini",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Ndzawulo ya vuhloti",
+    "Machibuse": "Ku vhamba",
+    "年表": "Nxaxamelo wa nkarhi",
+};
+
+export const ARTICLE_TITLE_SS: Record<string, string> = {
+    "Definition of Truth Value": "Inchazelo yeli-velu leliciniso",
+    "First-Order Predicate Logic": "Logic ya predicate weli-level yekucala",
+    "Linear Algebra": "Algebra yemigca",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Inzuzo yalobasa",
+    "Machibuse": "Kucasha",
+    "年表": "Luhlelo lwetikhatsi",
+};
+
+export const ARTICLE_TITLE_VE: Record<string, string> = {
+    "Definition of Truth Value": "Ṱhaluso ya ndeme ya vhukuma",
+    "First-Order Predicate Logic": "Logic ya predicate ya ḽivhade ya u thoma",
+    "Linear Algebra": "Algebra ya line",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Mpfuno ya mutswafu",
+    "Machibuse": "U vhulunga",
+    "年表": "Nḓila ya tshifhinga",
+};
+
+export const ARTICLE_TITLE_ST: Record<string, string> = {
+    "Definition of Truth Value": "Tlhaloso ya boleng ba nnete",
+    "First-Order Predicate Logic": "Logic ya predicate ya boemo ba pele",
+    "Linear Algebra": "Algebra ya mela",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Molemo wa motshwaraditlhapi",
+    "Machibuse": "Ho lala",
+    "年表": "Kronoloji",
+};
+
+export const ARTICLE_TITLE_NSO: Record<string, string> = {
+    "Definition of Truth Value": "Tlhalošo ya boleng bja nnete",
+    "First-Order Predicate Logic": "Lojiki ya predicate ya maemo a mathomo",
+    "Linear Algebra": "Algebra ya mela",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Poifo ya motswari",
+    "Machibuse": "Go lala",
+    "年表": "Lenaneo la nako",
+};
+
+export const ARTICLE_TITLE_BO: Record<string, string> = {
+    "Definition of Truth Value": "བདེན་གྲངས་ཀྱི་ངོ་སྤྲོད",
+    "First-Order Predicate Logic": "རིམ་དང་པོའི་སྨྲ་བརྗོད་རིག",
+    "Linear Algebra": "ཐིག་གི་ཨལ་ཇིབ་རིག",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "ཉེ་མ་ཉེན་གྱི་ཕན་ཐོག",
+    "Machibuse": "འཚོང་ནང",
+    "年表": "ལོ་རྒྱུས་ཐོ",
+};
+
+export const ARTICLE_TITLE_AS: Record<string, string> = {
+    "Definition of Truth Value": "সত্য মানৰ সংজ্ঞা",
+    "First-Order Predicate Logic": "প্ৰথম-শ্ৰেণীৰ প্ৰেডিকেট যুক্তিবিদ্যা",
+    "Linear Algebra": "ৰৈখিক বীজগণিত",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "মাছমৰাৰ লাভ",
+    "Machibuse": "অততহেৰি আক্ৰমণ",
+    "年表": "ক্ৰমৰ তালিকা",
+};
+
+export const ARTICLE_TITLE_OR: Record<string, string> = {
+    "Definition of Truth Value": "ସତ୍ୟ ମୂଲ୍ୟର ସଂଜ୍ଞା",
+    "First-Order Predicate Logic": "ପ୍ରଥମ କ୍ରମର ପ୍ରେଡିକେଟ ତର୍କ",
+    "Linear Algebra": "ରେଖୀୟ ବୀଜଗଣିତ",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "ମାଛଧରାର ଲାଭ",
+    "Machibuse": "ଚୁପିଚୁପି ଆକ୍ରମଣ",
+    "年表": "କାଳକ୍ରମ",
+};
+
+export const ARTICLE_TITLE_MAI: Record<string, string> = {
+    "Definition of Truth Value": "सत्य-मूल्यक परिभाषा",
+    "First-Order Predicate Logic": "प्रथम-क्रम भविष्यवाणी तर्क",
+    "Linear Algebra": "रेखीय बीजगणित",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "मछुआराक लाभ",
+    "Machibuse": "घात लगाके आक्रमण",
+    "年表": "कालक्रम",
+};
+
+export const ARTICLE_TITLE_BHO: Record<string, string> = {
+    "Definition of Truth Value": "सत्य-मूल्य के परिभाषा",
+    "First-Order Predicate Logic": "प्रथम-क्रम विधेय तर्क",
+    "Linear Algebra": "रेखीय बीजगणित",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "मछुआरा के फायदा",
+    "Machibuse": "घात लगा के हमला",
+    "年表": "कालक्रम",
+};
+
+export const ARTICLE_TITLE_DOI: Record<string, string> = {
+    "Definition of Truth Value": "सत्य मूल्य दा परिभाषा",
+    "First-Order Predicate Logic": "पहलें क्रम विधेय तर्क",
+    "Linear Algebra": "रेखीय बीजगणित",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "मछुए दा फायदा",
+    "Machibuse": "घात लगाना",
+    "年表": "कालक्रम",
+};
+
+export const ARTICLE_TITLE_KOK: Record<string, string> = {
+    "Definition of Truth Value": "सत्य-मूल्याची व्याख्या",
+    "First-Order Predicate Logic": "प्रथम-क्रम भावार्थ तर्कशास्त्र",
+    "Linear Algebra": "रेखीय बीजगणित",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "कोळ्याचो फायदो",
+    "Machibuse": "घात",
+    "年表": "कालक्रम",
+};
+
+export const ARTICLE_TITLE_KS: Record<string, string> = {
+    "Definition of Truth Value": "حقیقت قیمت کی تعریف",
+    "First-Order Predicate Logic": "پہلی درجہ predictive logic",
+    "Linear Algebra": "خطی الجبرا",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "ماہیگیران ہندو فائدہ",
+    "Machibuse": "گھات",
+    "年表": "تاریخی سلسلہ",
+};
+
+export const ARTICLE_TITLE_SD: Record<string, string> = {
+    "Definition of Truth Value": "سچائي جي قدر جي تعريف",
+    "First-Order Predicate Logic": "پهرين درجي جي predicate logic",
+    "Linear Algebra": "لينئر الجبرا",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "متسيار جي فائدو",
+    "Machibuse": "گھات",
+    "年表": "تاريخي سلسلو",
+};
+
+export const ARTICLE_TITLE_SAT: Record<string, string> = {
+    "Definition of Truth Value": "ᱥᱟᱹᱛᱤ ᱢᱩᱞ ᱪᱤᱠᱟᱹ",
+    "First-Order Predicate Logic": "ᱯᱷᱟᱨᱥᱴ ᱚᱨᱰᱟᱨ ᱯᱨᱮᱰᱤᱠᱮᱴ ᱞᱚᱡᱤᱠ",
+    "Linear Algebra": "ᱞᱟᱭᱤᱱᱟᱨ ᱮᱞᱡᱮᱵᱨᱟ",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "ᱦᱮᱞᱮᱫ ᱞᱟᱵ",
+    "Machibuse": "ᱪᱚᱦᱮᱞ",
+    "年表": "ᱚᱠᱛᱚ ᱞᱤᱥᱴᱤ",
+};
+
+export const ARTICLE_TITLE_MNI: Record<string, string> = {
+    "Definition of Truth Value": "সত্যদগী কীমদগী",
+    "First-Order Predicate Logic": "ফার্স্ট অর্ডর প্রেডিকেট লজিক",
+    "Linear Algebra": "লাইনিয়ার অ্যালজেব্রা",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "নগাও শঙ্গৈ",
+    "Machibuse": "আলম্বা",
+    "年表": "টামলাইন",
+};
+
+export const ARTICLE_TITLE_PAM: Record<string, string> = {
+    "Definition of Truth Value": "Depinisyon ning kabagayan ning katutuan",
+    "First-Order Predicate Logic": "Unang-antus a predicate logic",
+    "Linear Algebra": "Linear algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Kapakinabangan ning maninisda",
+    "Machibuse": "Ambush",
+    "年表": "Kronolohia",
+};
+
+export const ARTICLE_TITLE_PAG: Record<string, string> = {
+    "Definition of Truth Value": "Depinisyon na saray bilin na katuaan",
+    "First-Order Predicate Logic": "Unan-order predicate logic",
+    "Linear Algebra": "Linear algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Benepisyo na manggagayam",
+    "Machibuse": "Ambush",
+    "年表": "Kronolohiya",
+};
+
+export const ARTICLE_TITLE_ILO: Record<string, string> = {
+    "Definition of Truth Value": "Depinisyon ti kinapudno",
+    "First-Order Predicate Logic": "Umuna-urden a predicate logic",
+    "Linear Algebra": "Linear algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Bendisyon ti mangngalap",
+    "Machibuse": "Ambush",
+    "年表": "Kronolohia",
+};
+
+export const ARTICLE_TITLE_BCL: Record<string, string> = {
+    "Definition of Truth Value": "Depinisyon kan verdad",
+    "First-Order Predicate Logic": "Unang-antus na predicate logic",
+    "Linear Algebra": "Linear Algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Kahusayan nin parasira",
+    "Machibuse": "Ambush",
+    "年表": "Kronolohiya",
+};
+
+export const ARTICLE_TITLE_WAR: Record<string, string> = {
+    "Definition of Truth Value": "Depinisyon han kamatuoran",
+    "First-Order Predicate Logic": "Syahan nga predicate logic",
+    "Linear Algebra": "Linear algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Kapikara han maninisda",
+    "Machibuse": "Ambush",
+    "年表": "Kronolohiya",
+};
+
+export const ARTICLE_TITLE_HIL: Record<string, string> = {
+    "Definition of Truth Value": "Depinisyon sang kamatuoran",
+    "First-Order Predicate Logic": "Una nga predicate logic",
+    "Linear Algebra": "Linear algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Benepisyo sang mananagat",
+    "Machibuse": "Ambush",
+    "年表": "Kronolohiya",
+};
+
+export const ARTICLE_TITLE_HNI: Record<string, string> = {
+    "Definition of Truth Value": "Definition of Truth Value",
+    "First-Order Predicate Logic": "First-Order Predicate Logic",
+    "Linear Algebra": "Linear Algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Fisherman's Advantage",
+    "Machibuse": "Ambush",
+    "年表": "Timeline",
+};
+
+export const ARTICLE_TITLE_ZZA: Record<string, string> = {
+    "Definition of Truth Value": "Tarîfê nirxa rastiyê",
+    "First-Order Predicate Logic": "Mantıqê predikatê rêza yewıne",
+    "Linear Algebra": "Algebra xêzî",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Qezencê masîgir",
+    "Machibuse": "Kumîn",
+    "年表": "Kronolojî",
+};
+
+export const ARTICLE_TITLE_TK: Record<string, string> = {
+    "Definition of Truth Value": "Hakykat gymmatynyň kesgitlemesi",
+    "First-Order Predicate Logic": "Birinji tertipli predikat logikasy",
+    "Linear Algebra": "Çyzykly algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Balykçy peýdasy",
+    "Machibuse": "Garaşyp hüjüm",
+    "年表": "Hronologiýa",
+};
+
+export const ARTICLE_TITLE_KY: Record<string, string> = {
+    "Definition of Truth Value": "Чындык баалуулуктун аныктамасы",
+    "First-Order Predicate Logic": "Биринчи даражадагы предикат логикасы",
+    "Linear Algebra": "Сызыктуу алгебра",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Балыкчы пайдасы",
+    "Machibuse": "Туткундогон",
+    "年表": "Хронология",
+};
+
+export const ARTICLE_TITLE_TT: Record<string, string> = {
+    "Definition of Truth Value": "Хакыйкать кыйммәтенең билгеләмәсе",
+    "First-Order Predicate Logic": "Беренче тәртип предикат логикасы",
+    "Linear Algebra": "Сызыклы алгебра",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Балыкчының файдасы",
+    "Machibuse": "Күзәтеп һөҗүм итү",
+    "年表": "Хронология",
+};
+
+export const ARTICLE_TITLE_BA: Record<string, string> = {
+    "Definition of Truth Value": "Хаҡыҡәт ҡиммәтенең билдәүе",
+    "First-Order Predicate Logic": "Берсенсе рәт предикат логикаһы",
+    "Linear Algebra": "Һыҙыҡлы алгебра",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Балыҡсыларҙың файҙаһы",
+    "Machibuse": "Ҡойонда һөҙөү",
+    "年表": "Хронология",
+};
+
+export const ARTICLE_TITLE_CV: Record<string, string> = {
+    "Definition of Truth Value": "Чăнлăх пĕлтерĕшĕн тĕллевĕ",
+    "First-Order Predicate Logic": "Пĕрремӗш рӑн предикат логикă",
+    "Linear Algebra": "Сыек алгебра",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Пуса пулӑшӑв",
+    "Machibuse": "Курсӑм",
+    "年表": "Хронологи",
+};
+
+export const ARTICLE_TITLE_TG: Record<string, string> = {
+    "Definition of Truth Value": "Таърифоти қимати ҳақиқат",
+    "First-Order Predicate Logic": "Мантиқи предикати дараҷаи аввал",
+    "Linear Algebra": "Алгебраи хатӣ",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Манфиати моҳигир",
+    "Machibuse": "Ҳамлаи пинҳон",
+    "年表": "Хронология",
+};
+
+export const ARTICLE_TITLE_GN: Record<string, string> = {
+    "Definition of Truth Value": "Definición del valor de verdad",
+    "First-Order Predicate Logic": "Lógica predicativa de primer orden",
+    "Linear Algebra": "Álgebra lineal",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Ventaja del pescador",
+    "Machibuse": "Emboscada",
+    "年表": "Cronología",
+};
+
+export const ARTICLE_TITLE_QU: Record<string, string> = {
+    "Definition of Truth Value": "Chiqap chaninpa sut'inchaynin",
+    "First-Order Predicate Logic": "Huk ñawpaq orden predicate lógica",
+    "Linear Algebra": "Ch'iqlos algebra",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Challwaqpa allin",
+    "Machibuse": "Pakay",
+    "年表": "Pacha qillqa",
+};
+
+export const ARTICLE_TITLE_AY: Record<string, string> = {
+    "Definition of Truth Value": "Chiqa qillqpa wakichawi",
+    "First-Order Predicate Logic": "Nayra qillqpa lógica",
+    "Linear Algebra": "Algebra siqi",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Challwañchiri",
+    "Machibuse": "Jamuqata",
+    "年表": "Pacha lista",
+};
+
+export const ARTICLE_TITLE_SU: Record<string, string> = {
+    "Definition of Truth Value": "Hartina nilai bebener",
+    "First-Order Predicate Logic": "Logika predikat orde kahiji",
+    "Linear Algebra": "Aljabar liniér",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Kauntungan pamayang",
+    "Machibuse": "Serangan ngadadak",
+    "年表": "Kronologi",
+};
+
+export const ARTICLE_TITLE_BUG: Record<string, string> = {
+    "Definition of Truth Value": "Definisi nilai kebenaran",
+    "First-Order Predicate Logic": "Logika predikat tingkat pertama",
+    "Linear Algebra": "Aljabar linear",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Keuntungan nelayan",
+    "Machibuse": "Serangan mendadak",
+    "年表": "Kronologi",
+};
+
+export const ARTICLE_TITLE_MIN: Record<string, string> = {
+    "Definition of Truth Value": "Definisi nilai kebenaran",
+    "First-Order Predicate Logic": "Logika predikat tingkek patamo",
+    "Linear Algebra": "Aljabar linier",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Untung panyandang",
+    "Machibuse": "Sarangan manyerang",
+    "年表": "Kronologi",
+};
+
+export const ARTICLE_TITLE_ACE: Record<string, string> = {
+    "Definition of Truth Value": "Definisi nilai kebenaran",
+    "First-Order Predicate Logic": "Logika predikat tingkat phôn",
+    "Linear Algebra": "Aljabar linier",
+    "KaTeX": "KaTeX",
+    "Gyofunori": "Keuntungan nulayan",
+    "Machibuse": "Serangan mendadak",
+    "年表": "Kronologi",
 };
 
 export const COLLABORATION_ARTICLE_TITLE_JA: Record<string, string> = {
