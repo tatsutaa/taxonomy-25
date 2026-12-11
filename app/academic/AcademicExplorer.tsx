@@ -52,11 +52,38 @@ import {
   ARTICLE_TITLE_KM,
   ARTICLE_TITLE_LO,
   ARTICLE_TITLE_SI,
+  ARTICLE_TITLE_NE,
+  ARTICLE_TITLE_KK,
+  ARTICLE_TITLE_KA,
+  ARTICLE_TITLE_HY,
+  ARTICLE_TITLE_MN,
+  ARTICLE_TITLE_SQ,
+  ARTICLE_TITLE_BG,
+  ARTICLE_TITLE_SR,
+  ARTICLE_TITLE_HR,
+  ARTICLE_TITLE_SK,
+  ARTICLE_TITLE_SL,
+  ARTICLE_TITLE_LT,
+  ARTICLE_TITLE_LV,
+  ARTICLE_TITLE_ET,
+  ARTICLE_TITLE_PS,
+  ARTICLE_TITLE_KU,
+  ARTICLE_TITLE_ZU,
+  ARTICLE_TITLE_XH,
+  ARTICLE_TITLE_MG,
+  ARTICLE_TITLE_CEB,
+  ARTICLE_TITLE_AF,
+  ARTICLE_TITLE_BE,
+  ARTICLE_TITLE_BS,
+  ARTICLE_TITLE_CA,
+  ARTICLE_TITLE_GL,
+  ARTICLE_TITLE_GA,
+  ARTICLE_TITLE_IS,
+  ARTICLE_TITLE_MK,
+  ARTICLE_TITLE_NY,
+  ARTICLE_TITLE_SN,
   CATEGORY_LABELS,
   CATEGORY_LABELS_MULTI,
-  CATEGORY_LABELS_JA,
-  CATEGORY_LABELS_ZH,
-  CATEGORY_LABELS_ES,
   CATEGORY_LABELS_YUE,
   CATEGORY_LABELS_HI,
   CATEGORY_LABELS_AR,
@@ -73,34 +100,6 @@ import {
   CATEGORY_LABELS_JV,
   CATEGORY_LABELS_IT,
   CATEGORY_LABELS_TA,
-  CATEGORY_LABELS_FA,
-  CATEGORY_LABELS_TE,
-  CATEGORY_LABELS_MR,
-  CATEGORY_LABELS_TH,
-  CATEGORY_LABELS_GU,
-  CATEGORY_LABELS_PL,
-  CATEGORY_LABELS_PA,
-  CATEGORY_LABELS_HA,
-  CATEGORY_LABELS_MY,
-  CATEGORY_LABELS_UK,
-  CATEGORY_LABELS_MS,
-  CATEGORY_LABELS_KN,
-  CATEGORY_LABELS_AM,
-  CATEGORY_LABELS_UZ,
-  CATEGORY_LABELS_SW,
-  CATEGORY_LABELS_NL,
-  CATEGORY_LABELS_TL,
-  CATEGORY_LABELS_YO,
-  CATEGORY_LABELS_IG,
-  CATEGORY_LABELS_SO,
-  CATEGORY_LABELS_AZ,
-  CATEGORY_LABELS_RO,
-  CATEGORY_LABELS_CS,
-  CATEGORY_LABELS_EL,
-  CATEGORY_LABELS_HU,
-  CATEGORY_LABELS_SV,
-  CATEGORY_LABELS_DA,
-  CATEGORY_LABELS_FI,
 } from "./categories";
 
 export type TreeNode = {
@@ -210,6 +209,36 @@ function TreeList({
     if (language === "km") return ARTICLE_TITLE_KM[title] || title;
     if (language === "lo") return ARTICLE_TITLE_LO[title] || title;
     if (language === "si") return ARTICLE_TITLE_SI[title] || title;
+    if (language === "ne") return ARTICLE_TITLE_NE[title] || title;
+    if (language === "kk") return ARTICLE_TITLE_KK[title] || title;
+    if (language === "ka") return ARTICLE_TITLE_KA[title] || title;
+    if (language === "hy") return ARTICLE_TITLE_HY[title] || title;
+    if (language === "mn") return ARTICLE_TITLE_MN[title] || title;
+    if (language === "sq") return ARTICLE_TITLE_SQ[title] || title;
+    if (language === "bg") return ARTICLE_TITLE_BG[title] || title;
+    if (language === "sr") return ARTICLE_TITLE_SR[title] || title;
+    if (language === "hr") return ARTICLE_TITLE_HR[title] || title;
+    if (language === "sk") return ARTICLE_TITLE_SK[title] || title;
+    if (language === "sl") return ARTICLE_TITLE_SL[title] || title;
+    if (language === "lt") return ARTICLE_TITLE_LT[title] || title;
+    if (language === "lv") return ARTICLE_TITLE_LV[title] || title;
+    if (language === "et") return ARTICLE_TITLE_ET[title] || title;
+    if (language === "ps") return ARTICLE_TITLE_PS[title] || title;
+    if (language === "ku") return ARTICLE_TITLE_KU[title] || title;
+    if (language === "zu") return ARTICLE_TITLE_ZU[title] || title;
+    if (language === "xh") return ARTICLE_TITLE_XH[title] || title;
+    if (language === "mg") return ARTICLE_TITLE_MG[title] || title;
+    if (language === "ceb") return ARTICLE_TITLE_CEB[title] || title;
+    if (language === "af") return ARTICLE_TITLE_AF[title] || title;
+    if (language === "be") return ARTICLE_TITLE_BE[title] || title;
+    if (language === "bs") return ARTICLE_TITLE_BS[title] || title;
+    if (language === "ca") return ARTICLE_TITLE_CA[title] || title;
+    if (language === "gl") return ARTICLE_TITLE_GL[title] || title;
+    if (language === "ga") return ARTICLE_TITLE_GA[title] || title;
+    if (language === "is") return ARTICLE_TITLE_IS[title] || title;
+    if (language === "mk") return ARTICLE_TITLE_MK[title] || title;
+    if (language === "ny") return ARTICLE_TITLE_NY[title] || title;
+    if (language === "sn") return ARTICLE_TITLE_SN[title] || title;
     return title;
   };
   const folderLabel = (name: string, displayName: string) =>
@@ -465,6 +494,36 @@ export function AcademicArticleNav({
     km: ARTICLE_TITLE_KM,
     lo: ARTICLE_TITLE_LO,
     si: ARTICLE_TITLE_SI,
+    ne: ARTICLE_TITLE_NE,
+    kk: ARTICLE_TITLE_KK,
+    ka: ARTICLE_TITLE_KA,
+    hy: ARTICLE_TITLE_HY,
+    mn: ARTICLE_TITLE_MN,
+    sq: ARTICLE_TITLE_SQ,
+    bg: ARTICLE_TITLE_BG,
+    sr: ARTICLE_TITLE_SR,
+    hr: ARTICLE_TITLE_HR,
+    sk: ARTICLE_TITLE_SK,
+    sl: ARTICLE_TITLE_SL,
+    lt: ARTICLE_TITLE_LT,
+    lv: ARTICLE_TITLE_LV,
+    et: ARTICLE_TITLE_ET,
+    ps: ARTICLE_TITLE_PS,
+    ku: ARTICLE_TITLE_KU,
+    zu: ARTICLE_TITLE_ZU,
+    xh: ARTICLE_TITLE_XH,
+    mg: ARTICLE_TITLE_MG,
+    ceb: ARTICLE_TITLE_CEB,
+    af: ARTICLE_TITLE_AF,
+    be: ARTICLE_TITLE_BE,
+    bs: ARTICLE_TITLE_BS,
+    ca: ARTICLE_TITLE_CA,
+    gl: ARTICLE_TITLE_GL,
+    ga: ARTICLE_TITLE_GA,
+    is: ARTICLE_TITLE_IS,
+    mk: ARTICLE_TITLE_MK,
+    ny: ARTICLE_TITLE_NY,
+    sn: ARTICLE_TITLE_SN,
     th: ARTICLE_TITLE_TH,
     gu: ARTICLE_TITLE_GU,
     pl: ARTICLE_TITLE_PL,

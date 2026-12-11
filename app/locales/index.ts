@@ -81,6 +81,9 @@ import zuMessages from "./zu";
 import xhMessages from "./xh";
 import mgMessages from "./mg";
 import cebMessages from "./ceb";
+import afMessages from "./af";
+import nyMessages from "./ny";
+import snMessages from "./sn";
 
 export const additionalMessages = {
   zh: zhMessages,
@@ -161,4 +164,7 @@ export const additionalMessages = {
   xh: xhMessages,
   mg: mgMessages,
   ceb: cebMessages,
+  af: afMessages,
+  ny: nyMessages,
+  sn: snMessages,
 } as const;
