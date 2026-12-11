@@ -10,6 +10,48 @@ import {
   ARTICLE_TITLE_YUE,
   ARTICLE_TITLE_RU,
   ARTICLE_TITLE_FR,
+  ARTICLE_TITLE_UR,
+  ARTICLE_TITLE_ID,
+  ARTICLE_TITLE_DE,
+  ARTICLE_TITLE_VI,
+  ARTICLE_TITLE_TR,
+  ARTICLE_TITLE_KO,
+  ARTICLE_TITLE_JV,
+  ARTICLE_TITLE_IT,
+  ARTICLE_TITLE_TA,
+  ARTICLE_TITLE_FA,
+  ARTICLE_TITLE_TE,
+  ARTICLE_TITLE_MR,
+  ARTICLE_TITLE_TH,
+  ARTICLE_TITLE_GU,
+  ARTICLE_TITLE_PL,
+  ARTICLE_TITLE_PA,
+  ARTICLE_TITLE_HA,
+  ARTICLE_TITLE_MY,
+  ARTICLE_TITLE_UK,
+  ARTICLE_TITLE_MS,
+  ARTICLE_TITLE_KN,
+  ARTICLE_TITLE_AM,
+  ARTICLE_TITLE_UZ,
+  ARTICLE_TITLE_SW,
+  ARTICLE_TITLE_NL,
+  ARTICLE_TITLE_TL,
+  ARTICLE_TITLE_YO,
+  ARTICLE_TITLE_IG,
+  ARTICLE_TITLE_SO,
+  ARTICLE_TITLE_AZ,
+  ARTICLE_TITLE_RO,
+  ARTICLE_TITLE_CS,
+  ARTICLE_TITLE_EL,
+  ARTICLE_TITLE_HU,
+  ARTICLE_TITLE_SV,
+  ARTICLE_TITLE_DA,
+  ARTICLE_TITLE_FI,
+  ARTICLE_TITLE_NO,
+  ARTICLE_TITLE_HE,
+  ARTICLE_TITLE_KM,
+  ARTICLE_TITLE_LO,
+  ARTICLE_TITLE_SI,
   CATEGORY_LABELS,
   CATEGORY_LABELS_MULTI,
   CATEGORY_LABELS_JA,
@@ -22,6 +64,43 @@ import {
   CATEGORY_LABELS_PT,
   CATEGORY_LABELS_RU,
   CATEGORY_LABELS_FR,
+  CATEGORY_LABELS_UR,
+  CATEGORY_LABELS_ID,
+  CATEGORY_LABELS_DE,
+  CATEGORY_LABELS_VI,
+  CATEGORY_LABELS_TR,
+  CATEGORY_LABELS_KO,
+  CATEGORY_LABELS_JV,
+  CATEGORY_LABELS_IT,
+  CATEGORY_LABELS_TA,
+  CATEGORY_LABELS_FA,
+  CATEGORY_LABELS_TE,
+  CATEGORY_LABELS_MR,
+  CATEGORY_LABELS_TH,
+  CATEGORY_LABELS_GU,
+  CATEGORY_LABELS_PL,
+  CATEGORY_LABELS_PA,
+  CATEGORY_LABELS_HA,
+  CATEGORY_LABELS_MY,
+  CATEGORY_LABELS_UK,
+  CATEGORY_LABELS_MS,
+  CATEGORY_LABELS_KN,
+  CATEGORY_LABELS_AM,
+  CATEGORY_LABELS_UZ,
+  CATEGORY_LABELS_SW,
+  CATEGORY_LABELS_NL,
+  CATEGORY_LABELS_TL,
+  CATEGORY_LABELS_YO,
+  CATEGORY_LABELS_IG,
+  CATEGORY_LABELS_SO,
+  CATEGORY_LABELS_AZ,
+  CATEGORY_LABELS_RO,
+  CATEGORY_LABELS_CS,
+  CATEGORY_LABELS_EL,
+  CATEGORY_LABELS_HU,
+  CATEGORY_LABELS_SV,
+  CATEGORY_LABELS_DA,
+  CATEGORY_LABELS_FI,
 } from "./categories";
 
 export type TreeNode = {
@@ -89,9 +168,48 @@ function TreeList({
     if (language === "ja") return ARTICLE_TITLE_JA[title] || title;
     if (language === "zh") return ARTICLE_TITLE_ZH[title] || title;
     if (language === "es") return ARTICLE_TITLE_ES[title] || title;
-    if (language === "yue") return ARTICLE_TITLE_YUE[title] || title;
     if (language === "ru") return ARTICLE_TITLE_RU[title] || title;
     if (language === "fr") return ARTICLE_TITLE_FR[title] || title;
+    if (language === "ur") return ARTICLE_TITLE_UR[title] || title;
+    if (language === "id") return ARTICLE_TITLE_ID[title] || title;
+    if (language === "de") return ARTICLE_TITLE_DE[title] || title;
+    if (language === "yue") return ARTICLE_TITLE_YUE[title] || title;
+    if (language === "vi") return ARTICLE_TITLE_VI[title] || title;
+    if (language === "tr") return ARTICLE_TITLE_TR[title] || title;
+    if (language === "ko") return ARTICLE_TITLE_KO[title] || title;
+    if (language === "jv") return ARTICLE_TITLE_JV[title] || title;
+    if (language === "it") return ARTICLE_TITLE_IT[title] || title;
+    if (language === "ta") return ARTICLE_TITLE_TA[title] || title;
+    if (language === "th") return ARTICLE_TITLE_TH[title] || title;
+    if (language === "gu") return ARTICLE_TITLE_GU[title] || title;
+    if (language === "pl") return ARTICLE_TITLE_PL[title] || title;
+    if (language === "pa") return ARTICLE_TITLE_PA[title] || title;
+    if (language === "ha") return ARTICLE_TITLE_HA[title] || title;
+    if (language === "my") return ARTICLE_TITLE_MY[title] || title;
+    if (language === "uk") return ARTICLE_TITLE_UK[title] || title;
+    if (language === "ms") return ARTICLE_TITLE_MS[title] || title;
+    if (language === "kn") return ARTICLE_TITLE_KN[title] || title;
+    if (language === "am") return ARTICLE_TITLE_AM[title] || title;
+    if (language === "uz") return ARTICLE_TITLE_UZ[title] || title;
+    if (language === "sw") return ARTICLE_TITLE_SW[title] || title;
+    if (language === "nl") return ARTICLE_TITLE_NL[title] || title;
+    if (language === "tl") return ARTICLE_TITLE_TL[title] || title;
+    if (language === "yo") return ARTICLE_TITLE_YO[title] || title;
+    if (language === "ig") return ARTICLE_TITLE_IG[title] || title;
+    if (language === "so") return ARTICLE_TITLE_SO[title] || title;
+    if (language === "az") return ARTICLE_TITLE_AZ[title] || title;
+    if (language === "ro") return ARTICLE_TITLE_RO[title] || title;
+    if (language === "cs") return ARTICLE_TITLE_CS[title] || title;
+    if (language === "el") return ARTICLE_TITLE_EL[title] || title;
+    if (language === "hu") return ARTICLE_TITLE_HU[title] || title;
+    if (language === "sv") return ARTICLE_TITLE_SV[title] || title;
+    if (language === "da") return ARTICLE_TITLE_DA[title] || title;
+    if (language === "fi") return ARTICLE_TITLE_FI[title] || title;
+    if (language === "no") return ARTICLE_TITLE_NO[title] || title;
+    if (language === "he") return ARTICLE_TITLE_HE[title] || title;
+    if (language === "km") return ARTICLE_TITLE_KM[title] || title;
+    if (language === "lo") return ARTICLE_TITLE_LO[title] || title;
+    if (language === "si") return ARTICLE_TITLE_SI[title] || title;
     return title;
   };
   const folderLabel = (name: string, displayName: string) =>
@@ -102,6 +220,16 @@ function TreeList({
     || (language === "pt" ? CATEGORY_LABELS_PT[name] : undefined)
     || (language === "ru" ? CATEGORY_LABELS_RU[name] : undefined)
     || (language === "fr" ? CATEGORY_LABELS_FR[name] : undefined)
+    || (language === "ur" ? CATEGORY_LABELS_UR[name] : undefined)
+    || (language === "id" ? CATEGORY_LABELS_ID[name] : undefined)
+    || (language === "de" ? CATEGORY_LABELS_DE[name] : undefined)
+    || (language === "yue" ? CATEGORY_LABELS_YUE[name] : undefined)
+    || (language === "vi" ? CATEGORY_LABELS_VI[name] : undefined)
+    || (language === "tr" ? CATEGORY_LABELS_TR[name] : undefined)
+    || (language === "ko" ? CATEGORY_LABELS_KO[name] : undefined)
+    || (language === "jv" ? CATEGORY_LABELS_JV[name] : undefined)
+    || (language === "it" ? CATEGORY_LABELS_IT[name] : undefined)
+    || (language === "ta" ? CATEGORY_LABELS_TA[name] : undefined)
     || CATEGORY_LABELS[name]
     || displayName;
   return (
@@ -293,20 +421,57 @@ export function AcademicArticleNav({
   pageTitle: string;
 }) {
   const { t, language } = useLanguage();
-  const localizedPageTitle =
-    language === "ja"
-      ? (ARTICLE_TITLE_JA[pageTitle] || pageTitle)
-      : language === "zh"
-        ? (ARTICLE_TITLE_ZH[pageTitle] || pageTitle)
-        : language === "es"
-          ? (ARTICLE_TITLE_ES[pageTitle] || pageTitle)
-          : language === "yue"
-            ? (ARTICLE_TITLE_YUE[pageTitle] || pageTitle)
-            : language === "ru"
-              ? (ARTICLE_TITLE_RU[pageTitle] || pageTitle)
-              : language === "fr"
-                ? (ARTICLE_TITLE_FR[pageTitle] || pageTitle)
-                : pageTitle;
+  const articleTitleMaps: Record<string, Record<string, string>> = {
+    ja: ARTICLE_TITLE_JA,
+    zh: ARTICLE_TITLE_ZH,
+    es: ARTICLE_TITLE_ES,
+    yue: ARTICLE_TITLE_YUE,
+    ru: ARTICLE_TITLE_RU,
+    fr: ARTICLE_TITLE_FR,
+    ur: ARTICLE_TITLE_UR,
+    id: ARTICLE_TITLE_ID,
+    de: ARTICLE_TITLE_DE,
+    vi: ARTICLE_TITLE_VI,
+    tr: ARTICLE_TITLE_TR,
+    ko: ARTICLE_TITLE_KO,
+    jv: ARTICLE_TITLE_JV,
+    it: ARTICLE_TITLE_IT,
+    ta: ARTICLE_TITLE_TA,
+    fa: ARTICLE_TITLE_FA,
+    te: ARTICLE_TITLE_TE,
+    mr: ARTICLE_TITLE_MR,
+    my: ARTICLE_TITLE_MY,
+    uk: ARTICLE_TITLE_UK,
+    ms: ARTICLE_TITLE_MS,
+    kn: ARTICLE_TITLE_KN,
+    am: ARTICLE_TITLE_AM,
+    uz: ARTICLE_TITLE_UZ,
+    sw: ARTICLE_TITLE_SW,
+    nl: ARTICLE_TITLE_NL,
+    tl: ARTICLE_TITLE_TL,
+    yo: ARTICLE_TITLE_YO,
+    ig: ARTICLE_TITLE_IG,
+    so: ARTICLE_TITLE_SO,
+    az: ARTICLE_TITLE_AZ,
+    ro: ARTICLE_TITLE_RO,
+    cs: ARTICLE_TITLE_CS,
+    el: ARTICLE_TITLE_EL,
+    hu: ARTICLE_TITLE_HU,
+    sv: ARTICLE_TITLE_SV,
+    da: ARTICLE_TITLE_DA,
+    fi: ARTICLE_TITLE_FI,
+    no: ARTICLE_TITLE_NO,
+    he: ARTICLE_TITLE_HE,
+    km: ARTICLE_TITLE_KM,
+    lo: ARTICLE_TITLE_LO,
+    si: ARTICLE_TITLE_SI,
+    th: ARTICLE_TITLE_TH,
+    gu: ARTICLE_TITLE_GU,
+    pl: ARTICLE_TITLE_PL,
+    pa: ARTICLE_TITLE_PA,
+    ha: ARTICLE_TITLE_HA,
+  };
+  const localizedPageTitle = articleTitleMaps[language]?.[pageTitle] || pageTitle;
   const folderLabel = (folder: string) =>
     CATEGORY_LABELS_MULTI[language]?.[folder]
     || (language === "hi" ? CATEGORY_LABELS_HI[folder] : undefined)
@@ -315,6 +480,9 @@ export function AcademicArticleNav({
     || (language === "pt" ? CATEGORY_LABELS_PT[folder] : undefined)
     || (language === "ru" ? CATEGORY_LABELS_RU[folder] : undefined)
     || (language === "fr" ? CATEGORY_LABELS_FR[folder] : undefined)
+    || (language === "ur" ? CATEGORY_LABELS_UR[folder] : undefined)
+    || (language === "id" ? CATEGORY_LABELS_ID[folder] : undefined)
+    || (language === "de" ? CATEGORY_LABELS_DE[folder] : undefined)
     || CATEGORY_LABELS[folder]
     || folder;
 

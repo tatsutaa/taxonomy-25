@@ -384,9 +384,8 @@ function subscribeToLanguage(onStoreChange: () => void) {
 function getLanguageSnapshot(): Language {
   const stored = localStorage.getItem(LANGUAGE_STORAGE_KEY);
   return (
-    stored === "ja"
-    || stored === "en"
-    || (stored !== null && Object.prototype.hasOwnProperty.call(additionalMessages, stored))
+    stored !== null
+    && LANGUAGE_OPTIONS.some((option) => option.code === stored)
   )
     ? (stored as Language)
     : "ja";
@@ -404,12 +403,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   );
   const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
   const [languageSearch, setLanguageSearch] = useState("");
-  const supportedLanguageOptions = LANGUAGE_OPTIONS.filter(
-    (option) =>
-      option.code === "ja"
-      || option.code === "en"
-      || Object.prototype.hasOwnProperty.call(additionalMessages, option.code),
-  );
+  const supportedLanguageOptions = LANGUAGE_OPTIONS;
 
   useEffect(() => {
     const documentLanguages: Partial<Record<Language, string>> = {
