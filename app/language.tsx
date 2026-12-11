@@ -10,9 +10,10 @@ const LANGUAGE_CHANGE_EVENT = "site-language-change";
 
 const messages = {
   ja: {
-    siteTitle: "S2文化祭展示",
-    homeGreeting: "こんにちは！|S2の展示へようこそ！",
-    homeIntro: "整理券を引いて、リアルタイム的当てゲームに挑戦しよう！",
+    siteTitle: "万物体系化計画",
+    homeIntro: "～万物を地図に！～",
+    festivalSection: "文化祭用",
+    otherSection: "その他",
     ticketLink: "整理券の発行はこちら！",
     ticketLinkDescription: "スマホで待ち人数を確認できます",
     playLink: "的当てゲームをプレイ！",
@@ -104,9 +105,10 @@ const messages = {
     resetTicketsButton: "🛠️ 整理券データを全リセット",
   },
   en: {
-    siteTitle: "S2 Classroom Exhibition",
-    homeGreeting: "Hello!|Welcome to the S2 Exhibition!",
-    homeIntro: "Get a queue ticket and try the real-time target game!",
+    siteTitle: "Systematization Plan of All Things",
+    homeIntro: "~Mapping all things!~",
+    festivalSection: "Cultural Festival",
+    otherSection: "Other",
     ticketLink: "Get a Queue Ticket",
     ticketLinkDescription: "Check the current queue on your phone",
     playLink: "Play the Target Game",

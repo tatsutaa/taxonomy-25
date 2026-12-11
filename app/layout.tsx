@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "S2 Classroom Exhibition",
-  description: "Queue tickets, a real-time target game, and a live leaderboard for the S2 classroom exhibition.",
+  title: "万物体系化計画",
+  description: "万物体系化計画の整理券、リアルタイムの的当てゲーム、ランキング。",
 };
 
 // Provide the shared HTML document and body wrapper for every route.
